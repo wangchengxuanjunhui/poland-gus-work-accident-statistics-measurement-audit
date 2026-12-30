@@ -1,0 +1,243 @@
+{
+ "generated_at": "2026-12-31 05:26:05",
+ "total": 47,
+ "pass": 47,
+ "fail": 0,
+ "checks": [
+  {
+   "name": "direct tabl.1 row6 2024 nine values match panel",
+   "pass": true,
+   "detail": "([67000.0, 100.0, 250.0, 459.0, 66291.0, 27310.0, 155.0, 2895336.0, 43.4], [67000.0, 100.0, 250.0, 459.0, 66291.0, 27310.0, 155.0, 2895336.0, 43.4])"
+  },
+  {
+   "name": "direct tabl.1 row7 2025 nine values match panel",
+   "pass": true,
+   "detail": "([66733.0, 100.0, 190.0, 496.0, 66047.0, 28309.0, 179.0, 2827242.0, 42.5], [66733.0, 100.0, 190.0, 496.0, 66047.0, 28309.0, 179.0, 2827242.0, 42.5])"
+  },
+  {
+   "name": "direct tabl.1 19 section rows 2024 & 2025 match sections panel (38 blocks)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.25 row5 rates 4.73/4.20/5.21/0.01/0.04/4.68/200.18",
+   "pass": true,
+   "detail": "[4.73, 4.2, 5.21, 0.01, 0.04, 4.68, 200.17546065505547]"
+  },
+  {
+   "name": "Decimal implied denominator 2025 14108456.66 within 14109358.6-14123386.2 check",
+   "pass": true,
+   "detail": "('14108456.65961945031712473573', '14093558.60612460401267159451', '14123386.24338624338624338624')"
+  },
+  {
+   "name": "panel 2025 implied mid/lower/upper match Decimal recomputation",
+   "pass": true,
+   "detail": "{'year': '2025', 'level': 'section', 'unit_name': 'OGÓŁEM', 'injured': '66733', 'published_rate_per_1000': '4.73', 'implied_employed_mid': '14108456.7', 'implied_employed_lower': '14093558.6', 'implied_employed_upper': '14123386.2'}"
+  },
+  {
+   "name": "2-dp ROUND_HALF_UP of count/implied_mid*1000 equals 4.73",
+   "pass": true,
+   "detail": "4.730000000000000000000000000"
+  },
+  {
+   "name": "2024 & 2025 section and province implied sums both inside total-rate rounding interval",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct 2024 tabl.24 row5 4.74/4.06/5.35/0.02/0.03/4.69",
+   "pass": true,
+   "detail": "[4.74, 4.06, 5.35, 0.02, 0.03, 4.69]"
+  },
+  {
+   "name": "direct tabl.2 OGÓŁEM rows 5-7 a/b/c = 66733/21951/44782",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "panel ownership OGÓŁEM values match direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.4 OGÓŁEM 3 consequences x 6 values",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "panel size OGÓŁEM consequence band values match direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.7 OGÓŁEM total age row 66733/179/620/11460/15018/17968/8428/7290/4355/1415",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "panel age OGÓŁEM total rows match direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.8 OGÓŁEM total row 66733/20486/11676/7154/11749/5229/4352/3748/2339",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "panel seniority OGÓŁEM total rows match direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.9 OGÓŁEM row6 66733/47308/17002/2031/251 and panel total row",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.6 OGÓŁEM a row months sum 66733 and panel matches",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "tabl.6 Jan 2025 total 5658 and Dec 4577 panel matches",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.5 OGÓŁEM 2024/2025 rows match panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.38 rows 6-7 occurrence 2023/2024 match panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct 2024 tabl.37 row6 occurrence 2022 65743/188/367/43.9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "panel occurrence 2022/2024 match direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.39 row5 remote 2025 252 + 8 modes",
+   "pass": true,
+   "detail": "[252.0, 11.0, None, 136.0, 9.0, 29.0, 2.0, 63.0, 2.0]"
+  },
+  {
+   "name": "panel remote Poland 2025 values match direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct 2024 tabl.38 ' row5 remote 2024 268 matches panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.37 OGÓŁEM a/b row6/7 6881/40 and modes match panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct 2024 tabl.36 row6/7 KRUS 7835/38",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.36 row5 ZUS 2133/34336.2/16.1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "panel ZUS total matches direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct tabl.26 OGÓŁEM 2024/2025 rows",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "panel provinces Poland rows 2024/2025 match direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct coordinate re-read of 11 historical xlsx editions matches main series panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct coordinate re-read 2025 edition rows 6-7 matches main series panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct xls 2013 rows 15-16 match 2012/2013 main series panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "PDF 2011/2012 raw token verification for 2010-2012 main counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct ESAW 2024 totals 65517/464.86 and fatal 250/1.77 match panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "direct ESAW section J 2024 nonfatal 355 / 66.17 matches section panel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "panel ESAW section 2024 J/B values match direct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "independent Spearman recompute non-fatal = 0.9368",
+   "pass": true,
+   "detail": "0.9368421052631579"
+  },
+  {
+   "name": "GUS employment signal PDF tokens 15169,7 tys and 15125,0 tys present",
+   "pass": true,
+   "detail": "(True, True)"
+  },
+  {
+   "name": "Decimal denominator gap 2025 = 1038893.3",
+   "pass": true,
+   "detail": "1038893.34038054968287526427"
+  },
+  {
+   "name": "GUS employed average 2025 15,147,350 from signals 15,169,700 and 15,125,000",
+   "pass": true,
+   "detail": "15147350"
+  },
+  {
+   "name": "cross-panel: accidents injured_total by section matches sections panel 19/19",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "cross-panel: provinces 2025 sum equals main 66733",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "cross-panel: main 2024 67000 equals 2023+2024 registration? no, consistent with sections/provinces",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

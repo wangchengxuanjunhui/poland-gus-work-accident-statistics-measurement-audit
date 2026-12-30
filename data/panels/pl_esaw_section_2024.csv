@@ -1,0 +1,20 @@
+nace_section,section_pl,section_en,gus_total_injured,gus_fatal,gus_nonfatal,gus_rate_total_per_1000,gus_rate_total_per_100k,esaw_nonfatal_nr,esaw_nonfatal_rate_per_100k,esaw_nonfatal_rate_per_1000,esaw_fatal_nr,esaw_fatal_rate_per_100k,ratio_esaw_nonfatal_over_gus_nonfatal,diff_nonfatal_nr,diff_nonfatal_pct
+A,"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",838,22,816,4.81,481,813,307.16,3.072,22,8.31,0.9963,-3,-0.37
+B,Górnictwo i wydobywanie,Mining and quarrying,2311,19,2292,17.57,1757,2285,1952.64,19.526,19,16.24,0.9969,-7,-0.31
+C,Przetwórstwo przemysłowe,Manufacturing,20972,39,20933,7.53,753,20617,740.91,7.409,39,1.4,0.9849,-316,-1.51
+D,"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",520,6,514,4.55,455,511,447.43,4.474,6,5.25,0.9942,-3,-0.58
+E,Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",2181,16,2165,13.03,1303,2129,1272.62,12.726,16,9.56,0.9834,-36,-1.66
+F,Budownictwo,Construction,3442,59,3383,3.27,327,3343,318.21,3.182,59,5.62,0.9882,-40,-1.18
+G,Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,9209,13,9196,4.14,414,8993,405.1,4.051,13,0.59,0.9779,-203,-2.21
+H,Transport i gospodarka magazynowa,Transportation and storage,5975,36,5939,6.36,636,5813,687.59,6.876,36,4.26,0.9788,-126,-2.12
+I,Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,1068,0,1068,3.3,330,1049,321.26,3.213,0,0,0.9822,-19,-1.78
+J,Informacja i komunikacja,Information and communication,372,1,371,0.69,69,355,66.17,0.662,1,0.19,0.9569,-16,-4.31
+K,Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,508,1,507,1.56,156,487,149.38,1.494,1,0.31,0.9606,-20,-3.94
+L,Obsługa rynku nieruchomościΔ,Real estate activities,632,1,631,3.52,352,618,344.2,3.442,1,0.56,0.9794,-13,-2.06
+M,"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",1066,1,1065,1.27,127,1033,123.8,1.238,1,0.12,0.97,-32,-3
+N,Administrowanie i działalność wspierającaΔ,Administrative and support service activities,2500,20,2480,4.47,447,2426,435.18,4.352,20,3.59,0.9782,-54,-2.18
+O,Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,2704,5,2699,2.6,260,2624,252.24,2.522,5,0.48,0.9722,-75,-2.78
+P,Edukacja,Education,4264,2,4262,3.5,350,4155,341.01,3.41,2,0.16,0.9749,-107,-2.51
+Q,Opieka zdrowotna i pomoc społeczna,Human health and social work activities,7324,5,7319,7.49,749,7177,736.4,7.364,5,0.51,0.9806,-142,-1.94
+R,"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",689,0,689,4.03,403,675,396.32,3.963,0,0,0.9797,-14,-2.03
+S,Pozostała działalność usługowa,Other service activities,425,4,421,1.1,110,414,112.46,1.125,4,1.09,0.9834,-7,-1.66

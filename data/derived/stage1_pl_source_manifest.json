@@ -1,0 +1,127 @@
+{
+ "generated_at": "2026-12-31 05:00:36",
+ "candidate": "round-030 candidate 2: Poland GUS accidents at work 2024-2025 measurement audit",
+ "source_count": 11,
+ "source_bytes": 6797559,
+ "sources": [
+  {
+   "file": "PL_GUS_2024_dane.xlsx",
+   "bytes": 65023,
+   "sha256": "eab312b9b7a3b32bc33c31a0aa0c83222577ee4fd222fdee59a2015a08d43efc",
+   "kind": "chart_data",
+   "year": 2024,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/18/1/wypadki_przy_pracy_2024_dane_do_map_i_wykresow.xlsx",
+   "note": "chart and map data 2024 edition"
+  },
+  {
+   "file": "PL_GUS_2024_report.pdf",
+   "bytes": 1984591,
+   "sha256": "1a910b95717a2a53e50598e533c30b19b0d63c3c7eb995644096b7805fc6d143",
+   "kind": "annual_report",
+   "year": 2024,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/18/1/wypadki_przy_pracy_2024.pdf",
+   "note": "45 pages, bilingual PL/EN"
+  },
+  {
+   "file": "PL_GUS_2024_report_page.raw",
+   "bytes": 63217,
+   "sha256": "b610c75f67289376cfdb3f8fb53b96121c36947a3af275ef1ddd9f26ef10b0f2",
+   "kind": "webpage",
+   "year": 2024,
+   "url": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2024-r-,4,18.html",
+   "note": "HTML snapshot of 2024 report page"
+  },
+  {
+   "file": "PL_GUS_2024_tablice.xlsx",
+   "bytes": 815095,
+   "sha256": "3edda99d1bfe0aefd169664af381a65633da68c8315fe28081fffb5d65ab223b",
+   "kind": "table_workbook",
+   "year": 2024,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/18/1/wypadki_przy_pracy_2024_tablice.xlsx",
+   "note": "42 sheets (tabl.38 has trailing space), 2024 edition tables"
+  },
+  {
+   "file": "PL_GUS_2025_dane.xlsx",
+   "bytes": 71987,
+   "sha256": "da7eb0b43d3a0cd6dfc6f911a2655d5da7fbdcf1e11733f7e5bc9ac102bd5427",
+   "kind": "chart_data",
+   "year": 2025,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/19/1/wypadki_przy_pracy_w_2025_dane_do_map_i_wykresow.xlsx",
+   "note": "17 sheets, charts and maps data"
+  },
+  {
+   "file": "PL_GUS_2025_file1.bin",
+   "bytes": 302190,
+   "sha256": "c9a0c017b42c4a7f9938c2a082fd7435df566c0d07561a112e103493c28c1c4e",
+   "kind": "press_release_pdf",
+   "year": 2025,
+   "url": "https://new.stat.gov.pl/sites/default/files/2026-04/Wypadki%20przy%20pracy%20w%202025%20r.%20%20profil%20statystycznego%20poszkodowanego.pdf",
+   "note": "1 page, 16.04.2026 press release based on preliminary 2025 data"
+  },
+  {
+   "file": "PL_GUS_2025_report.pdf",
+   "bytes": 2392118,
+   "sha256": "fbce95377dded9d6febdee5e0dfeddf91bae94470445d0447dac721643defb1b",
+   "kind": "annual_report",
+   "year": 2025,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/19/1/wypadki_przy_pracy_w_2025_r..pdf",
+   "note": "45 pages, bilingual PL/EN, preface November 2026"
+  },
+  {
+   "file": "PL_GUS_2025_report_page.raw",
+   "bytes": 62604,
+   "sha256": "200b2b20adf41703baf0d1f783bdea18a59660c8e418ea1e06f9658cb28fd196",
+   "kind": "webpage",
+   "year": 2025,
+   "url": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html",
+   "note": "HTML snapshot of 2025 report page"
+  },
+  {
+   "file": "PL_GUS_2025_tablice.xlsx",
+   "bytes": 826349,
+   "sha256": "ce73e32b51eb562e5d95b47bae28b75d0c24ebe3e875be9509985f3a45aa23b7",
+   "kind": "table_workbook",
+   "year": 2025,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/19/1/wypadki_przy_pracy_w_2025_tablice.xlsx",
+   "note": "43 sheets, 2025 edition tables"
+  },
+  {
+   "file": "PL_GUS_press_wypadki.raw",
+   "bytes": 73043,
+   "sha256": "5abf1b933d318eeed6e6eb00889e720f4a6f29bcf34d607071b7918a26b2ed19",
+   "kind": "webpage",
+   "year": 2025,
+   "url": "https://new.stat.gov.pl/informacje-prasowe/wypadki-przy-pracy-w-2025-r-profil-statystycznego-poszkodowanego",
+   "note": "HTML snapshot of press release page"
+  },
+  {
+   "file": "PL_stat_gov.raw",
+   "bytes": 141342,
+   "sha256": "b8fd1bd4d62b67deadb6c658eb7bbe240e0240804b933ecaa553e6b38567d065",
+   "kind": "webpage",
+   "year": 2025,
+   "url": "https://new.stat.gov.pl/",
+   "note": "Statistics Poland portal frontpage snapshot (navigation to report archive)"
+  }
+ ],
+ "derived_text": [
+  {
+   "file": "text/PL_GUS_2024_report.pdf.txt",
+   "bytes": 94708,
+   "sha256": "9eef9ab03a648f7d2b6bb38d9f21c9655c893a102345c7682a4886408f5d2ddf",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/PL_GUS_2025_file1.bin.txt",
+   "bytes": 2753,
+   "sha256": "a54f02f42c24c2a8dafb4c78cd395a4cd9d4ea24a929aa6416b91fa846ddea94",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/PL_GUS_2025_report.pdf.txt",
+   "bytes": 99126,
+   "sha256": "354f3dfb985bf5638110c22ce80454f60ac237168baee2fbc91a852e1c4cbff8",
+   "kind": "derived_text"
+  }
+ ]
+}

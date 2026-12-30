@@ -1,0 +1,315 @@
+{
+  "repository": "poland-gus-work-accident-statistics-measurement-audit",
+  "generated_at": "2026-12-31",
+  "file_count": 77,
+  "files": {
+    "README.md": {
+      "bytes": 3863,
+      "sha256": "f6d335787dd248adaa759bf8597eab990308efccb355c3c6c230de6ad02483a5"
+    },
+    "data/derived/stage1_pl_data_check.json": {
+      "bytes": 22382,
+      "sha256": "be3c9901f608cc7a9e0b79fa9467679185a9892b22a3adf6cd5fd06f01c7c39b"
+    },
+    "data/derived/stage1_pl_lit_search.json": {
+      "bytes": 14452,
+      "sha256": "2a2978ddcdc9421bed29c700f59c131c84619eda24de236ebe024283ac754321"
+    },
+    "data/derived/stage1_pl_result.json": {
+      "bytes": 3949,
+      "sha256": "abdc3f4840dc9ca45ff7e34c0be6111405d17e1bda64c9023e5e4aec7632bfcf"
+    },
+    "data/derived/stage1_pl_source_manifest.json": {
+      "bytes": 5021,
+      "sha256": "50d852a7a77e3c75ef9398c86a47ef1f1df2c9a88d3023ad11cbf3537fde65f8"
+    },
+    "data/derived/stage2_pl_check.json": {
+      "bytes": 24850,
+      "sha256": "99047eaff1e5384dfdc2454eb8f30d4d7e3f88ac5f94c21694597585c4d3b775"
+    },
+    "data/derived/stage2_pl_external_meta.json": {
+      "bytes": 1004,
+      "sha256": "838a834a63f663e1fc7a5d782b54b183e12b5724651eed75f4ee7e63bac77a3a"
+    },
+    "data/derived/stage2_pl_gates_log.json": {
+      "bytes": 13758,
+      "sha256": "e1693d5b61dfd7934d795eb2a8bc4447b6e902a006f2d3ab1f15bda94808575c"
+    },
+    "data/derived/stage2_pl_output_manifest.json": {
+      "bytes": 20533,
+      "sha256": "411cd732517ee2ed8cb9a847d2adb2fa4255240d5af6553511d479562343be87"
+    },
+    "data/derived/stage2_pl_results.json": {
+      "bytes": 6488,
+      "sha256": "6b0fce9e0824c7f59fcf174352ae1f34fdbca4428f709adb050245732f65a55c"
+    },
+    "data/derived/stage2_pl_source_manifest.json": {
+      "bytes": 18627,
+      "sha256": "ed4514b2652eb240e64c7abc9652670c27f057c7b83449b37edeb75541f091ce"
+    },
+    "data/derived/stage2_pl_verify.json": {
+      "bytes": 6632,
+      "sha256": "86ee3fb6dad6c770e67eb46cc99560ea5ba2c4556755420c58d87a55aece49b2"
+    },
+    "data/docs/分析计划.md": {
+      "bytes": 7265,
+      "sha256": "98fe31a5c3654384d8e34ef0bc6dda04390c0208f0f335cfa0061492b5790fa1"
+    },
+    "data/docs/数字对账.md": {
+      "bytes": 9048,
+      "sha256": "39a8a91b31a74012665296450a5e774f20c3db5110dfb8ab454fd5b1fa19d1d9"
+    },
+    "data/docs/数据字典.md": {
+      "bytes": 8501,
+      "sha256": "051bf6ab4f04f8db45bd0d49beadf89e98a39f4350cd59824821a980e746707a"
+    },
+    "data/docs/稳健性与外部对照.md": {
+      "bytes": 9672,
+      "sha256": "7137b7e7bccde6a1d9d5727fa8285750a7809d7a1f567a9afea3fc02a3ea2e58"
+    },
+    "data/docs/结果.md": {
+      "bytes": 12566,
+      "sha256": "763581d7296d34ad9b9110b70c6ff1f5e79f86d9a230dc7c1a561cc4cf81c382"
+    },
+    "data/docs/阶段2_波兰GUS工作事故统计测量审计_数据准备与外部对照记录_20261231.md": {
+      "bytes": 4299,
+      "sha256": "10c335f59bb3da03f17e573cf2d7e92ea3af37c00a66489669d2d6f2177bfc0b"
+    },
+    "data/docs/阶段2判定.md": {
+      "bytes": 5851,
+      "sha256": "502fb31e0c956a6df8d9bfa6603531a24f0bf306471c01c54afd917aa56d6b84"
+    },
+    "data/panels/pl_accidents_2024_2025.csv": {
+      "bytes": 4450,
+      "sha256": "97effeb342afcf3bd79a2172c973ebe8360ef42e137ee3f682bfb430b010470a"
+    },
+    "data/panels/pl_age_2025.csv": {
+      "bytes": 50682,
+      "sha256": "65301ea00d87e8dfc99171a9dab29c2f023b8d4338a65165218c78406f9946c8"
+    },
+    "data/panels/pl_days_lost_bands_2025.csv": {
+      "bytes": 2195,
+      "sha256": "0c11763a44d9f40ae11c610f71bbb9b9e9635635046731396b267901869c6487"
+    },
+    "data/panels/pl_denominator_recheck_2023_2025.csv": {
+      "bytes": 550,
+      "sha256": "03cc62762f30d383885a7e6a6581542e7199559bda1e94b23a227c45923036ec"
+    },
+    "data/panels/pl_edition_overlap_revisions_2011_2024.csv": {
+      "bytes": 2364,
+      "sha256": "2069c9094573429f61fbb729714a8e577d46aa01a3611b6466cf61905b5fb927"
+    },
+    "data/panels/pl_employment_status_2025.csv": {
+      "bytes": 2164,
+      "sha256": "1d85deede44325841c464aa17a479e629d6c2b649d20859d078faebbc9f97615"
+    },
+    "data/panels/pl_esaw_section_2024.csv": {
+      "bytes": 3009,
+      "sha256": "99eac366e94a9d84affd96d360ac70f80607c9a852c5826d8b8c3c7999af07f1"
+    },
+    "data/panels/pl_external_esaw_gus_2021_2024.csv": {
+      "bytes": 667,
+      "sha256": "a6c9ffab9397dbf3a5e8e3c017994631a5bdff90dd67356cbae3f3066c533e96"
+    },
+    "data/panels/pl_krus_private_farms_2024_2025.csv": {
+      "bytes": 4000,
+      "sha256": "e1257f9ea58c7014189dc87c5ff16ca6aaeb7a999b54e7ae3e5ed15afb7089d1"
+    },
+    "data/panels/pl_main_2024_2025.csv": {
+      "bytes": 374,
+      "sha256": "a2e6a9528a0543ae08614bed5daea6260d4273ab607fff967105eaffeb90b736"
+    },
+    "data/panels/pl_main_series_2010_2025.csv": {
+      "bytes": 1382,
+      "sha256": "2871c2256c8b8d525c1c9716f16953e6eebe9fc78df4203662378e64a8c7040e"
+    },
+    "data/panels/pl_monthly_2025.csv": {
+      "bytes": 63424,
+      "sha256": "352eb77ce11947243a30813da2fd2f2dccf633bfce191dba363b1e39a586cfa1"
+    },
+    "data/panels/pl_occurrence_2022_2024.csv": {
+      "bytes": 833,
+      "sha256": "3c4497f1bb24d43a4eda13887b8a3a78b2a19c5ae293b57dcd2775569257c18b"
+    },
+    "data/panels/pl_ownership_2025.csv": {
+      "bytes": 6020,
+      "sha256": "3703b24afba6a37f882705d76e348c6e9c7f993273d8946fcc062b0767687314"
+    },
+    "data/panels/pl_preliminary_final_2025.csv": {
+      "bytes": 4682,
+      "sha256": "6d2629c6702cccc7937d7ff6affe75d4e1423ecb910305c819683547d332f335"
+    },
+    "data/panels/pl_provinces_2024_2025.csv": {
+      "bytes": 3092,
+      "sha256": "ac6fa5f9b39620a70d91a7a8b9185524f2dc33976eb85b381f254a1e57fb7b26"
+    },
+    "data/panels/pl_rates_recheck_2024_2025.csv": {
+      "bytes": 6011,
+      "sha256": "2b85a794ced99bcbd12d885ce7242dfae796e805021ef3cdbc99d6ce5ee9dc84"
+    },
+    "data/panels/pl_remote_work_2024_2025.csv": {
+      "bytes": 1524,
+      "sha256": "f3e37e5602cda4d75f6b4ae66138c42834eff9a7b87bff1677f08f48ffc4e0ee"
+    },
+    "data/panels/pl_sections_2024_2025.csv": {
+      "bytes": 6183,
+      "sha256": "92093d87ecf581c5d897c28b8a04102c0563b5a01a96ea9ea80efc3958329b93"
+    },
+    "data/panels/pl_seniority_2025.csv": {
+      "bytes": 44800,
+      "sha256": "cb49238b381235513824f944203a2331f70ccacc4f3f705d204b642085bd6d4e"
+    },
+    "data/panels/pl_size_2025.csv": {
+      "bytes": 28439,
+      "sha256": "11d124a1ef8b3b7a64662f849d881cfefa2ade7a5f0f11d572b376da16c9b73c"
+    },
+    "data/panels/pl_zus_selfemployed_2025.csv": {
+      "bytes": 894,
+      "sha256": "329475dc6a1cdf3fd07bc46d158a1aedc548874796bb6a6da8ee2a454121ccef"
+    },
+    "docs/AI使用记录.md": {
+      "bytes": 17648,
+      "sha256": "ca83b747a63db80f8ae0254ad378e5e0a9e38dd2f058f27e03e6d2c8917f8825"
+    },
+    "docs/Numbers_traceability_stage3_v02_PL.md": {
+      "bytes": 3272,
+      "sha256": "4fc6f140735b5ad4c7113d3f8796afce18b5893b0f75d2dfde5f01d39ac49969"
+    },
+    "docs/STROBE_checklist_en_v2_PL.md": {
+      "bytes": 7516,
+      "sha256": "75a6b45c0fceb9149ce68efb2ddf72b8699e5c9f4c3cc82faf8a06dca9916f0e"
+    },
+    "docs/Supplementary_Tables_S1_S7_PL.md": {
+      "bytes": 43291,
+      "sha256": "e9e5cf665b6c4026785afe084581c43dbd59207da4c3f2bbe4e7cf0d190471f6"
+    },
+    "docs/主张与证据提纲.md": {
+      "bytes": 18287,
+      "sha256": "4f48c483d9d4be3bac1ec8c75df48855743878838bd909916eafa964f905ff44"
+    },
+    "docs/创新性评估.md": {
+      "bytes": 21654,
+      "sha256": "8349166dee361e2c0f1158a02de4a8c0daff73a979b821dba6c379b059432039"
+    },
+    "docs/对抗自审_en_v01_PL.md": {
+      "bytes": 33820,
+      "sha256": "ca48371d520b0a5c5bad770dab443f559e69cf448278daf1e57e28fe1a9338a8"
+    },
+    "docs/目标刊推荐.md": {
+      "bytes": 21165,
+      "sha256": "079e06e3d6a094ae258541f82bfd2a8a98d18a35ce2a2664d81a1e598ba9b9d5"
+    },
+    "docs/论证链自检.md": {
+      "bytes": 43763,
+      "sha256": "9a0c22c860c33a10ab0b5e3199b9295b8374997ff65a80fc7e6c05ad2918729f"
+    },
+    "figures/Figure1_1200dpi_line.png": {
+      "bytes": 357174,
+      "sha256": "86daaefe0e12a7402fb07ebe803ca3caef656d11476fb18cd0a10e208660a290"
+    },
+    "figures/Figure1_1200dpi_line.tif": {
+      "bytes": 629556,
+      "sha256": "36a43fd4a1a7f3f358595cd4d8da718d3402ab8af7b9c8ea78cf3c90119209ae"
+    },
+    "figures/Figure1_600dpi_gray.png": {
+      "bytes": 167283,
+      "sha256": "275dae9fcb5afbca753b1ac40d85de90df5f3cea4dd52be24dff669a557769e8"
+    },
+    "figures/Figure1_600dpi_gray.tif": {
+      "bytes": 235286,
+      "sha256": "9cda5709132fc991b74b0628d24c868114fd4cf91afa5e5755bb0bc1351beb27"
+    },
+    "figures/Figure1_source.csv": {
+      "bytes": 1543,
+      "sha256": "8f650a070de0dad7575c87af8ee833d1c16175a90abc760990c4e37bd2c2aa43"
+    },
+    "figures/Figure2_1200dpi_line.png": {
+      "bytes": 570008,
+      "sha256": "b18aec0a371cd432b06888e7e903482c803445f2cdd7594fe5543ccffd968b51"
+    },
+    "figures/Figure2_1200dpi_line.tif": {
+      "bytes": 1248774,
+      "sha256": "ef16ddab03a1b95c083a3306169a0008627b8b14c88a7f659228ff55f00fed1d"
+    },
+    "figures/Figure2_600dpi_gray.png": {
+      "bytes": 273977,
+      "sha256": "00b7ad2624497e3457a12e31f48b2345ae30ea28838c338292b37aaa681515da"
+    },
+    "figures/Figure2_600dpi_gray.tif": {
+      "bytes": 478156,
+      "sha256": "29c86222726a2961d5ce20e3a16a86511d41e1d9bf5a42d8a07ae2afc9501785"
+    },
+    "figures/Figure2_source.csv": {
+      "bytes": 2748,
+      "sha256": "b65245377e7494125b39d0985d13cd78c8f6c3151429b7531bd0ebc59b784e23"
+    },
+    "figures/figure_captions.md": {
+      "bytes": 918,
+      "sha256": "1cee48ad11b7c1b77ddb7495b8661e635e4cc9ec413cf07d36d214770c63aa72"
+    },
+    "figures/figure_sources.json": {
+      "bytes": 3100,
+      "sha256": "33d74e766dc14929856309e7c5c01325886242cdd8f11e37f6c2334d9fb2389d"
+    },
+    "gates/Quality_gate_report.md": {
+      "bytes": 311,
+      "sha256": "908f65c9524c28e69e9f023c0be074ddd9bb95a92cf35913ebad8d670827025d"
+    },
+    "gates/check_correspondence_email_stage3_v02.txt": {
+      "bytes": 702,
+      "sha256": "b616d2cd08e6277e7060ef5fc5471a92d0fa2fbb2371aa2fdb19cbb5d86e1b5b"
+    },
+    "gates/gateB_pl_v1_meta.json": {
+      "bytes": 5405,
+      "sha256": "d2305e2752775a59c3b3a1cf82f3effdcbe1253c52409315aa98f40fce209df2"
+    },
+    "gates/paper_quality_gate_stage3_v02.txt": {
+      "bytes": 414,
+      "sha256": "35fc2a2bf4945ec5c63ae6676134d3b8aba12ff78dc62676c0fcb73418f44aeb"
+    },
+    "gates/stage3_v02_numbers_reconciliation.json": {
+      "bytes": 116506,
+      "sha256": "0691d0b746e3fb97685cc4e7071b48d20489b992ae50e1227499de9ed1a933c6"
+    },
+    "scripts/stage1/stage1_data_check.py": {
+      "bytes": 36987,
+      "sha256": "21f6f6d10c4b235b7e573b3580646df9dfdb72033d028e9a926e34a0816ce45e"
+    },
+    "scripts/stage2/build_pl_external_panels.py": {
+      "bytes": 10208,
+      "sha256": "eab670deea192aff7316a4172953ac214a058eb9fcb075a24240507f60efd20a"
+    },
+    "scripts/stage2/build_pl_stage2_panels.py": {
+      "bytes": 36583,
+      "sha256": "00fe2815fa1f7f2da806ed47c536522fc741ef27637612770a45f86ea79881f9"
+    },
+    "scripts/stage2/stage2_pl_checks.py": {
+      "bytes": 35617,
+      "sha256": "7656e411c773443d7514dab36c253c1128d7e0557694215192bcc12f5db902b2"
+    },
+    "scripts/stage2/verify_pl_stage2.py": {
+      "bytes": 21950,
+      "sha256": "bcaf0aeb5214bc7394b430084f7b2bfaa824543274835c61e5c71da738474158"
+    },
+    "scripts/stage3/build_manuscript_pl_v02.py": {
+      "bytes": 77799,
+      "sha256": "7251441983ea164d8b0f08f0a95a76c06c6dd9c25277bf91ec60fde63514ae40"
+    },
+    "scripts/stage3/build_strobe_pl_v02.py": {
+      "bytes": 15167,
+      "sha256": "533498046c0a6c9cc8a6faf0498fab53468e87beb96a93c943ef6364e780c142"
+    },
+    "scripts/stage3/make_figures_pl.py": {
+      "bytes": 12475,
+      "sha256": "6b8ee9dad407a0d41ae4a260bd67291cebe09340f8dc6bab5ddd4c8c5a2e6890"
+    },
+    "scripts/stage3/reconcile_pl_v02_numbers.py": {
+      "bytes": 49121,
+      "sha256": "bd35123113eef0d6facac835a8cb3329776b70eccbdf3290ac3f3daed03ebc16"
+    },
+    "scripts/stage3/update_supplementary_pl_v02.py": {
+      "bytes": 3740,
+      "sha256": "e798abf78dc6ee6359417de9394c5e12df7b7cfb410ae7b47998804aef86f88d"
+    }
+  }
+}

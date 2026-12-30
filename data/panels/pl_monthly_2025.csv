@@ -1,0 +1,721 @@
+section_pl,section_en,consequence,month,count
+OGÓŁEM,TOTAL,total,Jan,5658
+OGÓŁEM,TOTAL,total,Feb,5389
+OGÓŁEM,TOTAL,total,Mar,5894
+OGÓŁEM,TOTAL,total,Apr,5455
+OGÓŁEM,TOTAL,total,May,5533
+OGÓŁEM,TOTAL,total,Jun,5751
+OGÓŁEM,TOTAL,total,Jul,5987
+OGÓŁEM,TOTAL,total,Aug,4977
+OGÓŁEM,TOTAL,total,Sep,5959
+OGÓŁEM,TOTAL,total,Oct,6316
+OGÓŁEM,TOTAL,total,Nov,5237
+OGÓŁEM,TOTAL,total,Dec,4577
+OGÓŁEM,TOTAL,fatal,Jan,26
+OGÓŁEM,TOTAL,fatal,Feb,16
+OGÓŁEM,TOTAL,fatal,Mar,16
+OGÓŁEM,TOTAL,fatal,Apr,19
+OGÓŁEM,TOTAL,fatal,May,9
+OGÓŁEM,TOTAL,fatal,Jun,15
+OGÓŁEM,TOTAL,fatal,Jul,25
+OGÓŁEM,TOTAL,fatal,Aug,16
+OGÓŁEM,TOTAL,fatal,Sep,10
+OGÓŁEM,TOTAL,fatal,Oct,13
+OGÓŁEM,TOTAL,fatal,Nov,15
+OGÓŁEM,TOTAL,fatal,Dec,10
+OGÓŁEM,TOTAL,serious,Jan,40
+OGÓŁEM,TOTAL,serious,Feb,51
+OGÓŁEM,TOTAL,serious,Mar,50
+OGÓŁEM,TOTAL,serious,Apr,42
+OGÓŁEM,TOTAL,serious,May,39
+OGÓŁEM,TOTAL,serious,Jun,38
+OGÓŁEM,TOTAL,serious,Jul,55
+OGÓŁEM,TOTAL,serious,Aug,42
+OGÓŁEM,TOTAL,serious,Sep,42
+OGÓŁEM,TOTAL,serious,Oct,45
+OGÓŁEM,TOTAL,serious,Nov,36
+OGÓŁEM,TOTAL,serious,Dec,16
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Jan,63
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Feb,72
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Mar,60
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Apr,57
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,May,59
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Jun,72
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Jul,65
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Aug,74
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Sep,78
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Oct,64
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Nov,71
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,Dec,52
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Jan,2
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Feb,3
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Mar,3
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Apr,2
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,May,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Jun,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Jul,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Aug,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Sep,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Oct,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Nov,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,Dec,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Jan,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Feb,2
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Mar,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Apr,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,May,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Jun,2
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Jul,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Aug,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Sep,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Oct,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Nov,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,Dec,0
+Górnictwo i wydobywanie,Mining and quarrying,total,Jan,190
+Górnictwo i wydobywanie,Mining and quarrying,total,Feb,186
+Górnictwo i wydobywanie,Mining and quarrying,total,Mar,202
+Górnictwo i wydobywanie,Mining and quarrying,total,Apr,152
+Górnictwo i wydobywanie,Mining and quarrying,total,May,148
+Górnictwo i wydobywanie,Mining and quarrying,total,Jun,171
+Górnictwo i wydobywanie,Mining and quarrying,total,Jul,163
+Górnictwo i wydobywanie,Mining and quarrying,total,Aug,167
+Górnictwo i wydobywanie,Mining and quarrying,total,Sep,186
+Górnictwo i wydobywanie,Mining and quarrying,total,Oct,186
+Górnictwo i wydobywanie,Mining and quarrying,total,Nov,157
+Górnictwo i wydobywanie,Mining and quarrying,total,Dec,149
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Jan,7
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Feb,0
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Mar,1
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Apr,1
+Górnictwo i wydobywanie,Mining and quarrying,fatal,May,1
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Jun,0
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Jul,1
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Aug,1
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Sep,0
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Oct,0
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Nov,1
+Górnictwo i wydobywanie,Mining and quarrying,fatal,Dec,3
+Górnictwo i wydobywanie,Mining and quarrying,serious,Jan,4
+Górnictwo i wydobywanie,Mining and quarrying,serious,Feb,2
+Górnictwo i wydobywanie,Mining and quarrying,serious,Mar,1
+Górnictwo i wydobywanie,Mining and quarrying,serious,Apr,0
+Górnictwo i wydobywanie,Mining and quarrying,serious,May,0
+Górnictwo i wydobywanie,Mining and quarrying,serious,Jun,2
+Górnictwo i wydobywanie,Mining and quarrying,serious,Jul,1
+Górnictwo i wydobywanie,Mining and quarrying,serious,Aug,1
+Górnictwo i wydobywanie,Mining and quarrying,serious,Sep,0
+Górnictwo i wydobywanie,Mining and quarrying,serious,Oct,0
+Górnictwo i wydobywanie,Mining and quarrying,serious,Nov,0
+Górnictwo i wydobywanie,Mining and quarrying,serious,Dec,0
+Przetwórstwo przemysłowe,Manufacturing,total,Jan,1656
+Przetwórstwo przemysłowe,Manufacturing,total,Feb,1804
+Przetwórstwo przemysłowe,Manufacturing,total,Mar,1924
+Przetwórstwo przemysłowe,Manufacturing,total,Apr,1674
+Przetwórstwo przemysłowe,Manufacturing,total,May,1732
+Przetwórstwo przemysłowe,Manufacturing,total,Jun,1768
+Przetwórstwo przemysłowe,Manufacturing,total,Jul,2011
+Przetwórstwo przemysłowe,Manufacturing,total,Aug,1592
+Przetwórstwo przemysłowe,Manufacturing,total,Sep,1945
+Przetwórstwo przemysłowe,Manufacturing,total,Oct,2077
+Przetwórstwo przemysłowe,Manufacturing,total,Nov,1621
+Przetwórstwo przemysłowe,Manufacturing,total,Dec,1346
+Przetwórstwo przemysłowe,Manufacturing,fatal,Jan,3
+Przetwórstwo przemysłowe,Manufacturing,fatal,Feb,1
+Przetwórstwo przemysłowe,Manufacturing,fatal,Mar,3
+Przetwórstwo przemysłowe,Manufacturing,fatal,Apr,3
+Przetwórstwo przemysłowe,Manufacturing,fatal,May,1
+Przetwórstwo przemysłowe,Manufacturing,fatal,Jun,4
+Przetwórstwo przemysłowe,Manufacturing,fatal,Jul,7
+Przetwórstwo przemysłowe,Manufacturing,fatal,Aug,5
+Przetwórstwo przemysłowe,Manufacturing,fatal,Sep,1
+Przetwórstwo przemysłowe,Manufacturing,fatal,Oct,3
+Przetwórstwo przemysłowe,Manufacturing,fatal,Nov,4
+Przetwórstwo przemysłowe,Manufacturing,fatal,Dec,2
+Przetwórstwo przemysłowe,Manufacturing,serious,Jan,12
+Przetwórstwo przemysłowe,Manufacturing,serious,Feb,24
+Przetwórstwo przemysłowe,Manufacturing,serious,Mar,21
+Przetwórstwo przemysłowe,Manufacturing,serious,Apr,21
+Przetwórstwo przemysłowe,Manufacturing,serious,May,17
+Przetwórstwo przemysłowe,Manufacturing,serious,Jun,14
+Przetwórstwo przemysłowe,Manufacturing,serious,Jul,21
+Przetwórstwo przemysłowe,Manufacturing,serious,Aug,16
+Przetwórstwo przemysłowe,Manufacturing,serious,Sep,20
+Przetwórstwo przemysłowe,Manufacturing,serious,Oct,24
+Przetwórstwo przemysłowe,Manufacturing,serious,Nov,17
+Przetwórstwo przemysłowe,Manufacturing,serious,Dec,5
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Jan,36
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Feb,30
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Mar,38
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Apr,34
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,May,47
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Jun,54
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Jul,45
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Aug,35
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Sep,40
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Oct,28
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Nov,40
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,Dec,24
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Jan,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Feb,1
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Mar,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Apr,1
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,May,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Jun,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Jul,3
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Aug,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Sep,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Oct,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Nov,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,Dec,1
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Jan,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Feb,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Mar,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Apr,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,May,1
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Jun,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Jul,1
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Aug,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Sep,2
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Oct,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Nov,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,Dec,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Jan,190
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Feb,181
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Mar,182
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Apr,159
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,May,167
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Jun,197
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Jul,208
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Aug,168
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Sep,162
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Oct,192
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Nov,166
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,Dec,159
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Jan,3
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Feb,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Mar,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Apr,1
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,May,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Jun,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Jul,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Aug,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Sep,1
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Oct,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Nov,1
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,Dec,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Jan,2
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Feb,2
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Mar,3
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Apr,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,May,2
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Jun,2
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Jul,1
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Aug,2
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Sep,2
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Oct,1
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Nov,2
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,Dec,0
+Budownictwo,Construction,total,Jan,252
+Budownictwo,Construction,total,Feb,250
+Budownictwo,Construction,total,Mar,301
+Budownictwo,Construction,total,Apr,284
+Budownictwo,Construction,total,May,277
+Budownictwo,Construction,total,Jun,301
+Budownictwo,Construction,total,Jul,336
+Budownictwo,Construction,total,Aug,259
+Budownictwo,Construction,total,Sep,278
+Budownictwo,Construction,total,Oct,299
+Budownictwo,Construction,total,Nov,221
+Budownictwo,Construction,total,Dec,175
+Budownictwo,Construction,fatal,Jan,5
+Budownictwo,Construction,fatal,Feb,2
+Budownictwo,Construction,fatal,Mar,4
+Budownictwo,Construction,fatal,Apr,2
+Budownictwo,Construction,fatal,May,4
+Budownictwo,Construction,fatal,Jun,7
+Budownictwo,Construction,fatal,Jul,6
+Budownictwo,Construction,fatal,Aug,4
+Budownictwo,Construction,fatal,Sep,3
+Budownictwo,Construction,fatal,Oct,5
+Budownictwo,Construction,fatal,Nov,2
+Budownictwo,Construction,fatal,Dec,1
+Budownictwo,Construction,serious,Jan,11
+Budownictwo,Construction,serious,Feb,8
+Budownictwo,Construction,serious,Mar,13
+Budownictwo,Construction,serious,Apr,7
+Budownictwo,Construction,serious,May,4
+Budownictwo,Construction,serious,Jun,11
+Budownictwo,Construction,serious,Jul,7
+Budownictwo,Construction,serious,Aug,7
+Budownictwo,Construction,serious,Sep,5
+Budownictwo,Construction,serious,Oct,13
+Budownictwo,Construction,serious,Nov,3
+Budownictwo,Construction,serious,Dec,0
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Jan,807
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Feb,784
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Mar,856
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Apr,889
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,May,836
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Jun,838
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Jul,956
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Aug,785
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Sep,893
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Oct,950
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Nov,763
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,Dec,710
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Jan,3
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Feb,2
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Mar,1
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Apr,1
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,May,0
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Jun,0
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Jul,2
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Aug,2
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Sep,1
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Oct,0
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Nov,2
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,Dec,0
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Jan,2
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Feb,3
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Mar,4
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Apr,3
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,May,6
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Jun,3
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Jul,11
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Aug,2
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Sep,6
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Oct,1
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Nov,5
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,Dec,2
+Transport i gospodarka magazynowa,Transportation and storage,total,Jan,527
+Transport i gospodarka magazynowa,Transportation and storage,total,Feb,512
+Transport i gospodarka magazynowa,Transportation and storage,total,Mar,517
+Transport i gospodarka magazynowa,Transportation and storage,total,Apr,455
+Transport i gospodarka magazynowa,Transportation and storage,total,May,475
+Transport i gospodarka magazynowa,Transportation and storage,total,Jun,455
+Transport i gospodarka magazynowa,Transportation and storage,total,Jul,488
+Transport i gospodarka magazynowa,Transportation and storage,total,Aug,405
+Transport i gospodarka magazynowa,Transportation and storage,total,Sep,481
+Transport i gospodarka magazynowa,Transportation and storage,total,Oct,478
+Transport i gospodarka magazynowa,Transportation and storage,total,Nov,445
+Transport i gospodarka magazynowa,Transportation and storage,total,Dec,438
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Jan,1
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Feb,5
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Mar,3
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Apr,5
+Transport i gospodarka magazynowa,Transportation and storage,fatal,May,1
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Jun,2
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Jul,2
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Aug,1
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Sep,3
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Oct,0
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Nov,1
+Transport i gospodarka magazynowa,Transportation and storage,fatal,Dec,3
+Transport i gospodarka magazynowa,Transportation and storage,serious,Jan,1
+Transport i gospodarka magazynowa,Transportation and storage,serious,Feb,2
+Transport i gospodarka magazynowa,Transportation and storage,serious,Mar,2
+Transport i gospodarka magazynowa,Transportation and storage,serious,Apr,3
+Transport i gospodarka magazynowa,Transportation and storage,serious,May,1
+Transport i gospodarka magazynowa,Transportation and storage,serious,Jun,2
+Transport i gospodarka magazynowa,Transportation and storage,serious,Jul,1
+Transport i gospodarka magazynowa,Transportation and storage,serious,Aug,5
+Transport i gospodarka magazynowa,Transportation and storage,serious,Sep,2
+Transport i gospodarka magazynowa,Transportation and storage,serious,Oct,3
+Transport i gospodarka magazynowa,Transportation and storage,serious,Nov,1
+Transport i gospodarka magazynowa,Transportation and storage,serious,Dec,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Jan,108
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Feb,84
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Mar,87
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Apr,84
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,May,75
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Jun,79
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Jul,119
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Aug,88
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Sep,92
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Oct,77
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Nov,89
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,Dec,76
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Jan,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Feb,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Mar,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Apr,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,May,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Jun,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Jul,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Aug,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Sep,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Oct,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Nov,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,Dec,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Jan,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Feb,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Mar,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Apr,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,May,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Jun,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Jul,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Aug,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Sep,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Oct,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Nov,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,Dec,0
+Informacja i komunikacja,Information and communication,total,Jan,32
+Informacja i komunikacja,Information and communication,total,Feb,29
+Informacja i komunikacja,Information and communication,total,Mar,39
+Informacja i komunikacja,Information and communication,total,Apr,32
+Informacja i komunikacja,Information and communication,total,May,33
+Informacja i komunikacja,Information and communication,total,Jun,32
+Informacja i komunikacja,Information and communication,total,Jul,37
+Informacja i komunikacja,Information and communication,total,Aug,21
+Informacja i komunikacja,Information and communication,total,Sep,41
+Informacja i komunikacja,Information and communication,total,Oct,39
+Informacja i komunikacja,Information and communication,total,Nov,34
+Informacja i komunikacja,Information and communication,total,Dec,21
+Informacja i komunikacja,Information and communication,fatal,Jan,0
+Informacja i komunikacja,Information and communication,fatal,Feb,0
+Informacja i komunikacja,Information and communication,fatal,Mar,1
+Informacja i komunikacja,Information and communication,fatal,Apr,0
+Informacja i komunikacja,Information and communication,fatal,May,0
+Informacja i komunikacja,Information and communication,fatal,Jun,0
+Informacja i komunikacja,Information and communication,fatal,Jul,0
+Informacja i komunikacja,Information and communication,fatal,Aug,0
+Informacja i komunikacja,Information and communication,fatal,Sep,0
+Informacja i komunikacja,Information and communication,fatal,Oct,0
+Informacja i komunikacja,Information and communication,fatal,Nov,0
+Informacja i komunikacja,Information and communication,fatal,Dec,0
+Informacja i komunikacja,Information and communication,serious,Jan,0
+Informacja i komunikacja,Information and communication,serious,Feb,0
+Informacja i komunikacja,Information and communication,serious,Mar,0
+Informacja i komunikacja,Information and communication,serious,Apr,0
+Informacja i komunikacja,Information and communication,serious,May,0
+Informacja i komunikacja,Information and communication,serious,Jun,0
+Informacja i komunikacja,Information and communication,serious,Jul,1
+Informacja i komunikacja,Information and communication,serious,Aug,0
+Informacja i komunikacja,Information and communication,serious,Sep,0
+Informacja i komunikacja,Information and communication,serious,Oct,0
+Informacja i komunikacja,Information and communication,serious,Nov,2
+Informacja i komunikacja,Information and communication,serious,Dec,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Jan,61
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Feb,32
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Mar,42
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Apr,25
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,May,50
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Jun,45
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Jul,53
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Aug,34
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Sep,38
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Oct,46
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Nov,31
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,Dec,27
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Jan,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Feb,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Mar,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Apr,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,May,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Jun,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Jul,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Aug,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Sep,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Oct,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Nov,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,Dec,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Jan,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Feb,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Mar,1
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Apr,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,May,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Jun,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Jul,1
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Aug,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Sep,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Oct,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Nov,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,Dec,0
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Jan,58
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Feb,50
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Mar,61
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Apr,51
+Obsługa rynku nieruchomościΔ,Real estate activities,total,May,47
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Jun,46
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Jul,56
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Aug,44
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Sep,55
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Oct,55
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Nov,46
+Obsługa rynku nieruchomościΔ,Real estate activities,total,Dec,41
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Jan,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Feb,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Mar,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Apr,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,May,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Jun,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Jul,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Aug,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Sep,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Oct,1
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Nov,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,Dec,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Jan,1
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Feb,1
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Mar,1
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Apr,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,May,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Jun,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Jul,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Aug,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Sep,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Oct,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Nov,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,Dec,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Jan,86
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Feb,81
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Mar,71
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Apr,76
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,May,79
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Jun,80
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Jul,85
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Aug,69
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Sep,87
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Oct,92
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Nov,76
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,Dec,60
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Jan,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Feb,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Mar,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Apr,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,May,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Jun,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Jul,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Aug,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Sep,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Oct,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Nov,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,Dec,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Jan,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Feb,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Mar,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Apr,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,May,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Jun,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Jul,2
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Aug,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Sep,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Oct,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Nov,2
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,Dec,2
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Jan,235
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Feb,175
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Mar,176
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Apr,160
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,May,163
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Jun,169
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Jul,172
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Aug,175
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Sep,196
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Oct,192
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Nov,172
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,Dec,154
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Jan,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Feb,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Mar,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Apr,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,May,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Jun,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Jul,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Aug,2
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Sep,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Oct,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Nov,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,Dec,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Jan,3
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Feb,3
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Mar,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Apr,3
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,May,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Jun,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Jul,4
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Aug,5
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Sep,2
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Oct,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Nov,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,Dec,3
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Jan,233
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Feb,196
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Mar,234
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Apr,228
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,May,237
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Jun,266
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Jul,256
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Aug,202
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Sep,271
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Oct,260
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Nov,236
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,Dec,197
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Jan,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Feb,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Mar,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Apr,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,May,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Jun,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Jul,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Aug,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Sep,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Oct,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Nov,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,Dec,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Jan,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Feb,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Mar,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Apr,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,May,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Jun,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Jul,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Aug,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Sep,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Oct,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Nov,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,Dec,1
+Edukacja,Education,total,Jan,359
+Edukacja,Education,total,Feb,287
+Edukacja,Education,total,Mar,394
+Edukacja,Education,total,Apr,353
+Edukacja,Education,total,May,379
+Edukacja,Education,total,Jun,410
+Edukacja,Education,total,Jul,186
+Edukacja,Education,total,Aug,174
+Edukacja,Education,total,Sep,400
+Edukacja,Education,total,Oct,487
+Edukacja,Education,total,Nov,381
+Edukacja,Education,total,Dec,280
+Edukacja,Education,fatal,Jan,0
+Edukacja,Education,fatal,Feb,0
+Edukacja,Education,fatal,Mar,0
+Edukacja,Education,fatal,Apr,0
+Edukacja,Education,fatal,May,1
+Edukacja,Education,fatal,Jun,0
+Edukacja,Education,fatal,Jul,1
+Edukacja,Education,fatal,Aug,0
+Edukacja,Education,fatal,Sep,0
+Edukacja,Education,fatal,Oct,0
+Edukacja,Education,fatal,Nov,1
+Edukacja,Education,fatal,Dec,0
+Edukacja,Education,serious,Jan,0
+Edukacja,Education,serious,Feb,1
+Edukacja,Education,serious,Mar,0
+Edukacja,Education,serious,Apr,1
+Edukacja,Education,serious,May,2
+Edukacja,Education,serious,Jun,1
+Edukacja,Education,serious,Jul,0
+Edukacja,Education,serious,Aug,0
+Edukacja,Education,serious,Sep,1
+Edukacja,Education,serious,Oct,0
+Edukacja,Education,serious,Nov,0
+Edukacja,Education,serious,Dec,2
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Jan,676
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Feb,551
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Mar,627
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Apr,654
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,May,633
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Jun,669
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Jul,678
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Aug,618
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Sep,615
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Oct,682
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Nov,607
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,Dec,595
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Jan,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Feb,1
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Mar,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Apr,2
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,May,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Jun,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Jul,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Aug,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Sep,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Oct,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Nov,1
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,Dec,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Jan,1
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Feb,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Mar,2
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Apr,2
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,May,1
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Jun,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Jul,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Aug,1
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Sep,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Oct,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Nov,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,Dec,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Jan,55
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Feb,56
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Mar,52
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Apr,49
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,May,53
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Jun,53
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Jul,43
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Aug,36
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Sep,55
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Oct,73
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Nov,53
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,Dec,45
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Jan,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Feb,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Mar,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Apr,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,May,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Jun,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Jul,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Aug,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Sep,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Oct,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Nov,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,Dec,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Jan,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Feb,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Mar,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Apr,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,May,1
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Jun,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Jul,1
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Aug,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Sep,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Oct,1
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Nov,1
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,Dec,0
+Pozostała działalność usługowa,Other service activities,total,Jan,34
+Pozostała działalność usługowa,Other service activities,total,Feb,29
+Pozostała działalność usługowa,Other service activities,total,Mar,31
+Pozostała działalność usługowa,Other service activities,total,Apr,39
+Pozostała działalność usługowa,Other service activities,total,May,43
+Pozostała działalność usługowa,Other service activities,total,Jun,46
+Pozostała działalność usługowa,Other service activities,total,Jul,30
+Pozostała działalność usługowa,Other service activities,total,Aug,31
+Pozostała działalność usługowa,Other service activities,total,Sep,46
+Pozostała działalność usługowa,Other service activities,total,Oct,39
+Pozostała działalność usługowa,Other service activities,total,Nov,28
+Pozostała działalność usługowa,Other service activities,total,Dec,28
+Pozostała działalność usługowa,Other service activities,fatal,Jan,0
+Pozostała działalność usługowa,Other service activities,fatal,Feb,0
+Pozostała działalność usługowa,Other service activities,fatal,Mar,0
+Pozostała działalność usługowa,Other service activities,fatal,Apr,0
+Pozostała działalność usługowa,Other service activities,fatal,May,0
+Pozostała działalność usługowa,Other service activities,fatal,Jun,0
+Pozostała działalność usługowa,Other service activities,fatal,Jul,1
+Pozostała działalność usługowa,Other service activities,fatal,Aug,0
+Pozostała działalność usługowa,Other service activities,fatal,Sep,0
+Pozostała działalność usługowa,Other service activities,fatal,Oct,0
+Pozostała działalność usługowa,Other service activities,fatal,Nov,0
+Pozostała działalność usługowa,Other service activities,fatal,Dec,0
+Pozostała działalność usługowa,Other service activities,serious,Jan,2
+Pozostała działalność usługowa,Other service activities,serious,Feb,0
+Pozostała działalność usługowa,Other service activities,serious,Mar,0
+Pozostała działalność usługowa,Other service activities,serious,Apr,0
+Pozostała działalność usługowa,Other service activities,serious,May,0
+Pozostała działalność usługowa,Other service activities,serious,Jun,0
+Pozostała działalność usługowa,Other service activities,serious,Jul,1
+Pozostała działalność usługowa,Other service activities,serious,Aug,0
+Pozostała działalność usługowa,Other service activities,serious,Sep,0
+Pozostała działalność usługowa,Other service activities,serious,Oct,0
+Pozostała działalność usługowa,Other service activities,serious,Nov,0
+Pozostała działalność usługowa,Other service activities,serious,Dec,0

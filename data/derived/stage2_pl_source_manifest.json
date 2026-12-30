@@ -1,0 +1,438 @@
+{
+ "generated_at": "2026-12-31 05:29:22",
+ "candidate": "round-030 candidate 2: Poland GUS accidents at work 2024-2025 measurement audit",
+ "stage1_sources": [
+  {
+   "file": "PL_GUS_2024_dane.xlsx",
+   "bytes": 65023,
+   "sha256": "eab312b9b7a3b32bc33c31a0aa0c83222577ee4fd222fdee59a2015a08d43efc",
+   "kind": "chart_data",
+   "year": 2024,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/18/1/wypadki_przy_pracy_2024_dane_do_map_i_wykresow.xlsx",
+   "note": "chart and map data 2024 edition",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_2024_report.pdf",
+   "bytes": 1984591,
+   "sha256": "1a910b95717a2a53e50598e533c30b19b0d63c3c7eb995644096b7805fc6d143",
+   "kind": "annual_report",
+   "year": 2024,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/18/1/wypadki_przy_pracy_2024.pdf",
+   "note": "45 pages, bilingual PL/EN",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_2024_report_page.raw",
+   "bytes": 63217,
+   "sha256": "b610c75f67289376cfdb3f8fb53b96121c36947a3af275ef1ddd9f26ef10b0f2",
+   "kind": "webpage",
+   "year": 2024,
+   "url": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2024-r-,4,18.html",
+   "note": "HTML snapshot of 2024 report page",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_2024_tablice.xlsx",
+   "bytes": 815095,
+   "sha256": "3edda99d1bfe0aefd169664af381a65633da68c8315fe28081fffb5d65ab223b",
+   "kind": "table_workbook",
+   "year": 2024,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/18/1/wypadki_przy_pracy_2024_tablice.xlsx",
+   "note": "42 sheets (tabl.38 has trailing space), 2024 edition tables",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_2025_dane.xlsx",
+   "bytes": 71987,
+   "sha256": "da7eb0b43d3a0cd6dfc6f911a2655d5da7fbdcf1e11733f7e5bc9ac102bd5427",
+   "kind": "chart_data",
+   "year": 2025,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/19/1/wypadki_przy_pracy_w_2025_dane_do_map_i_wykresow.xlsx",
+   "note": "17 sheets, charts and maps data",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_2025_file1.bin",
+   "bytes": 302190,
+   "sha256": "c9a0c017b42c4a7f9938c2a082fd7435df566c0d07561a112e103493c28c1c4e",
+   "kind": "press_release_pdf",
+   "year": 2025,
+   "url": "https://new.stat.gov.pl/sites/default/files/2026-04/Wypadki%20przy%20pracy%20w%202025%20r.%20%20profil%20statystycznego%20poszkodowanego.pdf",
+   "note": "1 page, 16.04.2026 press release based on preliminary 2025 data",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_2025_report.pdf",
+   "bytes": 2392118,
+   "sha256": "fbce95377dded9d6febdee5e0dfeddf91bae94470445d0447dac721643defb1b",
+   "kind": "annual_report",
+   "year": 2025,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/19/1/wypadki_przy_pracy_w_2025_r..pdf",
+   "note": "45 pages, bilingual PL/EN, preface November 2026",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_2025_report_page.raw",
+   "bytes": 62604,
+   "sha256": "200b2b20adf41703baf0d1f783bdea18a59660c8e418ea1e06f9658cb28fd196",
+   "kind": "webpage",
+   "year": 2025,
+   "url": "https://stat.gov.pl/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html",
+   "note": "HTML snapshot of 2025 report page",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_2025_tablice.xlsx",
+   "bytes": 826349,
+   "sha256": "ce73e32b51eb562e5d95b47bae28b75d0c24ebe3e875be9509985f3a45aa23b7",
+   "kind": "table_workbook",
+   "year": 2025,
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/19/1/wypadki_przy_pracy_w_2025_tablice.xlsx",
+   "note": "43 sheets, 2025 edition tables",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_GUS_press_wypadki.raw",
+   "bytes": 73043,
+   "sha256": "5abf1b933d318eeed6e6eb00889e720f4a6f29bcf34d607071b7918a26b2ed19",
+   "kind": "webpage",
+   "year": 2025,
+   "url": "https://new.stat.gov.pl/informacje-prasowe/wypadki-przy-pracy-w-2025-r-profil-statystycznego-poszkodowanego",
+   "note": "HTML snapshot of press release page",
+   "sha256_matches_stage2_recheck": true
+  },
+  {
+   "file": "PL_stat_gov.raw",
+   "bytes": 141342,
+   "sha256": "b8fd1bd4d62b67deadb6c658eb7bbe240e0240804b933ecaa553e6b38567d065",
+   "kind": "webpage",
+   "year": 2025,
+   "url": "https://new.stat.gov.pl/",
+   "note": "Statistics Poland portal frontpage snapshot (navigation to report archive)",
+   "sha256_matches_stage2_recheck": true
+  }
+ ],
+ "stage1_derived_text": [
+  {
+   "file": "text/PL_GUS_2024_report.pdf.txt",
+   "bytes": 94708,
+   "sha256": "9eef9ab03a648f7d2b6bb38d9f21c9655c893a102345c7682a4886408f5d2ddf",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/PL_GUS_2025_file1.bin.txt",
+   "bytes": 2753,
+   "sha256": "a54f02f42c24c2a8dafb4c78cd395a4cd9d4ea24a929aa6416b91fa846ddea94",
+   "kind": "derived_text"
+  },
+  {
+   "file": "text/PL_GUS_2025_report.pdf.txt",
+   "bytes": 99126,
+   "sha256": "354f3dfb985bf5638110c22ce80454f60ac237168baee2fbc91a852e1c4cbff8",
+   "kind": "derived_text"
+  }
+ ],
+ "historical_sources": [
+  {
+   "year": 2011,
+   "file": "PL_GUS_2011_pw_wypadki_przy_pracy_2011.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/7/1/pw_wypadki_przy_pracy_2011.pdf",
+   "bytes": 1780524,
+   "sha256": "8a193b873e15f2690335406539724260beab752476508121cc049428b35d4aa8",
+   "status": "ok"
+  },
+  {
+   "year": 2012,
+   "file": "PL_GUS_2012_pw_wypadki_przy_pracy_w_2012.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/5/1/pw_wypadki_przy_pracy_w_2012.pdf",
+   "bytes": 2180186,
+   "sha256": "bf8fb63fdab5ba0d475d00e94f22f3d366edce413a57ced6253d9a8ed2103f8c",
+   "status": "ok"
+  },
+  {
+   "year": 2013,
+   "file": "PL_GUS_2013_pw_wypadki_przy_pracy_w_2013.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/6/3/pw_wypadki_przy_pracy_w_2013.pdf",
+   "bytes": 2365982,
+   "sha256": "67e8855673d20b8027764e969e3e42ecda8303c50c72b95b0e72743dd77db1b4",
+   "status": "ok"
+  },
+  {
+   "year": 2013,
+   "file": "PL_GUS_2013_wypadki_przy_pracy_w_2013_r.__excel__internet.xls",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/6/3/wypadki_przy_pracy_w_2013_r.__excel__internet.xls",
+   "bytes": 965120,
+   "sha256": "d80ab2365796fcfb941eab52b5a9c19802ddc8d4d2da4e42c5a8e9759df24f1d",
+   "status": "ok"
+  },
+  {
+   "year": 2014,
+   "file": "PL_GUS_2014_wypadki_przy_pracy_w_2014.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/8/1/wypadki_przy_pracy_w_2014.pdf",
+   "bytes": 4274459,
+   "sha256": "83361a7d5f583947190cc077dd7f217bf58eb19e60d03f5fcdeb43b91f65d2d8",
+   "status": "ok"
+  },
+  {
+   "year": 2014,
+   "file": "PL_GUS_2014_wypadki_przy_pracy_w_2014_tabele.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/8/1/wypadki_przy_pracy_w_2014_tabele.xlsx",
+   "bytes": 583390,
+   "sha256": "a4f67ad1855f8ddc8c8411bade7d395ce1f3625a8d0642fd7ca43544885cfdde",
+   "status": "ok"
+  },
+  {
+   "year": 2015,
+   "file": "PL_GUS_2015_pw_wypadki_przy_pracy_w_2015.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/9/1/pw_wypadki_przy_pracy_w_2015.pdf",
+   "bytes": 7182219,
+   "sha256": "07930747d9c2c9bd622d133864791be8576124c11fb9b821604e31088991396b",
+   "status": "ok"
+  },
+  {
+   "year": 2015,
+   "file": "PL_GUS_2015_wypadki_przy_pracy_w_2015_r__-_tablice_do_internetu.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/9/1/wypadki_przy_pracy_w_2015_r__-_tablice_do_internetu.xlsx",
+   "bytes": 625434,
+   "sha256": "64194581564bc31f3a2396e594a197dfb792b7951b7f2776cbcc25387a1415f9",
+   "status": "ok"
+  },
+  {
+   "year": 2016,
+   "file": "PL_GUS_2016_pw_wypadki_przy_pracy_w_2016.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/10/1/pw_wypadki_przy_pracy_w_2016.pdf",
+   "bytes": 7891074,
+   "sha256": "d5f6db0ebb4255306d5c1b2c8f9a42880d634c189d4d7cab9559ce3b25e8eb73",
+   "status": "ok"
+  },
+  {
+   "year": 2016,
+   "file": "PL_GUS_2016_tablice_wypadki_przy_pracy_w_2016.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/10/1/tablice_wypadki_przy_pracy_w_2016.xlsx",
+   "bytes": 629477,
+   "sha256": "43c0ffef8a733ff3ab41658531b96eaa9307b44687124fa9f0e9879762d9ea5c",
+   "status": "ok"
+  },
+  {
+   "year": 2017,
+   "file": "PL_GUS_2017_tablice_wypadki_przy_pracy_w_2017.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/11/1/tablice_wypadki_przy_pracy_w_2017.xlsx",
+   "bytes": 598061,
+   "sha256": "1f5c5207b7f4b552c8831a2c4752c419e7ac01c026f085c8f93d0d251f1c33ae",
+   "status": "ok"
+  },
+  {
+   "year": 2017,
+   "file": "PL_GUS_2017_wypadki_przy_pracy_w_2017_roku_zakladki.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/11/1/wypadki_przy_pracy_w_2017_roku_zakladki.pdf",
+   "bytes": 1717772,
+   "sha256": "4dec438a07ed4b05d33537ed1ac547411069b68d2b077b700aa0870ac3712577",
+   "status": "ok"
+  },
+  {
+   "year": 2018,
+   "file": "PL_GUS_2018_wypadki_przy_pracy_w_2018.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/12/1/wypadki_przy_pracy_w_2018.pdf",
+   "bytes": 1106136,
+   "sha256": "b84061da690bea792b1b6cfd3410857324ddd4f5ede556bad443d6cb27265732",
+   "status": "ok"
+  },
+  {
+   "year": 2018,
+   "file": "PL_GUS_2018_wypadki_przy_pracy_w_2018_tablice.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/12/1/wypadki_przy_pracy_w_2018_tablice.xlsx",
+   "bytes": 1165649,
+   "sha256": "53ad3111e36acca90d5a4345bac95946563a1dcbb093326960c4998a0523face",
+   "status": "ok"
+  },
+  {
+   "year": 2019,
+   "file": "PL_GUS_2019_tablice_-_wypadki_przy_pracy_w_2019.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/13/1/tablice_-_wypadki_przy_pracy_w_2019.xlsx",
+   "bytes": 1017962,
+   "sha256": "7ea3e7256102f2e2d0665f4085b95409f11e3a8586feab55125f546f919318f2",
+   "status": "ok"
+  },
+  {
+   "year": 2019,
+   "file": "PL_GUS_2019_wypadki_przy_pracy_2019.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/13/1/wypadki_przy_pracy_2019.pdf",
+   "bytes": 3421055,
+   "sha256": "9edf5fe1e993a26ada3a1f4d63f5fb9c0097b170aca9bf71c318adb0605a5d53",
+   "status": "ok"
+  },
+  {
+   "year": 2020,
+   "file": "PL_GUS_2020_dane_do_wykresow_i_map_2020.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/14/1/dane_do_wykresow_i_map_2020.xlsx",
+   "bytes": 55700,
+   "sha256": "3faf9f8f1894c10315180bb9a20838fd4516fd3fff297d9c9f050f6821b856b2",
+   "status": "ok"
+  },
+  {
+   "year": 2020,
+   "file": "PL_GUS_2020_tablice_wypadki_przy_pracy_w_2020.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/14/1/tablice_wypadki_przy_pracy_w_2020.xlsx",
+   "bytes": 904506,
+   "sha256": "4e117635f9f30a90bae7b7993a0358a04d14353789a2a3c01459de62ab766ca2",
+   "status": "ok"
+  },
+  {
+   "year": 2020,
+   "file": "PL_GUS_2020_wypadki_przy_pracy_2020_okl.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/14/1/wypadki_przy_pracy_2020_okl.pdf",
+   "bytes": 770974,
+   "sha256": "e8ad21f236de148cc409fd13b498eb9055b1adf1e5704413c1b7c6d285a31086",
+   "status": "ok"
+  },
+  {
+   "year": 2021,
+   "file": "PL_GUS_2021_dane_do_wykresow_i_map_2021.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/15/1/dane_do_wykresow_i_map_2021.xlsx",
+   "bytes": 60008,
+   "sha256": "255249a995084784c83fff25757933cfa833240588878c813206ece4612b1eaf",
+   "status": "ok"
+  },
+  {
+   "year": 2021,
+   "file": "PL_GUS_2021_tablice_wypadki_przy_pracy_2021.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/15/1/tablice_wypadki_przy_pracy_2021.xlsx",
+   "bytes": 916905,
+   "sha256": "deda07cbfb9c9e7c2c9e18b55ef6831da94dd5bc96579cf5e4f38a1578277814",
+   "status": "ok"
+  },
+  {
+   "year": 2021,
+   "file": "PL_GUS_2021_wypadki_przy_pracy_w_2021_roku.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/15/1/wypadki_przy_pracy_w_2021_roku.pdf",
+   "bytes": 1951212,
+   "sha256": "28d2f632428063acba8b4b09cc30c0308257b341ed2b25f74c43c2b62c3421bb",
+   "status": "ok"
+  },
+  {
+   "year": 2022,
+   "file": "PL_GUS_2022_dane_do_wykresow_i_map_wypadki_przy_pracy_w_2022.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/16/1/dane_do_wykresow_i_map_wypadki_przy_pracy_w_2022.xlsx",
+   "bytes": 64719,
+   "sha256": "8b59d3954b4f312c8528eb0f150b27ff7e33b0b8c3df134c3b6bde21c3f3aee1",
+   "status": "ok"
+  },
+  {
+   "year": 2022,
+   "file": "PL_GUS_2022_tablice_wypadki_przy_pracy_2022.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/16/1/tablice_wypadki_przy_pracy_2022.xlsx",
+   "bytes": 916919,
+   "sha256": "76e1db43be57cafa34c7966d05c6a34b0557cf0178b378978ae7a2a226225f74",
+   "status": "ok"
+  },
+  {
+   "year": 2022,
+   "file": "PL_GUS_2022_wypadki_przy_pracy_w_2022_r..pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/16/1/wypadki_przy_pracy_w_2022_r..pdf",
+   "bytes": 1983199,
+   "sha256": "c876939a89958f9295fb49e2bc95a0295cb141a211aa59e9b4b2b1a2caf10b36",
+   "status": "ok"
+  },
+  {
+   "year": 2023,
+   "file": "PL_GUS_2023_wypadki_przy_pracy_w_2023_r..pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/17/1/wypadki_przy_pracy_w_2023_r..pdf",
+   "bytes": 1791506,
+   "sha256": "85869189a4ec4d552f36947e755887620fca5652be1141957f935f2647c99d85",
+   "status": "ok"
+  },
+  {
+   "year": 2023,
+   "file": "PL_GUS_2023_wypadki_przy_pracy_w_2023_r._dane.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/17/1/wypadki_przy_pracy_w_2023_r._dane.xlsx",
+   "bytes": 66219,
+   "sha256": "7be97f02d45df8b6e7b89e0a77f28423de5a976966aa1cc6f1f1854404648b23",
+   "status": "ok"
+  },
+  {
+   "year": 2023,
+   "file": "PL_GUS_2023_wypadki_przy_pracy_w_2023_r._tablice.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/17/1/wypadki_przy_pracy_w_2023_r._tablice.xlsx",
+   "bytes": 869434,
+   "sha256": "6e05560ef5b4f2adae6bfa848b08b10c57df7a67204eba271ef711a4644a90d5",
+   "status": "ok"
+  },
+  {
+   "year": 2024,
+   "file": "PL_GUS_2024_wypadki_przy_pracy_2024.pdf",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/18/1/wypadki_przy_pracy_2024.pdf",
+   "bytes": 1984591,
+   "sha256": "1a910b95717a2a53e50598e533c30b19b0d63c3c7eb995644096b7805fc6d143",
+   "status": "ok"
+  },
+  {
+   "year": 2024,
+   "file": "PL_GUS_2024_wypadki_przy_pracy_2024_tablice.xlsx",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5476/4/18/1/wypadki_przy_pracy_2024_tablice.xlsx",
+   "bytes": 815095,
+   "sha256": "3edda99d1bfe0aefd169664af381a65633da68c8315fe28081fffb5d65ab223b",
+   "status": "ok"
+  }
+ ],
+ "employment_sources": [
+  {
+   "file": "PL_GUS_pracujacy_2022_info.pdf",
+   "bytes": 8448211,
+   "sha256": "5deb1f7914cbec6123fa56e04bbbbefcb4ba10bc86a9138fdd13ef69d94b577b",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5474/7/20/1/informacja_statystyczna_pracujacy_w_gospodarce_narodowej_w_2022_r.pdf",
+   "kind": "gus_employment"
+  },
+  {
+   "file": "PL_GUS_pracujacy_2022_tablice.xlsx",
+   "bytes": 1650911,
+   "sha256": "3f15a2478543ae2379516e42b15d6c431afbc5e9b59d08522b6e7813d9495112",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5474/7/20/1/pracujacy_w_gospodarce_narodowej_w_2022_roku_tablice.xlsx",
+   "kind": "gus_employment"
+  },
+  {
+   "file": "PL_GUS_pracujacy_2023.xlsx",
+   "bytes": 1970166,
+   "sha256": "4b3c9c01cc0d25c1ef7d511c86f437a50b7687b2ed58f5d0a5a821407ecaffe8",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5474/7/21/1/pracujacy_w_gospodarce_narodowej_w_2023.xlsx",
+   "kind": "gus_employment"
+  },
+  {
+   "file": "PL_GUS_pracujacy_dec2024.pdf",
+   "bytes": 860756,
+   "sha256": "506d34fd62f59f0f525aa7d34e157fe2fef7e4a79e3c28a98233a37396fa8af1",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5474/27/25/1/pracujacy_w_gospodarce_narodowej_w_polsce_w_grudniu_2024_r..pdf",
+   "kind": "gus_employment"
+  },
+  {
+   "file": "PL_GUS_pracujacy_dec2025.pdf",
+   "bytes": 579478,
+   "sha256": "4c8c69186460fd4cdbe7a0fa4e1602d54e6be4bca65ee91af717c6fb6e3c7843",
+   "url": "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5474/27/37/1/pracujacy_w_gospodarce_narodowej_w_polsce_w_grudniu_2025.pdf",
+   "kind": "gus_employment"
+  }
+ ],
+ "external_sources": [
+  {
+   "file": "PL_eurostat_hsw_n2_01.json",
+   "bytes": 46008,
+   "sha256": "5dcb5ad6b0e4a9492ee4403234f38ea096bf080235f1fad3064cffc9c9290b8a",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_01?format=JSON&lang=EN&geo=PL&sinceTimePeriod=2021",
+   "kind": "eurostat_esaw"
+  },
+  {
+   "file": "PL_eurostat_hsw_n2_02.json",
+   "bytes": 17646,
+   "sha256": "7ad6e139417902f392fcc28a89a995b444d0dcff7719dba9958f0f0e7d917e0d",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hsw_n2_02?format=JSON&lang=EN&geo=PL&sinceTimePeriod=2021",
+   "kind": "eurostat_esaw"
+  }
+ ],
+ "counts": {
+  "stage1_sources": 11,
+  "historical": 30,
+  "employment": 5,
+  "external": 2
+ },
+ "total_new_files": 37
+}

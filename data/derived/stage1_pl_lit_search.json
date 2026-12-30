@@ -1,0 +1,235 @@
+{
+  "generated_at": "2026-12-31",
+  "candidate": "round-030 candidate 2: Poland GUS Accidents at work 2024-2025 measurement audit",
+  "tools": ["paper_search", "paper_get", "paper_cite", "cite_batch", "retraction_check"],
+  "queries": [
+    {
+      "id": "Q1",
+      "query": "Poland accidents at work statistics GUS reporting quality measurement audit",
+      "sources_requested": ["openalex", "crossref", "pubmed", "europepmc"],
+      "sources_answered": ["OpenAlex", "Crossref", "Europe PMC"],
+      "results": 10,
+      "note": "无同题测量审计；最相关为 Binder 2025 远程工作 GUS 数据描述与 Ambroziak 2026 拆除工程 OHS，均不审计 GUS 表册"
+    },
+    {
+      "id": "Q2",
+      "query": "Wypadki przy pracy Poland occupational injury statistics incidence rate reporting",
+      "sources_requested": ["openalex", "crossref", "pubmed", "europepmc"],
+      "sources_answered": ["OpenAlex", "Crossref"],
+      "results": 10,
+      "note": "命中 Jurek 2017 农业致命事故酒精、Kruzel 2024 建筑业 2011–2022 描述、Małysa 2023 建筑业 RR、Ordysiński 2023 统计数据库概率与严重度"
+    },
+    {
+      "id": "Q3",
+      "query": "underreporting occupational accidents official statistics Eurostat ESAW Poland",
+      "sources_requested": ["openalex", "crossref", "pubmed", "europepmc"],
+      "sources_answered": ["OpenAlex", "Europe PMC"],
+      "results": 9,
+      "note": "Crossref fetch failed；命中 Gjertsen 2022 挪威捕获再捕获、Merisalu 2019 欧洲农业统计差异、Cockburn 2010 自雇者方法、Delijewska 2026 波兰采石场 2002–2025"
+    },
+    {
+      "id": "Q4",
+      "query": "official statistics quality assurance framework data audit injury surveillance",
+      "sources_requested": ["openalex", "crossref", "pubmed", "europepmc"],
+      "sources_answered": ["OpenAlex", "Europe PMC"],
+      "results": 10,
+      "note": "Crossref fetch failed；未命中直接同题；命中伤害监测数据字典与漏报类方法文献"
+    },
+    {
+      "id": "Q5",
+      "query": "occupational accident reporting obligation Poland ZUS PIP under-registration work accidents",
+      "sources_requested": ["openalex", "crossref", "pubmed", "europepmc"],
+      "sources_answered": ["OpenAlex"],
+      "results": 4,
+      "note": "Crossref fetch failed；无相关命中"
+    },
+    {
+      "id": "Q6",
+      "query": "measurement audit official work accident statistics time series consistency denominator",
+      "sources_requested": ["openalex", "crossref", "pubmed", "europepmc"],
+      "sources_answered": ["OpenAlex", "Crossref", "Europe PMC"],
+      "results": 10,
+      "note": "未命中波兰工作事故同题；命中巴西平交道口 2004–2026 官方统计一致性分析等邻域"
+    },
+    {
+      "id": "Q7",
+      "query": "accidents at work Poland statistical analysis number of injured 2020 2021 2022 2023",
+      "sources_requested": ["openalex", "crossref", "pubmed", "europepmc"],
+      "sources_answered": ["OpenAlex", "Europe PMC"],
+      "results": 10,
+      "note": "Crossref fetch failed；命中 Małysa 2024 矿业就业收缩与事故风险、Małysa 2020 钢铁业预测模型、Kania 2023 单一制造企业事故分析"
+    },
+    {
+      "id": "Q8",
+      "query": "Polish occupational safety statistics data quality fatal accidents retrospective",
+      "sources_requested": ["openalex", "crossref", "pubmed", "europepmc"],
+      "sources_answered": ["OpenAlex", "Europe PMC"],
+      "results": 10,
+      "note": "Crossref fetch failed；命中土耳其与综合 OHS 文献，无波兰 GUS 审计"
+    },
+    {
+      "id": "Q9",
+      "query": "\"International Journal of Injury Control and Safety Promotion\" occupational injury workers (year_from 2021)",
+      "sources_requested": ["openalex", "crossref"],
+      "sources_answered": ["OpenAlex", "Crossref"],
+      "results": 12,
+      "note": "用于目标刊 ICSP 本刊自引预核；命中 Liu 2025、Banerjee 2023/2025、Tiwari 2025 等"
+    },
+    {
+      "id": "Q10",
+      "query": "workplace injury surveillance data underreporting official records International Journal of Injury Control and Safety Promotion",
+      "sources_requested": ["openalex", "crossref", "pubmed"],
+      "sources_answered": ["OpenAlex", "Crossref"],
+      "results": 15,
+      "note": "命中 Nenonen 2011 芬兰地方政府职业事故与国家统计利用、Wiatrowski 2014 美国数据完整性"
+    }
+  ],
+  "not_searched": ["Semantic Scholar", "DBLP", "CNKI", "Scopus", "Web of Science", "Embase"],
+  "search_limits": "Semantic Scholar 未请求；Crossref 在 Q3 至 Q8 多次 fetch failed；未下载或阅读任何波兰 GUS 主题同业全文；仅核验元数据与摘要（Gjertsen 2022、Merisalu 2019 等摘要含关键数字）。",
+  "closest_records": [
+    {
+      "title": "Variation in Eurostat and national statistics of accidents in agriculture",
+      "authors": "Eda Merisalu, Jarkko Leppälä, Martina Carola Jakob, Risto Heikki Rautiainen",
+      "year": 2019,
+      "venue": "Agronomy Research / EMU DSpace record",
+      "doi": "10.15159/ar.19.190",
+      "cited_by": 45,
+      "found_in": ["OpenAlex"],
+      "abstract_fact": "Eurostat 与各国统计在农业事故上多例不一致；波兰在 Eurostat 仅报告 4 起农业死亡而耕地与农场规模相近的德国为 89 起（德国本国来源 160 起）；讨论农场结构、参考人群、漏报、纳入排除标准与使用者解读五类原因。",
+      "relation": "只做 2013 年农业横断面与 Eurostat 对照；不审计波兰 GUS 全部门类 2024–2025 表册、发生率分母、发生年与登记年差异或初步与终值修订。"
+    },
+    {
+      "title": "Accuracy of fatal occupational injury registration in a high-income country: A comparison of two-source capture-recapture estimates with the number of cases identified in four register systems in Norway, 2000–2003",
+      "authors": "Finn Gjertsen, Johan Lund, Ebba L. Wergeland",
+      "year": 2022,
+      "venue": "Global Epidemiology",
+      "doi": "10.1016/j.gloepi.2022.100072",
+      "pmid": "37637028",
+      "cited_by": 2,
+      "found_in": ["OpenAlex", "Crossref", "Europe PMC"],
+      "abstract_fact": "挪威劳动监察 2000–2003 登记 171 起职业伤害死亡，四登记系统共 246 例，捕获再捕获估计 246 与 265，劳监登记低 44%。",
+      "relation": "挪威四登记系统捕获再捕获估计；不覆盖波兰 GUS 或统计表册测量审计。"
+    },
+    {
+      "title": "Wypadki przy pracy w branży budowlanej w latach 2011-2022",
+      "authors": "Robert Kruzel, Joanna Fik",
+      "year": 2024,
+      "venue": "Przegląd Budowlany",
+      "doi": "10.5604/01.3001.0054.4887",
+      "cited_by": 0,
+      "found_in": ["OpenAlex"],
+      "abstract_fact": "分析 2011–2022 年波兰建筑业工作事故数据的变化方向与速度并提出预防建议。",
+      "relation": "仅建筑业描述与趋势；不审计 GUS 全部门类表册、闭合、分母与修订。"
+    },
+    {
+      "title": "Szacowanie prawdopodobieństwa wystąpienia i ciężkości wypadku przy pracy na podstawie analizy danych statystycznych",
+      "authors": "Szymon Ordysiński (CIOP-PIB)",
+      "year": 2023,
+      "venue": "Occupational Safety – Science and Practice",
+      "doi": "10.54215/bp.2023.10.21.ordysinski",
+      "cited_by": 0,
+      "found_in": ["OpenAlex", "Crossref"],
+      "abstract_fact": "整合两个国家数据库并识别代表性职业群体，估计工作事故发生概率与严重度。",
+      "relation": "使用国家统计建模概率与严重度；不审计统计产品本身。"
+    },
+    {
+      "title": "Accident Identification and Hazard Classification in Polish Quarries (2002–2025)",
+      "authors": "Barbara Delijewska, Justyna Woźniak, Paweł Strzałkowski",
+      "year": 2026,
+      "venue": "Sustainability",
+      "doi": "10.3390/su182211688",
+      "cited_by": 1,
+      "found_in": ["OpenAlex", "Crossref"],
+      "abstract_fact": "用波兰矿业管理局与地质研究所 2002–2025 记录，以产量、矿场数和就业归一化事故指标，指出绝对计数掩盖风险动态。",
+      "relation": "采石场行业归一化指标；不使用或审计 GUS Wypadki przy pracy 表册。"
+    },
+    {
+      "title": "The impact of employment restriction on the risk of an accident at work in the mining industry in Poland",
+      "authors": "Tomasz Małysa, Krzysztof Nowacki, Karolina Łakomy, S. Lykholat",
+      "year": 2024,
+      "venue": "Production Engineering Archives",
+      "doi": "10.30657/pea.2024.30.6",
+      "cited_by": 5,
+      "found_in": ["OpenAlex"],
+      "abstract_fact": "2006–2020 年矿业就业下降 30% 期间相对风险 RR 由 1.28 升至 2.33，致命事故 RR 在 2019 年升至 8.22，提出 14 万就业阈值。",
+      "relation": "矿业行业就业—风险关联分析；不做全经济表册测量审计。"
+    },
+    {
+      "title": "Relative Risk (RR) Analysis and Prediction as Part of Assessing Occupational Safety and Determining Priorities for Action in Occupational Health and Safety in the Construction Industry in Poland",
+      "authors": "Tomasz Małysa",
+      "year": 2023,
+      "venue": "Buildings",
+      "doi": "10.3390/buildings13051304",
+      "cited_by": 13,
+      "found_in": ["OpenAlex", "Crossref"],
+      "abstract_fact": "2006–2021 年波兰建筑业受伤人数 RR 分析与 Brown/Winters 预测。",
+      "relation": "仅建筑业 RR 预测；不审计 GUS 统计口径与分母。"
+    },
+    {
+      "title": "Fatal accidents at work in agriculture associated with alcohol intoxication in Lower Silesia in Poland",
+      "authors": "Tomasz Jurek, Marta Rorat",
+      "year": 2017,
+      "venue": "Medycyna Pracy",
+      "doi": "10.13075/mp.5893.00430",
+      "pmid": "28245001",
+      "cited_by": 15,
+      "found_in": ["OpenAlex", "Crossref", "Europe PMC"],
+      "abstract_fact": "1991–2014 年 18,935 份法医尸检中 98 例农场致死事故，41.8% 血醇阳性。",
+      "relation": "法医个案登记与酒精暴露；不涉 GUS 表册测量审计。"
+    },
+    {
+      "title": "A review of methods used across Europe to estimate work-related accidents and illnesses among the self-employed",
+      "authors": "W. C. Cockburn, D. Treutlein, Jaroslav Heinrich, Antti Karjalainen, Stefan Kaluza, Anthony J. Papale, Mark Verjans",
+      "year": 2010,
+      "venue": "EU-OSHA report",
+      "doi": "10.2802/39479",
+      "cited_by": 10,
+      "found_in": ["OpenAlex"],
+      "abstract_fact": "综述欧盟自雇者工作相关事故与疾病估计方法，自雇者长期处于 OSH 法规覆盖之外，集中于农业、渔业、建筑与运输。",
+      "relation": "自雇者覆盖方法综述；不审计波兰 GUS 2024–2025 表册（波兰自雇表 36 与农场表 37 单独覆盖）。"
+    },
+    {
+      "title": "Audit sampling as a quality standard for multisource official statistics",
+      "authors": "Li-Chun Zhang",
+      "year": 2023,
+      "venue": "Spanish Journal of Statistics",
+      "doi": "10.37830/sjs.2023.1.05",
+      "cited_by": 8,
+      "found_in": ["OpenAlex", "Crossref"],
+      "abstract_fact": "提出现代多源官方统计的审计抽样推断作为质量保证标准。",
+      "relation": "方法学参照；非波兰工作事故审计。"
+    },
+    {
+      "title": "Recommendations on quality assurance for official statistics",
+      "authors": "United Nations",
+      "year": 2019,
+      "venue": "United Nations eBooks",
+      "doi": "10.18356/4388dfd2-en",
+      "cited_by": 0,
+      "found_in": ["OpenAlex", "Crossref"],
+      "abstract_fact": "官方统计质量保证建议（索引无摘要）。",
+      "relation": "规范参照。"
+    },
+    {
+      "title": "Occupational accidents in the Finnish local government sector: Utilisation of national statistics",
+      "authors": "Noora Nenonen",
+      "year": 2011,
+      "venue": "International Journal of Injury Control and Safety Promotion",
+      "doi": "10.1080/17457300.2011.589005",
+      "cited_by": 7,
+      "found_in": ["OpenAlex", "Crossref", "Europe PMC"],
+      "abstract_fact": "芬兰地方政府部门 2004 年职业事故与雇员数据比较，指出按职业类别计算事故率困难，需要统一各数据源的职业分类。",
+      "relation": "目标刊 ICSP 本刊自引候选；国家统计利用与分母一致性，主题相邻但非波兰。"
+    }
+  ],
+  "target_journal_self_citations": [
+    {"doi": "10.1080/17457300.2025.2568563", "title": "A data-driven analysis of industry-specific occupational injury risks and patterns", "year": 2025, "verified": "cite_batch ok; retraction_check clear"},
+    {"doi": "10.1080/17457300.2025.2486618", "title": "An analysis of occupational illness and injuries of the industrial workers in slums", "year": 2025, "verified": "cite_batch ok; retraction_check clear"},
+    {"doi": "10.1080/17457300.2023.2258511", "title": "Whether occupational injuries of the industrial workers can be prevented: an analysis from the slums of West Bengal-India?", "year": 2023, "verified": "cite_batch ok; retraction_check clear"},
+    {"doi": "10.1080/17457300.2011.589005", "title": "Occupational accidents in the Finnish local government sector: Utilisation of national statistics", "year": 2011, "verified": "cite_batch ok; retraction_check clear"},
+    {"doi": "10.1080/17457300.2015.1088038", "title": "A study of the effect of OHSAS 18001 on the occupational injury rate in Iran", "year": 2015, "verified": "cite_batch ok; retraction_check clear"},
+    {"doi": "10.1080/17457300.2014.992353", "title": "Capture and surveillance of quad-bike (ATV)-related injuries in administrative data collections", "year": 2015, "verified": "cite_batch ok; retraction_check clear"},
+    {"doi": "10.1080/17457300.2018.1431944", "title": "Informal work-related injuries: a one year prospective study in a rural community in Serbia", "year": 2018, "verified": "cite_batch ok; retraction_check clear"}
+  ],
+  "gap_statement": "在已查索引与关键词范围内，未检到对波兰 GUS《Wypadki przy pracy》2024–2025 表册、新闻稿与年报做测量审计的同行评议论文；最接近的波兰文献是建筑业、矿业、农业或采石场的行业描述/建模，不使用或审计 GUS 全经济表册的分母、闭合、发生年与登记年差异或初步终值修订。"
+}

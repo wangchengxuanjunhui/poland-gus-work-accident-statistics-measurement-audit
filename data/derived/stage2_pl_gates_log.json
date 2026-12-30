@@ -1,0 +1,145 @@
+{
+  "docs": {
+    "分析计划.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_check_分析计划.log",
+        "excerpt": "字数: 2835\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\gate_text_分析计划.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-波兰GUS工作事故统计测量审计\\分析计划.md（3186 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_gate_分析计划.log",
+        "excerpt": " 11.0（69 字）\n- P24 [GREEN] 16.0（85 字）\n- P25 [GREEN] 19.0（104 字）\n- P26 [GREEN] 12.5（63 字）\n- P27 [GREEN] 11.0（53 字）\n- P28 [GREEN] 15.5（93 字）\n- P29 [GREEN] 11.0（77 字）\n- P30 [GREEN] 3.0（9 字）\n- P31 [GREEN] 22.7（82 字）\n- P32 [GREEN] 6.0（164 字）\n- P33 [GREEN] 22.7（66 字）\n- P34 [GREEN] 9.5（183 字）\n- P35 [GREEN] 22.3（153 字）\n- P36 [GREEN] 21.0（82 字）\n- P37 [GREEN] 4.0（12 字）\n- P38 [GREEN] 34.5（127 字）\n- P39 [GREEN] 6.0（99 字）\n- P40 [GREEN] 34.0（107 字）\n- P41 [GREEN] 10.1（80 字）\n- P42 [GREEN] 3.0（9 字）\n- P43 [GREEN] 14.5（67 字）\n- P44 [GREEN] 12.5（49 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "数字对账.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_check_数字对账.log",
+        "excerpt": "字数: 4501\n引号对数: 1\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\gate_text_数字对账.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-波兰GUS工作事故统计测量审计\\数字对账.md（5326 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_gate_数字对账.log",
+        "excerpt": "] 10.0（70 字）\n- P46 [GREEN] 3.7（11 字）\n- P47 [GREEN] 19.5（68 字）\n- P48 [GREEN] 53.0（85 字）\n- P49 [GREEN] 53.0（87 字）\n- P50 [GREEN] 53.0（87 字）\n- P51 [GREEN] 37.0（232 字）\n- P52 [GREEN] 28.7（127 字）\n- P53 [GREEN] 5.3（16 字）\n- P54 [GREEN] 17.7（117 字）\n- P55 [GREEN] 30.5（87 字）\n- P56 [GREEN] 14.5（89 字）\n- P57 [GREEN] 4.5（55 字）\n- P58 [GREEN] 17.4（109 字）\n- P59 [GREEN] 25.5（39 字）\n- P60 [GREEN] 1.0（56 字）\n- P61 [GREEN] 4.5（68 字）\n- P62 [GREEN] 3.0（9 字）\n- P63 [GREEN] 16.0（83 字）\n- P64 [GREEN] 10.7（33 字）\n- P65 [GREEN] 11.0（52 字）\n- P66 [GREEN] 11.0（48 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "数据字典.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_check_数据字典.log",
+        "excerpt": "字数: 4799\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\gate_text_数据字典.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-波兰GUS工作事故统计测量审计\\数据字典.md（5538 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_gate_数据字典.log",
+        "excerpt": ".0（77 字）\n- P39 [GREEN] 23.0（91 字）\n- P40 [GREEN] 19.5（91 字）\n- P41 [GREEN] 15.0（83 字）\n- P42 [GREEN] 3.0（9 字）\n- P43 [GREEN] 28.6（66 字）\n- P44 [GREEN] 6.0（85 字）\n- P45 [GREEN] 10.8（41 字）\n- P46 [GREEN] 11.0（51 字）\n- P47 [GREEN] 36.8（120 字）\n- P48 [GREEN] 23.0（85 字）\n- P49 [GREEN] 23.0（132 字）\n- P50 [GREEN] 23.0（128 字）\n- P51 [GREEN] 8.7（83 字）\n- P52 [GREEN] 22.0（73 字）\n- P53 [GREEN] 12.5（58 字）\n- P54 [GREEN] 4.7（14 字）\n- P55 [GREEN] 38.4（179 字）\n- P56 [GREEN] 15.6（115 字）\n- P57 [GREEN] 12.7（197 字）\n- P58 [GREEN] 8.8（68 字）\n- P59 [GREEN] 41.6（113 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "稳健性与外部对照.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_check_稳健性与外部对照.log",
+        "excerpt": "字数: 4684\n引号对数: 1\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\gate_text_稳健性与外部对照.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-波兰GUS工作事故统计测量审计\\稳健性与外部对照.md（5419 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_gate_稳健性与外部对照.log",
+        "excerpt": "（23 字）\n- P26 [GREEN] 5.3（16 字）\n- P27 [GREEN] 30.2（112 字）\n- P28 [GREEN] 53.0（87 字）\n- P29 [GREEN] 53.0（86 字）\n- P30 [GREEN] 53.0（89 字）\n- P31 [GREEN] 53.0（89 字）\n- P32 [GREEN] 10.0（108 字）\n- P33 [GREEN] 34.4（126 字）\n- P34 [GREEN] 27.0（136 字）\n- P35 [GREEN] 7.3（22 字）\n- P36 [GREEN] 22.0（64 字）\n- P37 [GREEN] 4.0（355 字）\n- P38 [GREEN] 11.0（66 字）\n- P39 [GREEN] 14.7（134 字）\n- P40 [GREEN] 12.5（63 字）\n- P41 [GREEN] 4.0（12 字）\n- P42 [GREEN] 6.0（104 字）\n- P43 [GREEN] 12.5（112 字）\n- P44 [GREEN] 11.0（108 字）\n- P45 [GREEN] 8.5（89 字）\n- P46 [GREEN] 25.4（90 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "结果.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_check_结果.log",
+        "excerpt": "字数: 6413\n引号对数: 4\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\gate_text_结果.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-波兰GUS工作事故统计测量审计\\结果.md（7623 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_gate_结果.log",
+        "excerpt": " 字）\n- P55 [GREEN] 9.0（27 字）\n- P56 [GREEN] 23.4（128 字）\n- P57 [GREEN] 15.6（208 字）\n- P58 [GREEN] 20.2（136 字）\n- P59 [GREEN] 1.0（58 字）\n- P60 [GREEN] 6.7（20 字）\n- P61 [GREEN] 21.6（238 字）\n- P62 [GREEN] 23.6（131 字）\n- P63 [GREEN] 21.8（179 字）\n- P64 [GREEN] 25.9（105 字）\n- P65 [GREEN] 12.0（374 字）\n- P66 [GREEN] 5.0（15 字）\n- P67 [GREEN] 9.0（162 字）\n- P68 [GREEN] 20.5（203 字）\n- P69 [GREEN] 24.0（88 字）\n- P70 [GREEN] 10.2（151 字）\n- P71 [GREEN] 4.3（13 字）\n- P72 [GREEN] 11.5（212 字）\n- P73 [GREEN] 16.0（101 字）\n- P74 [GREEN] 7.5（94 字）\n- P75 [GREEN] 12.9（70 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "阶段2_波兰GUS工作事故统计测量审计_数据准备与外部对照记录_20261231.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_check_阶段2_波兰GUS工作事故统计测量审计_数据准备与外部对照记录_20261231.log",
+        "excerpt": "字数: 2096\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\gate_text_阶段2_波兰GUS工作事故统计测量审计_数据准备与外部对照记录_20261231.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-波兰GUS工作事故统计测量审计\\阶段2_波兰GUS工作事故统计测量审计_数据准备与外部对照记录_20261231.md（2373 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_gate_阶段2_波兰GUS工作事故统计测量审计_数据准备与外部对照记录_20261231.log",
+        "excerpt": " 11.0（63 字）\n- P5 [GREEN] 19.1（136 字）\n- P6 [GREEN] 17.5（208 字）\n- P7 [GREEN] 13.8（243 字）\n- P8 [GREEN] 18.7（161 字）\n- P9 [GREEN] 16.0（82 字）\n- P10 [GREEN] 28.0（103 字）\n- P11 [GREEN] 3.0（9 字）\n- P12 [GREEN] 16.7（72 字）\n- P13 [GREEN] 34.7（86 字）\n- P14 [GREEN] 41.7（99 字）\n- P15 [GREEN] 12.5（61 字）\n- P16 [GREEN] 11.0（56 字）\n- P17 [GREEN] 14.4（140 字）\n- P18 [GREEN] 14.0（90 字）\n- P19 [GREEN] 3.3（10 字）\n- P20 [GREEN] 13.5（102 字）\n- P21 [GREEN] 21.0（98 字）\n- P22 [GREEN] 10.9（47 字）\n- P23 [GREEN] 6.0（115 字）\n- P24 [GREEN] 2.7（8 字）\n- P25 [GREEN] 21.0（169 字）\n\n\n============================================================\n\n\n"
+      }
+    },
+    "阶段2判定.md": {
+      "writing_check": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_check_阶段2判定.log",
+        "excerpt": "字数: 2468\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n\n"
+      },
+      "gate_text": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\gate_text_阶段2判定.log",
+        "excerpt": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-波兰GUS工作事故统计测量审计\\阶段2判定.md（2823 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n\n"
+      },
+      "writing_gate": {
+        "ok": true,
+        "returncode": 0,
+        "log": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2\\logs\\writing_gate_阶段2判定.log",
+        "excerpt": "5.3（16 字）\n- P11 [GREEN] 19.0（123 字）\n- P12 [GREEN] 39.9（181 字）\n- P13 [GREEN] 23.3（144 字）\n- P14 [GREEN] 4.3（67 字）\n- P15 [GREEN] 14.3（172 字）\n- P16 [GREEN] 11.5（148 字）\n- P17 [GREEN] 29.6（131 字）\n- P18 [GREEN] 3.7（11 字）\n- P19 [GREEN] 10.0（93 字）\n- P20 [GREEN] 32.8（103 字）\n- P21 [GREEN] 6.0（85 字）\n- P22 [GREEN] 16.0（75 字）\n- P23 [GREEN] 3.2（74 字）\n- P24 [GREEN] 5.0（183 字）\n- P25 [GREEN] 4.0（12 字）\n- P26 [GREEN] 10.9（44 字）\n- P27 [GREEN] 21.0（81 字）\n- P28 [GREEN] 6.0（99 字）\n- P29 [GREEN] 11.0（66 字）\n- P30 [GREEN] 11.0（50 字）\n- P31 [GREEN] 8.2（56 字）\n\n\n============================================================\n\n\n"
+      }
+    }
+  },
+  "all_pass": true
+}

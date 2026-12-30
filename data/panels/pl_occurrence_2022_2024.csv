@@ -1,0 +1,5 @@
+occurrence_year,source_edition,injured,share_pct,fatal,serious,other,women,adolescents,days_lost,days_per_injured,registered_injured,registered_fatal,registered_serious,registered_days_lost,diff_injured,diff_fatal,diff_serious,diff_days_lost,diff_injured_pct,diff_fatal_pct,diff_serious_pct,diff_days_lost_pct
+2022,2024 edition,65743,100,188,367,65188,25542,111,2875601,43.9,66606,180,369,2930495,-863,8,-2,-54894,-1.296,4.44,-0.54,-1.873
+2023,2024 edition,67341,100,209,335,66797,27287,142,2858923,42.6,68663,168,331,2920888,-1322,41,4,-61965,-1.925,24.4,1.21,-2.121
+2023,2025 edition,67341,100,209,335,66797,27287,142,2858923,42.6,68663,168,331,2920888,-1322,41,4,-61965,-1.925,24.4,1.21,-2.121
+2024,2025 edition,66727,100,198,484,66045,27111,164,2881827,43.3,67000,250,459,2895336,-273,-52,25,-13509,-0.407,-20.8,5.45,-0.467

@@ -1,0 +1,829 @@
+{
+ "generated_at": "2026-12-31 05:00:24",
+ "candidate": "round-030 candidate 2: Poland GUS Accidents at work 2024-2025 measurement audit",
+ "total": 131,
+ "pass": 131,
+ "fail": 0,
+ "by_group": {
+  "structure": {
+   "total": 24,
+   "pass": 24
+  },
+  "main": {
+   "total": 19,
+   "pass": 19
+  },
+  "closure": {
+   "total": 36,
+   "pass": 36
+  },
+  "occurrence": {
+   "total": 14,
+   "pass": 14
+  },
+  "remote": {
+   "total": 6,
+   "pass": 6
+  },
+  "preliminary_final": {
+   "total": 20,
+   "pass": 20
+  },
+  "separate": {
+   "total": 5,
+   "pass": 5
+  },
+  "narrative": {
+   "total": 7,
+   "pass": 7
+  }
+ },
+ "checks": [
+  {
+   "group": "structure",
+   "name": "2025 表册 43 个工作表",
+   "pass": true,
+   "detail": "43"
+  },
+  {
+   "group": "structure",
+   "name": "2024 表册 42 个工作表",
+   "pass": true,
+   "detail": "42"
+  },
+  {
+   "group": "structure",
+   "name": "2024 版存在名称带尾空格的 tabl.38 工作表",
+   "pass": true,
+   "detail": "['tabl.38 ']"
+  },
+  {
+   "group": "structure",
+   "name": "2025 版新增 tabl.9 就业身份表",
+   "pass": true,
+   "detail": "['TABLICA 9. POSZKODOWANI W WYPADKACH PRZY PRACY WEDŁUG STATUSU ZATRUDNIENIA W 2025 R.', 'TABLE 9. PERSONS INJURED IN ACCIDENTS AT WORK BY EMPLOYMENT STATUS IN 2025']"
+  },
+  {
+   "group": "structure",
+   "name": "2024 版 tabl.9 为职业组表（表位后移证据）",
+   "pass": true,
+   "detail": "['TABLICA 9. POSZKODOWANI W WYPADKACH PRZY PRACY WEDŁUG WYBRANYCH GRUP WYKONYWANYCH ZAWODÓW 1 ORAZ SEKCJI PKD 2007 W 2024 R. ', 'TABLE 9. PERSONS INJURED IN ACCIDENTS AT WORK BY SELECTED GROUPS OF OCCUPATIONS 1 AND NACE REV. 2 SECTIONS IN 2024']"
+  },
+  {
+   "group": "structure",
+   "name": "2025 版新增 tabl.39 远程工作表且 2024 版无 tabl.39",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "group": "structure",
+   "name": "2025 版 tabl.38 为按发生年度表且 2024 版对应表号为 tabl.37",
+   "pass": true,
+   "detail": "('TABLICA 38. POSZKODOWANI W WYPADKACH PRZY PRACY ZAISTNIAŁYCH W DANYM ROKU 1 ', 'TABLICA 37. POSZKODOWANI W WYPADKACH PRZY PRACY ZAISTNIAŁYCH W DANYM ROKU 1 ')"
+  },
+  {
+   "group": "structure",
+   "name": "2025 年度报告 45 页",
+   "pass": true,
+   "detail": "45"
+  },
+  {
+   "group": "structure",
+   "name": "2024 年度报告 45 页",
+   "pass": true,
+   "detail": "45"
+  },
+  {
+   "group": "structure",
+   "name": "2025 新闻稿 PDF 1 页",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "group": "structure",
+   "name": "2025 报告封面题名 Wypadki przy pracy w 2025 r.",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "2025 报告前言 2026 与 listopad 2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "新闻稿日期 16.04.2026",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告来源为 Statystyczna karta wypadku przy pracy",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明与欧洲工伤统计 ESAW 对齐",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明数据为最终数据（charakter ostateczny / final）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明职业伤亡定义与 6 个月死亡判定",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明发生率分母为 31 December 两年算术平均",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明 PKD 2007 分类",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明 2023-01-01 起统计卡片修订",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明表 38 仅覆盖发生在 2023 与 2024 的事故",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明 2.1% 受伤者发生在波兰境外（poza granicami Polski）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明职业伤亡统计排除私人农场与国防公共安全单位",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "structure",
+   "name": "报告写明 KRUS 农场表 37 与 ZUS 表 36 为单独口径",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "main",
+   "name": "tabl.1 2025 主行 9 值 = 66733/100/190/496/66047/28309/179/2827242/42.5",
+   "pass": true,
+   "detail": "[66733.0, 100.0, 190.0, 496.0, 66047.0, 28309.0, 179.0, 2827242.0, 42.5]"
+  },
+  {
+   "group": "main",
+   "name": "tabl.1 2024 主行 = 67000/100/250/459/66291/27310/155/2895336/43.4",
+   "pass": true,
+   "detail": "[67000.0, 100.0, 250.0, 459.0, 66291.0, 27310.0, 155.0, 2895336.0, 43.4]"
+  },
+  {
+   "group": "main",
+   "name": "2025 死亡+重伤+其他 = 总数",
+   "pass": true,
+   "detail": "(66733.0, 66733.0)"
+  },
+  {
+   "group": "main",
+   "name": "2024 死亡+重伤+其他 = 总数",
+   "pass": true,
+   "detail": "(67000.0, 67000.0)"
+  },
+  {
+   "group": "main",
+   "name": "2025 总数同比 -0.40%",
+   "pass": true,
+   "detail": "-0.3985"
+  },
+  {
+   "group": "main",
+   "name": "2025 死亡同比 -24.00%",
+   "pass": true,
+   "detail": "-24.0"
+  },
+  {
+   "group": "main",
+   "name": "2025 重伤同比 +8.06%",
+   "pass": true,
+   "detail": "8.061"
+  },
+  {
+   "group": "main",
+   "name": "2025 人均损失工日 42.5 = 2827242/(66733-190) 复算",
+   "pass": true,
+   "detail": "(42.37, 42.49)"
+  },
+  {
+   "group": "main",
+   "name": "2024 人均损失工日 43.4 = 2895336/(67000-250) 复算",
+   "pass": true,
+   "detail": "(43.21, 43.38)"
+  },
+  {
+   "group": "main",
+   "name": "2024 版 2024 主行 9 值 = 67000/250/459/...",
+   "pass": true,
+   "detail": "([67000.0, 100.0, 250.0, 459.0, 66291.0, 27310.0, 155.0, 2895336.0, 43.4], [67000.0, 100.0, 250.0, 459.0, 66291.0, 27310.0, 155.0, 2895336.0, 43.4])"
+  },
+  {
+   "group": "main",
+   "name": "2024 版 2023 主行 = 68663/100/168/331/68164/...",
+   "pass": true,
+   "detail": "[68663.0, 100.0, 168.0, 331.0, 68164.0, 27698.0, 148.0, 2920888.0, 42.6]"
+  },
+  {
+   "group": "main",
+   "name": "2024 死亡 250 较 2023 168 +48.81%",
+   "pass": true,
+   "detail": "48.81"
+  },
+  {
+   "group": "main",
+   "name": "2023 总数 68663 - 168 - 331 = 68164（三项闭合）",
+   "pass": true,
+   "detail": "68164.0"
+  },
+  {
+   "group": "main",
+   "name": "2025 报告正文含 66733、0,4%、190、-24,0%、496、8,1%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "main",
+   "name": "tabl.25 2025 总率 4.73 女 4.2 男 5.21 死亡 0.01 重伤 0.04 其他 4.68",
+   "pass": true,
+   "detail": "[4.73, 4.2, 5.21, 0.01, 0.04, 4.68, 200.17546065505547]"
+  },
+  {
+   "group": "main",
+   "name": "2024 版 tabl.24 2024 总率 4.74 女 4.06 男 5.35 死亡 0.02 重伤 0.03 其他 4.69",
+   "pass": true,
+   "detail": "[4.74, 4.06, 5.35, 0.02, 0.03, 4.69, 204.71]"
+  },
+  {
+   "group": "main",
+   "name": "2025 报告叙述 4.73 对 2024 年 4.74 与性别率 5.21/4.20 对 5.35/4.06",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "main",
+   "name": "由总率 4.73 反推隐含平均就业分母 14,108,457（区间 14,093,559–14,123,386）",
+   "pass": true,
+   "detail": "(14093559, 14108457, 14123386)"
+  },
+  {
+   "group": "main",
+   "name": "由 2024 总率 4.74 反推隐含分母 14,135,021",
+   "pass": true,
+   "detail": "14135021"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.3 列出 19 个 NACE 门类",
+   "pass": true,
+   "detail": "19"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.3 19 个门类合计 = 66733",
+   "pass": true,
+   "detail": "66733.0"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.3 每门类 7 个工日档逐行闭合 19/19",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.3 总行 7 个工日档 = 175/117/20299/12491/9354/14623/9674 且和 = 66733",
+   "pass": true,
+   "detail": "[175.0, 117.0, 20299.0, 12491.0, 9354.0, 14623.0, 9674.0]"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.3 工日构成 5 档百分比 4-13 30.4%、14-20 18.7%、21-30 14.0%、31-90 21.9%、91-182 14.5% 复算一致",
+   "pass": true,
+   "detail": "[0.3, 0.2, 30.4, 18.7, 14.0, 21.9, 14.5]"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.3 0-3 天档 292 例复算 0.44%，图 5 印 0.5%，差 0.06 个百分点（记录为差异）",
+   "pass": true,
+   "detail": "0.438"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.1 19 门类 2025 总数合计 = 66733",
+   "pass": true,
+   "detail": "(66733.0, [])"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.1 19 门类 2024 总数合计 = 67000",
+   "pass": true,
+   "detail": "(67000.0, [])"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.1 19 门类 2025 死亡合计 = 190 与重伤合计 = 496",
+   "pass": true,
+   "detail": "(190.0, 496.0, [('Działalność finansowa i ubezpieczeniowa', None, 2.0), ('Działalność związana z kulturą, rozrywką i rekreacją', None, 4.0)])"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.1 19 门类 2025 死亡+重伤+其他逐门类闭合 19/19",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.6 月度 a 行 12 个月合计 = 66733",
+   "pass": true,
+   "detail": "(12, 66733.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.6 月度 b 行 12 个月合计 = 190 与 c 行 = 496",
+   "pass": true,
+   "detail": "(190.0, 496.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.26 列出 16 个省",
+   "pass": true,
+   "detail": "16"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.26 16 省 2025 总数合计 = 66733",
+   "pass": true,
+   "detail": "66733.0"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.26 16 省 2025 死亡合计 = 190 与重伤合计 = 496 与工日合计 = 2827242",
+   "pass": true,
+   "detail": "(190.0, 496.0, 2827242.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.26 16 省 2024 总数合计 = 67000",
+   "pass": true,
+   "detail": "67000.0"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.26 省率最高 Opolskie 6.83 最低 Mazowieckie 2.83",
+   "pass": true,
+   "detail": "(6.83, 2.83)"
+  },
+  {
+   "group": "closure",
+   "name": "16 省按率反推就业人数合计 14,117,293 落在总率 4.73 允许区间内",
+   "pass": true,
+   "detail": "14117293"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.2 所有制 a=66733 与公共 b=21951 与私营 c=44782 闭合",
+   "pass": true,
+   "detail": "(66733.0, 21951.0, 44782.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.2 死亡 37+153=190 与重伤 50+446=496",
+   "pass": true,
+   "detail": "(190.0, 496.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.4 规模 5 档 3902+13693+21573+9043+18522 = 66733",
+   "pass": true,
+   "detail": "[3902.0, 13693.0, 21573.0, 9043.0, 18522.0]"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.4 规模分档死亡合计 190 与重伤合计 496",
+   "pass": true,
+   "detail": "(190.0, 496.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.7 年龄 9 档合计 = 66733 与死亡 190 与重伤 496",
+   "pass": true,
+   "detail": "(66733.0, 190.0, 496.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.7 40-49 岁 17968 占 26.9% 与 30-39 岁 15018 占 22.5%",
+   "pass": true,
+   "detail": "(17968.0, 26.93, 15018.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.8 工龄 8 档合计 = 66733 与死亡 190 与重伤 496",
+   "pass": true,
+   "detail": "(66733.0, 190.0, 496.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.8 工龄 1 年及以下 20486 占 30.7%、死亡占 30.5%、重伤占 38.5%",
+   "pass": true,
+   "detail": "(20486.0, 58.0, 191.0)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.9 总就业身份 66733，其中受雇四类 47308+17002+2031+251=66592，余 141",
+   "pass": true,
+   "detail": "[66733.0, 47308.0, 17002.0, 2031.0, 251.0]"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.5 2025 事故 66474 集体 172 受伤 66733 集体受伤 431 死亡 14 重伤 13",
+   "pass": true,
+   "detail": "[66474.0, 172.0, 66733.0, 431.0, 14.0, 13.0]"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.5 2024 事故 66713 集体 170 受伤 67000 集体受伤 457 死亡 22 重伤 41",
+   "pass": true,
+   "detail": "[66713.0, 170.0, 67000.0, 457.0, 22.0, 41.0]"
+  },
+  {
+   "group": "closure",
+   "name": "事故与受伤恒等式 2025: 66474 + 431 - 172 = 66733",
+   "pass": true,
+   "detail": "66733.0"
+  },
+  {
+   "group": "closure",
+   "name": "事故与受伤恒等式 2024: 66713 + 457 - 170 = 67000",
+   "pass": true,
+   "detail": "67000.0"
+  },
+  {
+   "group": "closure",
+   "name": "集体事故受伤 431 较 2024 年 457 降 5.69%（报告写 5.7%）",
+   "pass": true,
+   "detail": "-5.69"
+  },
+  {
+   "group": "closure",
+   "name": "集体事故占比 0.3%、受伤占比 0.6%、死亡 3.2%、重伤 3.0%",
+   "pass": true,
+   "detail": "(0.26, 3.25)"
+  },
+  {
+   "group": "closure",
+   "name": "2024 年集体事故死亡 4.8% 与重伤 9.0%",
+   "pass": true,
+   "detail": "(4.81, 8.97)"
+  },
+  {
+   "group": "closure",
+   "name": "tabl.25 19 门类按率反推就业人数合计 14,122,144 落在总率 4.73 允许区间内",
+   "pass": true,
+   "detail": "(14122144, [])"
+  },
+  {
+   "group": "closure",
+   "name": "2025 报告叙述最高门类率 16.05 与 12.63、最低 0.71 与 1.07",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "occurrence",
+   "name": "tabl.38 2024 发生年 66727/100/198/484/66045/27111/164/2881827/43.3",
+   "pass": true,
+   "detail": "[66727.0, 100.0, 198.0, 484.0, 66045.0, 27111.0, 164.0, 2881827.0, 43.3]"
+  },
+  {
+   "group": "occurrence",
+   "name": "tabl.38 2024 发生年三项闭合 198+484+66045=66727",
+   "pass": true,
+   "detail": "66727.0"
+  },
+  {
+   "group": "occurrence",
+   "name": "tabl.38 2024 发生年人均工日 43.3 = 2881827/(66727-198)",
+   "pass": true,
+   "detail": "43.317"
+  },
+  {
+   "group": "occurrence",
+   "name": "tabl.38 2023 发生年 67341/100/209/335/66797/27287/142/2858923/42.6",
+   "pass": true,
+   "detail": "[67341.0, 100.0, 209.0, 335.0, 66797.0, 27287.0, 142.0, 2858923.0, 42.6]"
+  },
+  {
+   "group": "occurrence",
+   "name": "tabl.38 2023 发生年三项闭合 209+335+66797=67341",
+   "pass": true,
+   "detail": "67341.0"
+  },
+  {
+   "group": "occurrence",
+   "name": "2024 版 tabl.37 的 2023 发生年 9 值与 2025 版 tabl.38 逐项相同（0 修订）",
+   "pass": true,
+   "detail": "([67341.0, 100.0, 209.0, 335.0, 66797.0, 27287.0, 142.0, 2858923.0, 42.6], [67341.0, 100.0, 209.0, 335.0, 66797.0, 27287.0, 142.0, 2858923.0, 42.6])"
+  },
+  {
+   "group": "occurrence",
+   "name": "2024 版 tabl.37 的 2022 发生年 = 65743/188/367/.../43.9",
+   "pass": true,
+   "detail": "[65743.0, 100.0, 188.0, 367.0, 65188.0, 25542.0, 111.0, 2875601.0, 43.9]"
+  },
+  {
+   "group": "occurrence",
+   "name": "2024 发生年 vs 登记年 总数差 -273（-0.41%）",
+   "pass": true,
+   "detail": "(-273.0, -0.407)"
+  },
+  {
+   "group": "occurrence",
+   "name": "2024 发生年 vs 登记年 死亡差 -52（198 对 250，-20.8%）",
+   "pass": true,
+   "detail": "(-52.0, -20.8)"
+  },
+  {
+   "group": "occurrence",
+   "name": "2024 发生年 vs 登记年 重伤差 +25（484 对 459，+5.45%）",
+   "pass": true,
+   "detail": "(25.0, 5.45)"
+  },
+  {
+   "group": "occurrence",
+   "name": "2024 发生年 vs 登记年 工日差 -13,509（-0.47%）",
+   "pass": true,
+   "detail": "(-13509.0, -0.467)"
+  },
+  {
+   "group": "occurrence",
+   "name": "2023 发生年 vs 登记年 总数差 -1,322（-1.93%）",
+   "pass": true,
+   "detail": "(-1322.0, -1.925)"
+  },
+  {
+   "group": "occurrence",
+   "name": "2023 发生年 vs 登记年 死亡差 +41（209 对 168，+24.4%）",
+   "pass": true,
+   "detail": "(41.0, 24.4)"
+  },
+  {
+   "group": "occurrence",
+   "name": "2023 发生年 vs 登记年 重伤差 +4（335 对 331）",
+   "pass": true,
+   "detail": "4.0"
+  },
+  {
+   "group": "remote",
+   "name": "tabl.39 2025 远程工作总受伤 252 且 8 类事件合计 252",
+   "pass": true,
+   "detail": "[252.0, 11.0, None, 136.0, 9.0, 29.0, 2.0, 63.0, 2.0]"
+  },
+  {
+   "group": "remote",
+   "name": "tabl.39 16 省远程工作受伤合计 = 252",
+   "pass": true,
+   "detail": "(16, 252.0)"
+  },
+  {
+   "group": "remote",
+   "name": "tabl.39 Mazowieckie 118 例占 46.8%",
+   "pass": true,
+   "detail": "118.0"
+  },
+  {
+   "group": "remote",
+   "name": "tabl.39 事件首位 撞击固定物 136 占 54.0%",
+   "pass": true,
+   "detail": "(136.0, 53.97)"
+  },
+  {
+   "group": "remote",
+   "name": "2024 版 tabl.38 远程工作 2024 总受伤 268 且 8 类合计 268",
+   "pass": true,
+   "detail": "[268.0, 7.0, None, 145.0, 12.0, 30.0, 2.0, 70.0, 2.0]"
+  },
+  {
+   "group": "remote",
+   "name": "2025 远程工作 252 较 2024 年 268 降 5.97%",
+   "pass": true,
+   "detail": "-5.97"
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿与报告同为 66 733 人受伤",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 189 死亡 vs 报告 190（+1）",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 486 重伤 vs 报告 496（+10，+2.06%）",
+   "pass": true,
+   "detail": "2.06"
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿总率 4.85 vs 报告 4.73（-0.12，-2.47%）",
+   "pass": true,
+   "detail": "-2.47"
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿采矿 15.94 vs 报告 16.05",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿供水 12.55 vs 报告 12.63",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿医疗 7.71 vs 报告表 25 的 7.64",
+   "pass": true,
+   "detail": "7.64"
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿制造 7.70 vs 报告表 25 的 7.69",
+   "pass": true,
+   "detail": "7.69"
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿信息 0.72 vs 报告表 25 的 0.71",
+   "pass": true,
+   "detail": "0.71"
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿其他服务 1.10 vs 报告表 25 的 1.07",
+   "pass": true,
+   "detail": "1.07"
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿专业活动 1.12 vs 报告表 25 的 1.11",
+   "pass": true,
+   "detail": "1.11"
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 Opolskie 6.38 vs 报告 6.83",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 Śląskie 6.18 vs 报告 6.47",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 Zachodniopomorskie 5.82 vs 报告 6.09",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 Mazowieckie 3.53 vs 报告 2.83",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 Małopolskie 3.56 vs 报告 3.63",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 Podkarpackie 4.57 vs 报告 4.77",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿远程工作 252 与报告 tabl.39 一致",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿 41.9% 原因、28.9% 事件、37.8% 活动、49.7% 损伤、78.9% 四肢",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "preliminary_final",
+   "name": "新闻稿与报告均写最多事故发生在 1 月 14 日",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "separate",
+   "name": "tabl.37 KRUS 2025 农场事故 6881 与死亡 40，16 省合计闭合",
+   "pass": true,
+   "detail": "(6881.0, 40.0, 16, 6881.0, 40.0)"
+  },
+  {
+   "group": "separate",
+   "name": "2024 版 tabl.36 KRUS 2024 农场事故 7835 与死亡 38",
+   "pass": true,
+   "detail": "(7835.0, 38.0)"
+  },
+  {
+   "group": "separate",
+   "name": "KRUS 2025 6881 较 2024 7835 降 12.18%，死亡 40 较 38 升 5.26%",
+   "pass": true,
+   "detail": "(-12.18, 5.26)"
+  },
+  {
+   "group": "separate",
+   "name": "tabl.36 ZUS 2025 一次性补偿 2133 份、34,336.2 千兹罗提、均值 16.1 千兹罗提",
+   "pass": true,
+   "detail": "([2133.0, 34336.2, 16.1], 16.1)"
+  },
+  {
+   "group": "separate",
+   "name": "tabl.36 16 省补偿数合计 = 2133 与金额合计 34336.3 对总行 34336.2（差 0.1 为四舍五入）",
+   "pass": true,
+   "detail": "(16, 2133.0, 34336.3)"
+  },
+  {
+   "group": "narrative",
+   "name": "男性占比 57.6%（2025）与 59.2%（2024）可由表复算",
+   "pass": true,
+   "detail": "(57.58, 59.24)"
+  },
+  {
+   "group": "narrative",
+   "name": "2025 年最多省份额 Śląskie 15.2%、Mazowieckie 13.0%、Wielkopolskie 11.7%",
+   "pass": true,
+   "detail": "(15.16, 13.0, 11.73)"
+  },
+  {
+   "group": "narrative",
+   "name": "2025 年最低省份额 Lubuskie 2.4%、Podlaskie 2.5%、Świętokrzyskie 2.6%",
+   "pass": true,
+   "detail": "(2.39, 2.53, 2.64)"
+  },
+  {
+   "group": "narrative",
+   "name": "死亡最多省 Śląskie 15.8%（30/190）",
+   "pass": true,
+   "detail": "15.79"
+  },
+  {
+   "group": "narrative",
+   "name": "报告叙述 17 岁及以下占 0.3% 与 40-49 占 26.9% 与 30-39 占 22.5%",
+   "pass": true,
+   "detail": "(0.27,)"
+  },
+  {
+   "group": "narrative",
+   "name": "报告叙述日均 183 起可由 66733/365=182.8 复算",
+   "pass": true,
+   "detail": "182.83"
+  },
+  {
+   "group": "narrative",
+   "name": "报告叙述伤残工日人均 43 天为表值 42.5 四舍五入（half-up）",
+   "pass": true,
+   "detail": "42.49"
+  }
+ ]
+}

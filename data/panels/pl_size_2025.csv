@@ -1,0 +1,301 @@
+section_pl,section_en,consequence,size_band,count,share_within_consequence_pct
+OGÓŁEM,TOTAL,total,2-9,3902,5.85
+OGÓŁEM,TOTAL,total,10-49,13693,20.52
+OGÓŁEM,TOTAL,total,50-249,21573,32.33
+OGÓŁEM,TOTAL,total,250-499,9043,13.55
+OGÓŁEM,TOTAL,total,500+,18522,27.76
+OGÓŁEM,TOTAL,fatal,2-9,44,23.16
+OGÓŁEM,TOTAL,fatal,10-49,56,29.47
+OGÓŁEM,TOTAL,fatal,50-249,49,25.79
+OGÓŁEM,TOTAL,fatal,250-499,10,5.26
+OGÓŁEM,TOTAL,fatal,500+,31,16.32
+OGÓŁEM,TOTAL,serious,2-9,107,21.57
+OGÓŁEM,TOTAL,serious,10-49,130,26.21
+OGÓŁEM,TOTAL,serious,50-249,150,30.24
+OGÓŁEM,TOTAL,serious,250-499,45,9.07
+OGÓŁEM,TOTAL,serious,500+,64,12.9
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,2-9,115,14.61
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,10-49,265,33.67
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,50-249,386,49.05
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,250-499,17,2.16
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,500+,4,0.51
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,2-9,8,61.54
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,10-49,5,38.46
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,50-249,0,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,250-499,0,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",fatal,500+,0,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,2-9,9,81.82
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,10-49,2,18.18
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,50-249,0,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,250-499,0,0
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",serious,500+,0,0
+Górnictwo i wydobywanie,Mining and quarrying,total,2-9,17,0.83
+Górnictwo i wydobywanie,Mining and quarrying,total,10-49,82,3.99
+Górnictwo i wydobywanie,Mining and quarrying,total,50-249,168,8.17
+Górnictwo i wydobywanie,Mining and quarrying,total,250-499,81,3.94
+Górnictwo i wydobywanie,Mining and quarrying,total,500+,1709,83.08
+Górnictwo i wydobywanie,Mining and quarrying,fatal,2-9,0,0
+Górnictwo i wydobywanie,Mining and quarrying,fatal,10-49,1,6.25
+Górnictwo i wydobywanie,Mining and quarrying,fatal,50-249,4,25
+Górnictwo i wydobywanie,Mining and quarrying,fatal,250-499,0,0
+Górnictwo i wydobywanie,Mining and quarrying,fatal,500+,11,68.75
+Górnictwo i wydobywanie,Mining and quarrying,serious,2-9,0,0
+Górnictwo i wydobywanie,Mining and quarrying,serious,10-49,0,0
+Górnictwo i wydobywanie,Mining and quarrying,serious,50-249,4,36.36
+Górnictwo i wydobywanie,Mining and quarrying,serious,250-499,0,0
+Górnictwo i wydobywanie,Mining and quarrying,serious,500+,7,63.64
+Przetwórstwo przemysłowe,Manufacturing,total,2-9,632,2.99
+Przetwórstwo przemysłowe,Manufacturing,total,10-49,1968,9.3
+Przetwórstwo przemysłowe,Manufacturing,total,50-249,7408,35.03
+Przetwórstwo przemysłowe,Manufacturing,total,250-499,4461,21.09
+Przetwórstwo przemysłowe,Manufacturing,total,500+,6681,31.59
+Przetwórstwo przemysłowe,Manufacturing,fatal,2-9,1,2.7
+Przetwórstwo przemysłowe,Manufacturing,fatal,10-49,9,24.32
+Przetwórstwo przemysłowe,Manufacturing,fatal,50-249,10,27.03
+Przetwórstwo przemysłowe,Manufacturing,fatal,250-499,7,18.92
+Przetwórstwo przemysłowe,Manufacturing,fatal,500+,10,27.03
+Przetwórstwo przemysłowe,Manufacturing,serious,2-9,29,13.68
+Przetwórstwo przemysłowe,Manufacturing,serious,10-49,47,22.17
+Przetwórstwo przemysłowe,Manufacturing,serious,50-249,73,34.43
+Przetwórstwo przemysłowe,Manufacturing,serious,250-499,24,11.32
+Przetwórstwo przemysłowe,Manufacturing,serious,500+,39,18.4
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,2-9,21,4.66
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,10-49,102,22.62
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,50-249,153,33.92
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,250-499,50,11.09
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,500+,125,27.72
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,2-9,0,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,10-49,3,50
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,50-249,2,33.33
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,250-499,0,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",fatal,500+,1,16.67
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,2-9,0,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,10-49,1,25
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,50-249,2,50
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,250-499,0,0
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",serious,500+,1,25
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,2-9,69,3.24
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,10-49,427,20.04
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,50-249,1086,50.96
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,250-499,336,15.77
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,500+,213,10
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,2-9,1,16.67
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,10-49,3,50
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,50-249,2,33.33
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,250-499,0,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",fatal,500+,0,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,2-9,0,0
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,10-49,6,31.58
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,50-249,10,52.63
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,250-499,3,15.79
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",serious,500+,0,0
+Budownictwo,Construction,total,2-9,556,17.2
+Budownictwo,Construction,total,10-49,893,27.62
+Budownictwo,Construction,total,50-249,1091,33.75
+Budownictwo,Construction,total,250-499,243,7.52
+Budownictwo,Construction,total,500+,450,13.92
+Budownictwo,Construction,fatal,2-9,18,40
+Budownictwo,Construction,fatal,10-49,11,24.44
+Budownictwo,Construction,fatal,50-249,13,28.89
+Budownictwo,Construction,fatal,250-499,0,0
+Budownictwo,Construction,fatal,500+,3,6.67
+Budownictwo,Construction,serious,2-9,41,46.07
+Budownictwo,Construction,serious,10-49,28,31.46
+Budownictwo,Construction,serious,50-249,9,10.11
+Budownictwo,Construction,serious,250-499,6,6.74
+Budownictwo,Construction,serious,500+,5,5.62
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,2-9,1109,11.02
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,10-49,5021,49.88
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,50-249,2536,25.19
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,250-499,804,7.99
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,500+,597,5.93
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,2-9,5,35.71
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,10-49,6,42.86
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,50-249,3,21.43
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,250-499,0,0
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,fatal,500+,0,0
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,2-9,15,31.25
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,10-49,14,29.17
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,50-249,13,27.08
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,250-499,5,10.42
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,serious,500+,1,2.08
+Transport i gospodarka magazynowa,Transportation and storage,total,2-9,287,5.06
+Transport i gospodarka magazynowa,Transportation and storage,total,10-49,1182,20.82
+Transport i gospodarka magazynowa,Transportation and storage,total,50-249,1761,31.03
+Transport i gospodarka magazynowa,Transportation and storage,total,250-499,764,13.46
+Transport i gospodarka magazynowa,Transportation and storage,total,500+,1682,29.63
+Transport i gospodarka magazynowa,Transportation and storage,fatal,2-9,8,29.63
+Transport i gospodarka magazynowa,Transportation and storage,fatal,10-49,8,29.63
+Transport i gospodarka magazynowa,Transportation and storage,fatal,50-249,8,29.63
+Transport i gospodarka magazynowa,Transportation and storage,fatal,250-499,2,7.41
+Transport i gospodarka magazynowa,Transportation and storage,fatal,500+,1,3.7
+Transport i gospodarka magazynowa,Transportation and storage,serious,2-9,6,25
+Transport i gospodarka magazynowa,Transportation and storage,serious,10-49,6,25
+Transport i gospodarka magazynowa,Transportation and storage,serious,50-249,7,29.17
+Transport i gospodarka magazynowa,Transportation and storage,serious,250-499,4,16.67
+Transport i gospodarka magazynowa,Transportation and storage,serious,500+,1,4.17
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,2-9,112,10.59
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,10-49,311,29.4
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,50-249,461,43.57
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,250-499,70,6.62
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,500+,104,9.83
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,2-9,0,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,10-49,0,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,50-249,1,100
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,250-499,0,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,fatal,500+,0,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,2-9,0,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,10-49,3,60
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,50-249,2,40
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,250-499,0,0
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,serious,500+,0,0
+Informacja i komunikacja,Information and communication,total,2-9,37,9.49
+Informacja i komunikacja,Information and communication,total,10-49,49,12.56
+Informacja i komunikacja,Information and communication,total,50-249,76,19.49
+Informacja i komunikacja,Information and communication,total,250-499,55,14.1
+Informacja i komunikacja,Information and communication,total,500+,173,44.36
+Informacja i komunikacja,Information and communication,fatal,2-9,0,0
+Informacja i komunikacja,Information and communication,fatal,10-49,0,0
+Informacja i komunikacja,Information and communication,fatal,50-249,1,100
+Informacja i komunikacja,Information and communication,fatal,250-499,0,0
+Informacja i komunikacja,Information and communication,fatal,500+,0,0
+Informacja i komunikacja,Information and communication,serious,2-9,2,66.67
+Informacja i komunikacja,Information and communication,serious,10-49,0,0
+Informacja i komunikacja,Information and communication,serious,50-249,0,0
+Informacja i komunikacja,Information and communication,serious,250-499,0,0
+Informacja i komunikacja,Information and communication,serious,500+,1,33.33
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,2-9,83,17.15
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,10-49,100,20.66
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,50-249,69,14.26
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,250-499,18,3.72
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,500+,214,44.21
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,2-9,0,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,10-49,0,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,50-249,0,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,250-499,0,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,fatal,500+,0,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,2-9,0,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,10-49,1,50
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,50-249,0,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,250-499,0,0
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,serious,500+,1,50
+Obsługa rynku nieruchomościΔ,Real estate activities,total,2-9,57,9.34
+Obsługa rynku nieruchomościΔ,Real estate activities,total,10-49,170,27.87
+Obsługa rynku nieruchomościΔ,Real estate activities,total,50-249,279,45.74
+Obsługa rynku nieruchomościΔ,Real estate activities,total,250-499,45,7.38
+Obsługa rynku nieruchomościΔ,Real estate activities,total,500+,59,9.67
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,2-9,0,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,10-49,1,100
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,50-249,0,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,250-499,0,0
+Obsługa rynku nieruchomościΔ,Real estate activities,fatal,500+,0,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,2-9,0,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,10-49,1,33.33
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,50-249,2,66.67
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,250-499,0,0
+Obsługa rynku nieruchomościΔ,Real estate activities,serious,500+,0,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,2-9,99,10.51
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,10-49,184,19.53
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,50-249,229,24.31
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,250-499,123,13.06
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,500+,307,32.59
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,2-9,2,50
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,10-49,1,25
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,50-249,0,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,250-499,0,0
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",fatal,500+,1,25
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,2-9,4,36.36
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,10-49,1,9.09
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,50-249,3,27.27
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,250-499,1,9.09
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",serious,500+,2,18.18
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,2-9,139,6.5
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,10-49,370,17.3
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,50-249,696,32.54
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,250-499,343,16.04
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,500+,591,27.63
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,2-9,0,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,10-49,4,66.67
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,50-249,2,33.33
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,250-499,0,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,fatal,500+,0,0
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,2-9,1,3.7
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,10-49,15,55.56
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,50-249,7,25.93
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,250-499,1,3.7
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,serious,500+,3,11.11
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,2-9,130,4.62
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,10-49,432,15.34
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,50-249,1044,37.07
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,250-499,459,16.3
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,500+,751,26.67
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,2-9,1,20
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,10-49,1,20
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,50-249,2,40
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,250-499,1,20
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,fatal,500+,0,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,2-9,0,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,10-49,2,40
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,50-249,2,40
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,250-499,0,0
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,serious,500+,1,20
+Edukacja,Education,total,2-9,122,2.98
+Edukacja,Education,total,10-49,1094,26.75
+Edukacja,Education,total,50-249,2348,57.41
+Edukacja,Education,total,250-499,49,1.2
+Edukacja,Education,total,500+,477,11.66
+Edukacja,Education,fatal,2-9,0,0
+Edukacja,Education,fatal,10-49,1,33.33
+Edukacja,Education,fatal,50-249,1,33.33
+Edukacja,Education,fatal,250-499,0,0
+Edukacja,Education,fatal,500+,1,33.33
+Edukacja,Education,serious,2-9,0,0
+Edukacja,Education,serious,10-49,0,0
+Edukacja,Education,serious,50-249,6,75
+Edukacja,Education,serious,250-499,0,0
+Edukacja,Education,serious,500+,2,25
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,2-9,182,2.39
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,10-49,713,9.38
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,50-249,1350,17.75
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,250-499,1037,13.64
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,500+,4323,56.84
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,2-9,0,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,10-49,1,25
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,50-249,0,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,250-499,0,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,fatal,500+,3,75
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,2-9,0,0
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,10-49,1,14.29
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,50-249,5,71.43
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,250-499,1,14.29
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,serious,500+,0,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,2-9,44,7.06
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,10-49,194,31.14
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,50-249,271,43.5
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,250-499,67,10.75
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,500+,47,7.54
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,2-9,0,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,10-49,0,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,50-249,0,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,250-499,0,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",fatal,500+,0,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,2-9,0,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,10-49,1,25
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,50-249,3,75
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,250-499,0,0
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",serious,500+,0,0
+Pozostała działalność usługowa,Other service activities,total,2-9,91,21.46
+Pozostała działalność usługowa,Other service activities,total,10-49,136,32.08
+Pozostała działalność usługowa,Other service activities,total,50-249,161,37.97
+Pozostała działalność usługowa,Other service activities,total,250-499,21,4.95
+Pozostała działalność usługowa,Other service activities,total,500+,15,3.54
+Pozostała działalność usługowa,Other service activities,fatal,2-9,0,0
+Pozostała działalność usługowa,Other service activities,fatal,10-49,1,100
+Pozostała działalność usługowa,Other service activities,fatal,50-249,0,0
+Pozostała działalność usługowa,Other service activities,fatal,250-499,0,0
+Pozostała działalność usługowa,Other service activities,fatal,500+,0,0
+Pozostała działalność usługowa,Other service activities,serious,2-9,0,0
+Pozostała działalność usługowa,Other service activities,serious,10-49,1,33.33
+Pozostała działalność usługowa,Other service activities,serious,50-249,2,66.67
+Pozostała działalność usługowa,Other service activities,serious,250-499,0,0
+Pozostała działalność usługowa,Other service activities,serious,500+,0,0

@@ -1,0 +1,41 @@
+section_pl,section_en,year,accidents_total,accidents_collective,injured_total,injured_in_collective,fatal_in_collective,serious_in_collective,injured_minus_accidents,collective_injured_minus_collective_accidents,identity_holds
+OGÓŁEM,TOTAL,2024,66713,170,67000,457,22,41,287,287,1
+OGÓŁEM,TOTAL,2025,66474,172,66733,431,14,13,259,259,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",2024,838,0,838,0,0,0,0,0,1
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",2025,783,2,787,6,0,0,4,4,1
+Górnictwo i wydobywanie,Mining and quarrying,2024,2214,21,2311,118,9,1,97,97,1
+Górnictwo i wydobywanie,Mining and quarrying,2025,2012,12,2057,57,8,4,45,45,1
+Przetwórstwo przemysłowe,Manufacturing,2024,20933,34,20972,73,3,13,39,39,1
+Przetwórstwo przemysłowe,Manufacturing,2025,21108,25,21150,67,1,1,42,42,1
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",2024,506,10,520,24,1,2,14,14,1
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",2025,443,7,451,15,1,0,8,8,1
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",2024,2176,4,2181,9,0,1,5,5,1
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",2025,2120,8,2131,19,1,1,11,11,1
+Budownictwo,Construction,2024,3420,16,3442,38,0,8,22,22,1
+Budownictwo,Construction,2025,3217,14,3233,30,0,1,16,16,1
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,2024,9204,5,9209,10,0,2,5,5,1
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,2025,10044,15,10067,38,2,3,23,23,1
+Transport i gospodarka magazynowa,Transportation and storage,2024,5947,22,5975,50,5,2,28,28,1
+Transport i gospodarka magazynowa,Transportation and storage,2025,5653,20,5676,43,0,0,23,23,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,2024,1063,3,1068,8,0,1,5,5,1
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,2025,1053,3,1058,8,0,0,5,5,1
+Informacja i komunikacja,Information and communication,2024,372,0,372,0,0,0,0,0,1
+Informacja i komunikacja,Information and communication,2025,389,1,390,2,0,0,1,1,1
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,2024,501,5,508,12,0,0,7,7,1
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,2025,481,2,484,5,0,0,3,3,1
+Obsługa rynku nieruchomościΔ,Real estate activities,2024,631,1,632,2,0,0,1,1,1
+Obsługa rynku nieruchomościΔ,Real estate activities,2025,608,1,610,3,0,0,2,2,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",2024,1065,1,1066,2,0,0,1,1,1
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",2025,938,4,942,8,0,0,4,4,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,2024,2490,8,2500,18,3,0,10,10,1
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,2025,2128,11,2139,22,0,1,11,11,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,2024,2684,15,2704,35,1,5,20,20,1
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,2025,2787,20,2816,49,0,0,29,29,1
+Edukacja,Education,2024,4260,4,4264,8,0,2,4,4,1
+Edukacja,Education,2025,4082,8,4090,16,0,1,8,8,1
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,2024,7299,19,7324,44,0,4,25,25,1
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,2025,7585,16,7605,36,0,0,20,20,1
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",2024,687,1,689,3,0,0,2,2,1
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",2025,620,2,623,5,0,0,3,3,1
+Pozostała działalność usługowa,Other service activities,2024,423,1,425,3,0,0,2,2,1
+Pozostała działalność usługowa,Other service activities,2025,423,1,424,2,1,1,1,1,1

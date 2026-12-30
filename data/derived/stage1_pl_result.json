@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-31",
+  "candidate": "round-030 candidate 2: Poland GUS Accidents at work 2024-2025 measurement audit",
+  "decision": "CONDITIONAL GO",
+  "innovation_score": "36/40 (9+9+9+9)",
+  "checks": {
+    "total": 131,
+    "pass": 131,
+    "fail": 0,
+    "by_group": {
+      "structure": {
+        "total": 24,
+        "pass": 24
+      },
+      "main": {
+        "total": 19,
+        "pass": 19
+      },
+      "closure": {
+        "total": 36,
+        "pass": 36
+      },
+      "occurrence": {
+        "total": 14,
+        "pass": 14
+      },
+      "remote": {
+        "total": 6,
+        "pass": 6
+      },
+      "preliminary_final": {
+        "total": 20,
+        "pass": 20
+      },
+      "separate": {
+        "total": 5,
+        "pass": 5
+      },
+      "narrative": {
+        "total": 7,
+        "pass": 7
+      }
+    }
+  },
+  "manifest": {
+    "sources": 11,
+    "bytes": 6797559,
+    "derived_text": 3
+  },
+  "lit_search": {
+    "queries": 10,
+    "closest_records": 12,
+    "not_searched": [
+      "Semantic Scholar",
+      "DBLP",
+      "CNKI",
+      "Scopus",
+      "Web of Science",
+      "Embase"
+    ]
+  },
+  "journal_lock": {
+    "locks_total": 86,
+    "locks_states": {
+      "locked": 69,
+      "released": 17
+    },
+    "topic_lock_hits": 0,
+    "topic_ledger_hits": 0,
+    "ledger_lines": 1654,
+    "icsp": {
+      "label": "ICSP",
+      "locked": 0,
+      "released": 0,
+      "ledger_line_hits": 0,
+      "ledger_hit_lines": []
+    }
+  },
+  "key_values": {
+    "final_2025": {
+      "injured": 66733,
+      "fatal": 190,
+      "serious": 496,
+      "other": 66047,
+      "rate_per_1000": 4.73,
+      "implied_employed": 14108457,
+      "implied_range": [
+        14093559,
+        14123386
+      ]
+    },
+    "final_2024": {
+      "injured": 67000,
+      "fatal": 250,
+      "serious": 459,
+      "other": 66291,
+      "rate_per_1000": 4.74,
+      "implied_employed": 14135021
+    },
+    "registration_2023": {
+      "injured": 68663,
+      "fatal": 168,
+      "serious": 331
+    },
+    "occurrence_2024": {
+      "injured": 66727,
+      "fatal": 198,
+      "serious": 484,
+      "days_lost": 2881827
+    },
+    "occurrence_2023": {
+      "injured": 67341,
+      "fatal": 209,
+      "serious": 335,
+      "days_lost": 2858923
+    },
+    "occurrence_vs_registration_2024": {
+      "injured": -273,
+      "fatal": -52,
+      "serious": 25,
+      "days_lost": -13509
+    },
+    "occurrence_vs_registration_2023": {
+      "injured": -1322,
+      "fatal": 41,
+      "serious": 4
+    },
+    "preliminary_2025_press": {
+      "injured": 66733,
+      "fatal": 189,
+      "serious": 486,
+      "rate": 4.85
+    },
+    "final_vs_preliminary": {
+      "fatal": 1,
+      "serious": 10,
+      "rate": -0.12
+    },
+    "remote_2025": 252,
+    "remote_2024": 268,
+    "krus_2025": {
+      "total": 6881,
+      "fatal": 40
+    },
+    "krus_2024": {
+      "total": 7835,
+      "fatal": 38
+    },
+    "zus_2025": {
+      "compensations": 2133,
+      "amount_thousand_pln": 34336.2,
+      "mean_thousand_pln": 16.1
+    },
+    "implied_employed_sections_sum": 14122144,
+    "implied_employed_provinces_sum": 14117293
+  },
+  "target_journal": "International Journal of Injury Control and Safety Promotion (ICSP)",
+  "doc_gates_all_pass": true,
+  "docs": {
+    "2026-12-31-波兰GUS工作事故统计2024-2025测量审计-阶段1正式查新与可行性简报.md": {
+      "bytes": 20395,
+      "sha256": "04293526b56f6d5f81cd77e9bb2dd6d4e82624f20793f9098b92a7866168fd10"
+    },
+    "创新性评估.md": {
+      "bytes": 14640,
+      "sha256": "6cfebd7af04b548d02f4a23e1a2276d5d0cf221b1639065c00fdcf3a3b32e5b2"
+    },
+    "目标刊预核_ICSP.md": {
+      "bytes": 13312,
+      "sha256": "ac84b2c79a7ab1f87d3c28dfe11f15356af52bbb0bedea7094c343cc109a3a67"
+    }
+  }
+}

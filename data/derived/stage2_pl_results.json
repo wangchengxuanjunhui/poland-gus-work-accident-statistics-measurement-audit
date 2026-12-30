@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-31",
+ "candidate": "round-030 candidate 2: Poland GUS accidents at work 2024-2025 measurement audit",
+ "stage": 2,
+ "decision": "GO",
+ "checks": {
+  "stage2_checks": {
+   "total": 162,
+   "pass": 162,
+   "fail": 0
+  },
+  "independent_verify": {
+   "total": 47,
+   "pass": 47,
+   "fail": 0
+  }
+ },
+ "panels": 22,
+ "panel_rows_total": 2553,
+ "key_values": {
+  "final_2025": {
+   "injured": 66733,
+   "fatal": 190,
+   "serious": 496,
+   "other": 66047,
+   "women": 28309,
+   "adolescents": 179,
+   "days_lost": 2827242,
+   "days_per_injured": 42.5,
+   "rate": 4.73,
+   "implied_employed_mid": 14108456.7,
+   "implied_interval": [
+    14093558.6,
+    14123386.2
+   ]
+  },
+  "final_2024": {
+   "injured": 67000,
+   "fatal": 250,
+   "serious": 459,
+   "other": 66291,
+   "women": 27310,
+   "adolescents": 155,
+   "days_lost": 2895336,
+   "days_per_injured": 43.4,
+   "rate": 4.74,
+   "implied_employed_mid": 14135021.1,
+   "implied_interval": [
+    14120126.4,
+    14149947.2
+   ]
+  },
+  "implied_sums": {
+   "2025_sections": 14122143.6,
+   "2025_provinces": 14117292.6,
+   "2024_sections": 14149068.8,
+   "2024_provinces": 14145349.4
+  },
+  "historical_series_2010_2025_injured": {
+   "2010": 94207,
+   "2011": 97222,
+   "2012": 91000,
+   "2013": 88267,
+   "2014": 88641,
+   "2015": 87622,
+   "2016": 87886,
+   "2017": 88330,
+   "2018": 84304,
+   "2019": 83205,
+   "2020": 62740,
+   "2021": 68777,
+   "2022": 66606,
+   "2023": 68663,
+   "2024": 67000,
+   "2025": 66733
+  },
+  "historical_revisions": {
+   "adjacent_pairs": 14,
+   "pairs_with_count_revision": 0,
+   "pairs_with_days_per_injured_display_diff": 2,
+   "detail": [
+    {
+     "year": "2012",
+     "earlier": "42.1",
+     "later": "42.1361",
+     "diff": "0.0361"
+    },
+    {
+     "year": "2016",
+     "earlier": "43.5183",
+     "later": "43.5",
+     "diff": "-0.0183"
+    }
+   ]
+  },
+  "occurrence_2024_vs_registration": {
+   "injured": -273,
+   "fatal": -52,
+   "serious": 25,
+   "days_lost": -13509
+  },
+  "occurrence_2023_vs_registration": {
+   "injured": -1322,
+   "fatal": 41,
+   "serious": 4,
+   "days_lost": -61965
+  },
+  "preliminary_final": {
+   "fatal": 1,
+   "serious": 10,
+   "serious_pct": 2.06,
+   "rate": -0.12,
+   "rate_pct": -2.47
+  },
+  "remote_2025": 252,
+  "remote_2024": 268,
+  "remote_pct_change": -5.97,
+  "krus_2025": {
+   "total": 6881,
+   "fatal": 40
+  },
+  "krus_2024": {
+   "total": 7835,
+   "fatal": 38
+  },
+  "zus_2025": {
+   "compensations": 2133,
+   "amount_thousand_pln": 34336.2,
+   "mean_thousand_pln": 16.1
+  },
+  "breakpoint_ols_exploratory": {
+   "log_injured": {
+    "post2023_coef": 0.0354,
+    "se": 0.0578,
+    "p": 0.5405,
+    "ci95": [
+     -0.078,
+     0.1488
+    ]
+   },
+   "fatal_share_pp": {
+    "post2023_coef": 0.0841,
+    "se": 0.0519,
+    "p": 0.1054,
+    "ci95": [
+     -0.0177,
+     0.1859
+    ]
+   },
+   "serious_share_pp": {
+    "post2023_coef": 0.107,
+    "se": 0.0885,
+    "p": 0.2263,
+    "ci95": [
+     -0.0663,
+     0.2804
+    ]
+   },
+   "days_per_injured": {
+    "post2023_coef": -1.6976,
+    "se": 0.6743,
+    "p": 0.0118,
+    "ci95": [
+     -3.0193,
+     -0.376
+    ]
+   },
+   "mean_fatal_share_pre2010_2022": 0.321,
+   "mean_fatal_share_post2023": 0.301,
+   "mean_serious_share_pre2010_2022": 0.613,
+   "mean_serious_share_post2023": 0.637
+  },
+  "esaw_gus_2021_2024": {
+   "2021": {
+    "gus_nonfatal": 68558,
+    "esaw_nonfatal": 67929,
+    "diff_nonfatal": -629,
+    "gus_fatal": 219,
+    "esaw_fatal": 220,
+    "rate_ratio_gus_over_esaw_pct": -1.92
+   },
+   "2022": {
+    "gus_nonfatal": 66426,
+    "esaw_nonfatal": 66397,
+    "diff_nonfatal": -29,
+    "gus_fatal": 180,
+    "esaw_fatal": 180,
+    "rate_ratio_gus_over_esaw_pct": 1.39
+   },
+   "2023": {
+    "gus_nonfatal": 68495,
+    "esaw_nonfatal": 65307,
+    "diff_nonfatal": -3188,
+    "gus_fatal": 168,
+    "esaw_fatal": 168,
+    "rate_ratio_gus_over_esaw_pct": 5.1
+   },
+   "2024": {
+    "gus_nonfatal": 66750,
+    "esaw_nonfatal": 65517,
+    "diff_nonfatal": -1233,
+    "gus_fatal": 250,
+    "esaw_fatal": 250,
+    "rate_ratio_gus_over_esaw_pct": 1.58
+   }
+  },
+  "esaw_section_2024": {
+   "nace_sections": 19,
+   "ratio_min": 0.9569,
+   "ratio_max": 0.9969,
+   "nonfatal_esaw_sum": 65517,
+   "nonfatal_gus_sum": 66750,
+   "diff": -1233,
+   "spearman": {
+    "nonfatal_rate_gus_vs_esaw": {
+     "rho": 0.9368,
+     "p": 3.543777929131535e-09
+    },
+    "total_rate_gus_vs_esaw": {
+     "rho": 0.9351,
+     "p": 4.446148370750688e-09
+    }
+   }
+  },
+  "denominator_gap": {
+   "2023": {
+    "gap": 998429.9,
+    "gap_pct_of_gus_avg": 6.588
+   },
+   "2024": {
+    "gap": 1021093.9,
+    "gap_pct_of_gus_avg": 6.737
+   },
+   "2025": {
+    "gap": 1038893.3,
+    "gap_pct_of_gus_avg": 6.859
+   }
+  },
+  "gus_employed_31dec": {
+   "2022": 15168969,
+   "2023": 15142530,
+   "2024": 15169700,
+   "2025": 15125000
+  }
+ },
+ "docs": {
+  "分析计划.md": {
+   "bytes": 7265,
+   "sha256": "98fe31a5c3654384d8e34ef0bc6dda04390c0208f0f335cfa0061492b5790fa1"
+  },
+  "数字对账.md": {
+   "bytes": 9048,
+   "sha256": "39a8a91b31a74012665296450a5e774f20c3db5110dfb8ab454fd5b1fa19d1d9"
+  },
+  "数据字典.md": {
+   "bytes": 8501,
+   "sha256": "051bf6ab4f04f8db45bd0d49beadf89e98a39f4350cd59824821a980e746707a"
+  },
+  "稳健性与外部对照.md": {
+   "bytes": 9672,
+   "sha256": "7137b7e7bccde6a1d9d5727fa8285750a7809d7a1f567a9afea3fc02a3ea2e58"
+  },
+  "结果.md": {
+   "bytes": 12566,
+   "sha256": "763581d7296d34ad9b9110b70c6ff1f5e79f86d9a230dc7c1a561cc4cf81c382"
+  },
+  "阶段2_波兰GUS工作事故统计测量审计_数据准备与外部对照记录_20261231.md": {
+   "bytes": 4299,
+   "sha256": "10c335f59bb3da03f17e573cf2d7e92ea3af37c00a66489669d2d6f2177bfc0b"
+  },
+  "阶段2判定.md": {
+   "bytes": 5851,
+   "sha256": "502fb31e0c956a6df8d9bfa6603531a24f0bf306471c01c54afd917aa56d6b84"
+  }
+ },
+ "doc_gates": "stage2_pl_gates_log.json",
+ "status": {
+  "submitted": false,
+  "locked": false,
+  "feishu_pushed": false,
+  "stage1_changed": false,
+  "other_candidates_touched": false
+ },
+ "next_step": "stage 3: new literatures check, update innovation assessment, create 论证链自检.md and AI使用记录.md, target journal scope & three-question comparison, English manuscript v0.1 and full gates"
+}

@@ -1,0 +1,4 @@
+year,injured_total,published_rate_per_1000,implied_employed_mid,implied_employed_lower,implied_employed_upper,gus_employed_31dec_prev,gus_employed_31dec_curr,gus_employed_average,gap_gus_avg_minus_implied_mid,gap_pct_of_gus_avg,gap_pct_of_implied_mid
+2023,68663,4.85,14157319.6,14142739.4,14171929.8,15168969,15142530,15155749.5,998429.9,6.588,7.052
+2024,67000,4.74,14135021.1,14120126.4,14149947.2,15142530,15169700,15156115,1021093.9,6.737,7.224
+2025,66733,4.73,14108456.7,14093558.6,14123386.2,15169700,15125000,15147350,1038893.3,6.859,7.364

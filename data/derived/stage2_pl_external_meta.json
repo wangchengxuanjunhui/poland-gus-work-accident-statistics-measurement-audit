@@ -1,0 +1,48 @@
+{
+ "panels": {
+  "pl_external_esaw_gus_2021_2024.csv": {
+   "rows": 4,
+   "cols": 16,
+   "bytes": 667
+  },
+  "pl_denominator_recheck_2023_2025.csv": {
+   "rows": 3,
+   "cols": 12,
+   "bytes": 550
+  },
+  "pl_esaw_section_2024.csv": {
+   "rows": 19,
+   "cols": 16,
+   "bytes": 3009
+  }
+ },
+ "eurostat": {
+  "hsw_n2_01_updated": "2026-10-21T23:00:00+0200",
+  "hsw_n2_02_updated": "2026-10-21T23:00:00+0200",
+  "hsw_n2_01_label": "Non-fatal accidents at work by NACE Rev. 2 activity and sex",
+  "hsw_n2_02_label": "Fatal Accidents at work by NACE Rev. 2 activity"
+ },
+ "spearman_2024": {
+  "nonfatal_rate_gus_vs_esaw": {
+   "rho": 0.9368,
+   "p": 3.543777929131535e-09
+  },
+  "total_rate_gus_vs_esaw": {
+   "rho": 0.9351,
+   "p": 4.446148370750688e-09
+  }
+ },
+ "gus_employed": {
+  "2022": 15168969,
+  "2023": 15142530,
+  "2024": 15169700,
+  "2025": 15125000
+ },
+ "gus_rates": {
+  "2021": 4.75,
+  "2022": 4.76,
+  "2023": 4.85,
+  "2024": 4.74,
+  "2025": 4.73
+ }
+}

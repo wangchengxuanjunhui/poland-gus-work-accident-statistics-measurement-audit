@@ -1,0 +1,75 @@
+year,level,unit_name,injured,published_rate_per_1000,implied_employed_mid,implied_employed_lower,implied_employed_upper
+2024,section,OGÓŁEM,67000,4.74,14135021.1,14120126.4,14149947.2
+2024,section,"Rolnictwo, leśnictwo, łowiectwo i rybactwo",838,4.81,174220.4,174039.5,174401.7
+2024,section,Górnictwo i wydobywanie,2311,17.57,131531,131493.6,131568.5
+2024,section,Przetwórstwo przemysłowe,20972,7.53,2785126.2,2783278,2786976.7
+2024,section,"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ",520,4.55,114285.7,114160.3,114411.4
+2024,section,Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,2181,13.03,167383,167318.8,167447.2
+2024,section,Budownictwo,3442,3.27,1052599.4,1050992.4,1054211.3
+2024,section,Handel; naprawa pojazdów samochodowychΔ,9209,4.14,2224396.1,2221712.9,2227085.9
+2024,section,Transport i gospodarka magazynowa,5975,6.36,939465.4,938727.4,940204.6
+2024,section,Zakwaterowanie i gastronomiaΔ,1068,3.3,323636.4,323146.7,324127.5
+2024,section,Informacja i komunikacja,372,0.69,539130.4,535251.8,543065.7
+2024,section,Działalność finansowa i ubezpieczeniowa,508,1.56,325641,324600.6,326688.1
+2024,section,Obsługa rynku nieruchomościΔ,632,3.52,179545.5,179290.8,179800.9
+2024,section,"Działalność profesjonalna, naukowa i techniczna",1066,1.27,839370.1,836078.4,842687.7
+2024,section,Administrowanie i działalność wspierającaΔ,2500,4.47,559284.1,558659.2,559910.4
+2024,section,Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,2704,2.6,1040000,1038003.8,1042003.9
+2024,section,Edukacja,4264,3.5,1218285.7,1216547.8,1220028.6
+2024,section,Opieka zdrowotna i pomoc społeczna,7324,7.49,977837.1,977184.8,978490.3
+2024,section,"Działalność związana z kulturą, rozrywką i rekreacją",689,4.03,170967.7,170755.9,171180.1
+2024,section,Pozostała działalność usługowa,425,1.1,386363.6,384615.4,388127.9
+2025,section,OGÓŁEM,66733,4.73,14108456.7,14093558.6,14123386.2
+2025,section,"Rolnictwo, leśnictwo, łowiectwo i rybactwo",787,6.4,122968.8,122872.8,123064.9
+2025,section,Górnictwo i wydobywanie,2057,16.05,128162,128122.1,128201.9
+2025,section,Przetwórstwo przemysłowe,21150,7.69,2750325.1,2748538,2752114.5
+2025,section,"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ",451,3.92,115051,114904.5,115198
+2025,section,Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,2131,12.63,168725.3,168658.5,168792.1
+2025,section,Budownictwo,3233,3.05,1060000,1058265.1,1061740.6
+2025,section,Handel; naprawa pojazdów samochodowychΔ,10067,4.62,2179004.3,2176648.6,2181365.1
+2025,section,Transport i gospodarka magazynowa,5676,6.15,922926.8,922177.1,923677.8
+2025,section,Zakwaterowanie i gastronomiaΔ,1058,3.23,327554.2,327047.9,328062
+2025,section,Informacja i komunikacja,390,0.71,549295.8,545454.5,553191.5
+2025,section,Działalność finansowa i ubezpieczeniowa,484,1.46,331506.8,330375.4,332646
+2025,section,Obsługa rynku nieruchomościΔ,610,3.35,182089.6,181818.2,182361.7
+2025,section,"Działalność profesjonalna, naukowa i techniczna",942,1.11,848648.6,844843,852488.7
+2025,section,Administrowanie i działalność wspierającaΔ,2139,3.79,564379.9,563636.4,565125.5
+2025,section,Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,2816,2.65,1062641.5,1060640.3,1064650.3
+2025,section,Edukacja,4090,3.29,1243161.1,1241274.7,1245053.3
+2025,section,Opieka zdrowotna i pomoc społeczna,7605,7.64,995418.8,994767.8,996070.7
+2025,section,"Działalność związana z kulturą, rozrywką i rekreacją",623,3.58,174022.3,173779.6,174265.7
+2025,section,Pozostała działalność usługowa,424,1.07,396261.7,394418.6,398122.1
+2025,province,Poland,66733,4.73,14108456.7,14093558.6,14123386.2
+2024,province,Poland,67000,4.74,14135021.1,14120126.4,14149947.2
+2025,province,Dolnośląskie,5878,5.43,1082504.6,1081508.7,1083502.3
+2024,province,Dolnośląskie,5970,5.49,1087431.7,1086442.2,1088423
+2025,province,Kujawsko-pomorskie,3563,5.85,609059.8,608539.7,609580.8
+2024,province,Kujawsko-pomorskie,3560,5.78,615917,615384.6,616450.2
+2025,province,Lubelskie,2656,4.85,547628.9,547064.9,548194
+2024,province,Lubelskie,2790,5.07,550295.9,549753.7,550839.1
+2025,province,Lubuskie,1593,5.18,307529,307232.4,307826.1
+2024,province,Lubuskie,1553,5.03,308747.5,308440.9,309054.7
+2025,province,Łódzkie,4091,5.08,805315,804523.1,806108.4
+2024,province,Łódzkie,4149,5.18,800965.3,800192.9,801739.1
+2025,province,Małopolskie,4627,3.63,1274655.6,1272902.3,1276413.8
+2024,province,Małopolskie,4681,3.61,1296675.9,1294882.4,1298474.3
+2025,province,Mazowieckie,8673,2.83,3064664.3,3059259.3,3070088.5
+2024,province,Mazowieckie,8848,2.91,3040549.8,3035334.5,3045783.1
+2025,province,Opolskie,1920,6.83,281112.7,280907.1,281318.7
+2024,province,Opolskie,1815,6.35,285826.8,285601.9,286052
+2025,province,Podkarpackie,2871,4.77,601886.8,601256.5,602518.4
+2024,province,Podkarpackie,2770,4.6,602173.9,601520.1,602829.2
+2025,province,Podlaskie,1687,5.25,321333.3,321027.6,321639.7
+2024,province,Podlaskie,1776,5.39,329499.1,329193.7,329805
+2025,province,Pomorskie,4128,4.86,849382.7,848509.8,850257.5
+2024,province,Pomorskie,3965,4.66,850858.4,849946.4,851772.3
+2025,province,Śląskie,10117,6.47,1563678.5,1562471,1564887.9
+2024,province,Śląskie,10523,6.68,1575299.4,1574121.2,1576479.4
+2025,province,Świętokrzyskie,1759,5.5,319818.2,319527.7,320109.2
+2024,province,Świętokrzyskie,1680,5.35,314018.7,313725.5,314312.4
+2025,province,Warmińsko-mazurskie,2284,5.92,385810.8,385485.2,386136.9
+2024,province,Warmińsko-mazurskie,2241,5.72,391783.2,391441,392126
+2025,province,Wielkopolskie,7827,4.89,1600613.5,1598978.5,1602251.8
+2024,province,Wielkopolskie,7632,4.8,1590000,1588345.5,1591658
+2025,province,Zachodniopomorskie,3059,6.09,502298.9,501886.8,502711.6
+2024,province,Zachodniopomorskie,3047,6.03,505306.8,504888.2,505726.1

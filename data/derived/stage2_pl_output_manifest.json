@@ -1,0 +1,648 @@
+{
+ "generated_at": "2026-12-31 05:29:22",
+ "stage2_dir": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-波兰GUS工作事故统计测量审计",
+ "stage2_files": 35,
+ "stage2_bytes": 366300,
+ "files": [
+  {
+   "file": "pl_accidents_2024_2025.csv",
+   "bytes": 4450,
+   "sha256": "97effeb342afcf3bd79a2172c973ebe8360ef42e137ee3f682bfb430b010470a"
+  },
+  {
+   "file": "pl_age_2025.csv",
+   "bytes": 50682,
+   "sha256": "65301ea00d87e8dfc99171a9dab29c2f023b8d4338a65165218c78406f9946c8"
+  },
+  {
+   "file": "pl_days_lost_bands_2025.csv",
+   "bytes": 2195,
+   "sha256": "0c11763a44d9f40ae11c610f71bbb9b9e9635635046731396b267901869c6487"
+  },
+  {
+   "file": "pl_denominator_recheck_2023_2025.csv",
+   "bytes": 550,
+   "sha256": "03cc62762f30d383885a7e6a6581542e7199559bda1e94b23a227c45923036ec"
+  },
+  {
+   "file": "pl_edition_overlap_revisions_2011_2024.csv",
+   "bytes": 2364,
+   "sha256": "2069c9094573429f61fbb729714a8e577d46aa01a3611b6466cf61905b5fb927"
+  },
+  {
+   "file": "pl_employment_status_2025.csv",
+   "bytes": 2164,
+   "sha256": "1d85deede44325841c464aa17a479e629d6c2b649d20859d078faebbc9f97615"
+  },
+  {
+   "file": "pl_esaw_section_2024.csv",
+   "bytes": 3009,
+   "sha256": "99eac366e94a9d84affd96d360ac70f80607c9a852c5826d8b8c3c7999af07f1"
+  },
+  {
+   "file": "pl_external_esaw_gus_2021_2024.csv",
+   "bytes": 667,
+   "sha256": "a6c9ffab9397dbf3a5e8e3c017994631a5bdff90dd67356cbae3f3066c533e96"
+  },
+  {
+   "file": "pl_krus_private_farms_2024_2025.csv",
+   "bytes": 4000,
+   "sha256": "e1257f9ea58c7014189dc87c5ff16ca6aaeb7a999b54e7ae3e5ed15afb7089d1"
+  },
+  {
+   "file": "pl_main_2024_2025.csv",
+   "bytes": 374,
+   "sha256": "a2e6a9528a0543ae08614bed5daea6260d4273ab607fff967105eaffeb90b736"
+  },
+  {
+   "file": "pl_main_series_2010_2025.csv",
+   "bytes": 1382,
+   "sha256": "2871c2256c8b8d525c1c9716f16953e6eebe9fc78df4203662378e64a8c7040e"
+  },
+  {
+   "file": "pl_monthly_2025.csv",
+   "bytes": 63424,
+   "sha256": "352eb77ce11947243a30813da2fd2f2dccf633bfce191dba363b1e39a586cfa1"
+  },
+  {
+   "file": "pl_occurrence_2022_2024.csv",
+   "bytes": 833,
+   "sha256": "3c4497f1bb24d43a4eda13887b8a3a78b2a19c5ae293b57dcd2775569257c18b"
+  },
+  {
+   "file": "pl_ownership_2025.csv",
+   "bytes": 6020,
+   "sha256": "3703b24afba6a37f882705d76e348c6e9c7f993273d8946fcc062b0767687314"
+  },
+  {
+   "file": "pl_preliminary_final_2025.csv",
+   "bytes": 4682,
+   "sha256": "6d2629c6702cccc7937d7ff6affe75d4e1423ecb910305c819683547d332f335"
+  },
+  {
+   "file": "pl_provinces_2024_2025.csv",
+   "bytes": 3092,
+   "sha256": "ac6fa5f9b39620a70d91a7a8b9185524f2dc33976eb85b381f254a1e57fb7b26"
+  },
+  {
+   "file": "pl_rates_recheck_2024_2025.csv",
+   "bytes": 6011,
+   "sha256": "2b85a794ced99bcbd12d885ce7242dfae796e805021ef3cdbc99d6ce5ee9dc84"
+  },
+  {
+   "file": "pl_remote_work_2024_2025.csv",
+   "bytes": 1524,
+   "sha256": "f3e37e5602cda4d75f6b4ae66138c42834eff9a7b87bff1677f08f48ffc4e0ee"
+  },
+  {
+   "file": "pl_sections_2024_2025.csv",
+   "bytes": 6183,
+   "sha256": "92093d87ecf581c5d897c28b8a04102c0563b5a01a96ea9ea80efc3958329b93"
+  },
+  {
+   "file": "pl_seniority_2025.csv",
+   "bytes": 44800,
+   "sha256": "cb49238b381235513824f944203a2331f70ccacc4f3f705d204b642085bd6d4e"
+  },
+  {
+   "file": "pl_size_2025.csv",
+   "bytes": 28439,
+   "sha256": "11d124a1ef8b3b7a64662f849d881cfefa2ade7a5f0f11d572b376da16c9b73c"
+  },
+  {
+   "file": "pl_zus_selfemployed_2025.csv",
+   "bytes": 894,
+   "sha256": "329475dc6a1cdf3fd07bc46d158a1aedc548874796bb6a6da8ee2a454121ccef"
+  },
+  {
+   "file": "stage2_pl_check.json",
+   "bytes": 24850,
+   "sha256": "99047eaff1e5384dfdc2454eb8f30d4d7e3f88ac5f94c21694597585c4d3b775"
+  },
+  {
+   "file": "stage2_pl_external_meta.json",
+   "bytes": 1004,
+   "sha256": "838a834a63f663e1fc7a5d782b54b183e12b5724651eed75f4ee7e63bac77a3a"
+  },
+  {
+   "file": "stage2_pl_gates_log.json",
+   "bytes": 13758,
+   "sha256": "e1693d5b61dfd7934d795eb2a8bc4447b6e902a006f2d3ab1f15bda94808575c"
+  },
+  {
+   "file": "stage2_pl_results.json",
+   "bytes": 6488,
+   "sha256": "6b0fce9e0824c7f59fcf174352ae1f34fdbca4428f709adb050245732f65a55c"
+  },
+  {
+   "file": "stage2_pl_source_manifest.json",
+   "bytes": 18627,
+   "sha256": "ed4514b2652eb240e64c7abc9652670c27f057c7b83449b37edeb75541f091ce"
+  },
+  {
+   "file": "stage2_pl_verify.json",
+   "bytes": 6632,
+   "sha256": "86ee3fb6dad6c770e67eb46cc99560ea5ba2c4556755420c58d87a55aece49b2"
+  },
+  {
+   "file": "分析计划.md",
+   "bytes": 7265,
+   "sha256": "98fe31a5c3654384d8e34ef0bc6dda04390c0208f0f335cfa0061492b5790fa1"
+  },
+  {
+   "file": "数字对账.md",
+   "bytes": 9048,
+   "sha256": "39a8a91b31a74012665296450a5e774f20c3db5110dfb8ab454fd5b1fa19d1d9"
+  },
+  {
+   "file": "数据字典.md",
+   "bytes": 8501,
+   "sha256": "051bf6ab4f04f8db45bd0d49beadf89e98a39f4350cd59824821a980e746707a"
+  },
+  {
+   "file": "稳健性与外部对照.md",
+   "bytes": 9672,
+   "sha256": "7137b7e7bccde6a1d9d5727fa8285750a7809d7a1f567a9afea3fc02a3ea2e58"
+  },
+  {
+   "file": "结果.md",
+   "bytes": 12566,
+   "sha256": "763581d7296d34ad9b9110b70c6ff1f5e79f86d9a230dc7c1a561cc4cf81c382"
+  },
+  {
+   "file": "阶段2_波兰GUS工作事故统计测量审计_数据准备与外部对照记录_20261231.md",
+   "bytes": 4299,
+   "sha256": "10c335f59bb3da03f17e573cf2d7e92ea3af37c00a66489669d2d6f2177bfc0b"
+  },
+  {
+   "file": "阶段2判定.md",
+   "bytes": 5851,
+   "sha256": "502fb31e0c956a6df8d9bfa6603531a24f0bf306471c01c54afd917aa56d6b84"
+  }
+ ],
+ "src_dir": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round030_poland\\stage2",
+ "src_files": 92,
+ "src_bytes": 64639253,
+ "src": [
+  {
+   "file": "append_progress_and_board.py",
+   "bytes": 6895,
+   "sha256": "1f37ce1d0263fe3050ac5c2722c4818f5a92f8d99e46622e78e421cba5cfc1b9"
+  },
+  {
+   "file": "archive_links.json",
+   "bytes": 5357,
+   "sha256": "6e86fc5c78040b9cbf855d556d1b8141378214eaa2ed20cb5d096f6987519f89"
+  },
+  {
+   "file": "build_pl_external_panels.py",
+   "bytes": 10208,
+   "sha256": "eab670deea192aff7316a4172953ac214a058eb9fcb075a24240507f60efd20a"
+  },
+  {
+   "file": "build_pl_stage2_panels.py",
+   "bytes": 36583,
+   "sha256": "00fe2815fa1f7f2da806ed47c536522fc741ef27637612770a45f86ea79881f9"
+  },
+  {
+   "file": "dbg3.py",
+   "bytes": 805,
+   "sha256": "8d4c181e084ff3ebc66f37c340de83a4fd7dbbde883792980866afede661039f"
+  },
+  {
+   "file": "dbg_implied.py",
+   "bytes": 499,
+   "sha256": "567d6be73e29d6710f13b7816d90ef119ace67058d4239cb93873f1a5bacd4d7"
+  },
+  {
+   "file": "discover_archives.py",
+   "bytes": 1788,
+   "sha256": "134ccbbe88b528093d668a149228d945056d2f91cab75622d223b30135aeee40"
+  },
+  {
+   "file": "download_historical.py",
+   "bytes": 2413,
+   "sha256": "ce60db6570b0cc862e7ee49775a47df1501ff8474ee1ab20cc06a67ba59609d4"
+  },
+  {
+   "file": "dump_dane.py",
+   "bytes": 964,
+   "sha256": "d2496fac4af38679dcbd65783be4e331b862d5a34e0f1b75916836bd36dbe71e"
+  },
+  {
+   "file": "dump_dane.txt",
+   "bytes": 37850,
+   "sha256": "ce33459e7320f74c56beb828db8b49d6783f982dabcde882e6d26d43b2bc2cf8"
+  },
+  {
+   "file": "dump_emp_notes.py",
+   "bytes": 547,
+   "sha256": "5d657f3e0daed84269cf560469fd807895c3abfc958f3f90f115245bfa097fd1"
+  },
+  {
+   "file": "dump_emp_notes.txt",
+   "bytes": 7996,
+   "sha256": "eb4f902c088aafe789b51a9bd934c9460e3b73a8f31732752bd63eea8c294c9a"
+  },
+  {
+   "file": "dump_pdf_pages.py",
+   "bytes": 409,
+   "sha256": "f00708643add536adf5232e18577d6f2e01c8a5bf4b98f73032e2e64b67eeebf"
+  },
+  {
+   "file": "dump_pdf_pages.txt",
+   "bytes": 39640,
+   "sha256": "82d799f793295f98a3e770a5dfa27e0c0c67e9969c21aaf1a29f9ce1a99de668"
+  },
+  {
+   "file": "dump_tables.py",
+   "bytes": 841,
+   "sha256": "c2aa0fafbdf627fd609ca71642ddc0b6d237cdee97caec3e65a8acb1708153b8"
+  },
+  {
+   "file": "dump_tables.txt",
+   "bytes": 56692,
+   "sha256": "c458a07434c37bc43b1ab86531936a5c51ad30a59ea513d614ae8801cafc0861"
+  },
+  {
+   "file": "employment/PL_GUS_pracujacy_2022_info.pdf",
+   "bytes": 8448211,
+   "sha256": "5deb1f7914cbec6123fa56e04bbbbefcb4ba10bc86a9138fdd13ef69d94b577b"
+  },
+  {
+   "file": "employment/PL_GUS_pracujacy_2022_tablice.xlsx",
+   "bytes": 1650911,
+   "sha256": "3f15a2478543ae2379516e42b15d6c431afbc5e9b59d08522b6e7813d9495112"
+  },
+  {
+   "file": "employment/PL_GUS_pracujacy_2023.xlsx",
+   "bytes": 1970166,
+   "sha256": "4b3c9c01cc0d25c1ef7d511c86f437a50b7687b2ed58f5d0a5a821407ecaffe8"
+  },
+  {
+   "file": "employment/PL_GUS_pracujacy_dec2024.pdf",
+   "bytes": 860756,
+   "sha256": "506d34fd62f59f0f525aa7d34e157fe2fef7e4a79e3c28a98233a37396fa8af1"
+  },
+  {
+   "file": "employment/PL_GUS_pracujacy_dec2025.pdf",
+   "bytes": 579478,
+   "sha256": "4c8c69186460fd4cdbe7a0fa4e1602d54e6be4bca65ee91af717c6fb6e3c7843"
+  },
+  {
+   "file": "external/PL_eurostat_hsw_n2_01.json",
+   "bytes": 46008,
+   "sha256": "5dcb5ad6b0e4a9492ee4403234f38ea096bf080235f1fad3064cffc9c9290b8a"
+  },
+  {
+   "file": "external/PL_eurostat_hsw_n2_02.json",
+   "bytes": 17646,
+   "sha256": "7ad6e139417902f392fcc28a89a995b444d0dcff7719dba9958f0f0e7d917e0d"
+  },
+  {
+   "file": "fetch_external.py",
+   "bytes": 2046,
+   "sha256": "e14ddf592eef05c49997972e09810b04381eab9cbf71670c9bfc34c19f76779e"
+  },
+  {
+   "file": "final_sanity.py",
+   "bytes": 1838,
+   "sha256": "4bc1f6b861edb28ac1a1bc5633ba6c31e0cb9dd36ba6face3605196609f4e8f6"
+  },
+  {
+   "file": "finalize_pl_stage2.py",
+   "bytes": 11282,
+   "sha256": "d35705ae6d70f334e33aaafebbeb93ba9584b512880b7918fb2ff1629876c189"
+  },
+  {
+   "file": "grep_report.py",
+   "bytes": 432,
+   "sha256": "918d94fed5669c11063205cf4c9ada5cf0fb33f923bd34ab3588510cd4cda705"
+  },
+  {
+   "file": "historical/PL_GUS_2011_pw_wypadki_przy_pracy_2011.pdf",
+   "bytes": 1780524,
+   "sha256": "8a193b873e15f2690335406539724260beab752476508121cc049428b35d4aa8"
+  },
+  {
+   "file": "historical/PL_GUS_2012_pw_wypadki_przy_pracy_w_2012.pdf",
+   "bytes": 2180186,
+   "sha256": "bf8fb63fdab5ba0d475d00e94f22f3d366edce413a57ced6253d9a8ed2103f8c"
+  },
+  {
+   "file": "historical/PL_GUS_2013_pw_wypadki_przy_pracy_w_2013.pdf",
+   "bytes": 2365982,
+   "sha256": "67e8855673d20b8027764e969e3e42ecda8303c50c72b95b0e72743dd77db1b4"
+  },
+  {
+   "file": "historical/PL_GUS_2013_wypadki_przy_pracy_w_2013_r.__excel__internet.xls",
+   "bytes": 965120,
+   "sha256": "d80ab2365796fcfb941eab52b5a9c19802ddc8d4d2da4e42c5a8e9759df24f1d"
+  },
+  {
+   "file": "historical/PL_GUS_2014_wypadki_przy_pracy_w_2014.pdf",
+   "bytes": 4274459,
+   "sha256": "83361a7d5f583947190cc077dd7f217bf58eb19e60d03f5fcdeb43b91f65d2d8"
+  },
+  {
+   "file": "historical/PL_GUS_2014_wypadki_przy_pracy_w_2014_tabele.xlsx",
+   "bytes": 583390,
+   "sha256": "a4f67ad1855f8ddc8c8411bade7d395ce1f3625a8d0642fd7ca43544885cfdde"
+  },
+  {
+   "file": "historical/PL_GUS_2015_pw_wypadki_przy_pracy_w_2015.pdf",
+   "bytes": 7182219,
+   "sha256": "07930747d9c2c9bd622d133864791be8576124c11fb9b821604e31088991396b"
+  },
+  {
+   "file": "historical/PL_GUS_2015_wypadki_przy_pracy_w_2015_r__-_tablice_do_internetu.xlsx",
+   "bytes": 625434,
+   "sha256": "64194581564bc31f3a2396e594a197dfb792b7951b7f2776cbcc25387a1415f9"
+  },
+  {
+   "file": "historical/PL_GUS_2016_pw_wypadki_przy_pracy_w_2016.pdf",
+   "bytes": 7891074,
+   "sha256": "d5f6db0ebb4255306d5c1b2c8f9a42880d634c189d4d7cab9559ce3b25e8eb73"
+  },
+  {
+   "file": "historical/PL_GUS_2016_tablice_wypadki_przy_pracy_w_2016.xlsx",
+   "bytes": 629477,
+   "sha256": "43c0ffef8a733ff3ab41658531b96eaa9307b44687124fa9f0e9879762d9ea5c"
+  },
+  {
+   "file": "historical/PL_GUS_2017_tablice_wypadki_przy_pracy_w_2017.xlsx",
+   "bytes": 598061,
+   "sha256": "1f5c5207b7f4b552c8831a2c4752c419e7ac01c026f085c8f93d0d251f1c33ae"
+  },
+  {
+   "file": "historical/PL_GUS_2017_wypadki_przy_pracy_w_2017_roku_zakladki.pdf",
+   "bytes": 1717772,
+   "sha256": "4dec438a07ed4b05d33537ed1ac547411069b68d2b077b700aa0870ac3712577"
+  },
+  {
+   "file": "historical/PL_GUS_2018_wypadki_przy_pracy_w_2018.pdf",
+   "bytes": 1106136,
+   "sha256": "b84061da690bea792b1b6cfd3410857324ddd4f5ede556bad443d6cb27265732"
+  },
+  {
+   "file": "historical/PL_GUS_2018_wypadki_przy_pracy_w_2018_tablice.xlsx",
+   "bytes": 1165649,
+   "sha256": "53ad3111e36acca90d5a4345bac95946563a1dcbb093326960c4998a0523face"
+  },
+  {
+   "file": "historical/PL_GUS_2019_tablice_-_wypadki_przy_pracy_w_2019.xlsx",
+   "bytes": 1017962,
+   "sha256": "7ea3e7256102f2e2d0665f4085b95409f11e3a8586feab55125f546f919318f2"
+  },
+  {
+   "file": "historical/PL_GUS_2019_wypadki_przy_pracy_2019.pdf",
+   "bytes": 3421055,
+   "sha256": "9edf5fe1e993a26ada3a1f4d63f5fb9c0097b170aca9bf71c318adb0605a5d53"
+  },
+  {
+   "file": "historical/PL_GUS_2020_dane_do_wykresow_i_map_2020.xlsx",
+   "bytes": 55700,
+   "sha256": "3faf9f8f1894c10315180bb9a20838fd4516fd3fff297d9c9f050f6821b856b2"
+  },
+  {
+   "file": "historical/PL_GUS_2020_tablice_wypadki_przy_pracy_w_2020.xlsx",
+   "bytes": 904506,
+   "sha256": "4e117635f9f30a90bae7b7993a0358a04d14353789a2a3c01459de62ab766ca2"
+  },
+  {
+   "file": "historical/PL_GUS_2020_wypadki_przy_pracy_2020_okl.pdf",
+   "bytes": 770974,
+   "sha256": "e8ad21f236de148cc409fd13b498eb9055b1adf1e5704413c1b7c6d285a31086"
+  },
+  {
+   "file": "historical/PL_GUS_2021_dane_do_wykresow_i_map_2021.xlsx",
+   "bytes": 60008,
+   "sha256": "255249a995084784c83fff25757933cfa833240588878c813206ece4612b1eaf"
+  },
+  {
+   "file": "historical/PL_GUS_2021_tablice_wypadki_przy_pracy_2021.xlsx",
+   "bytes": 916905,
+   "sha256": "deda07cbfb9c9e7c2c9e18b55ef6831da94dd5bc96579cf5e4f38a1578277814"
+  },
+  {
+   "file": "historical/PL_GUS_2021_wypadki_przy_pracy_w_2021_roku.pdf",
+   "bytes": 1951212,
+   "sha256": "28d2f632428063acba8b4b09cc30c0308257b341ed2b25f74c43c2b62c3421bb"
+  },
+  {
+   "file": "historical/PL_GUS_2022_dane_do_wykresow_i_map_wypadki_przy_pracy_w_2022.xlsx",
+   "bytes": 64719,
+   "sha256": "8b59d3954b4f312c8528eb0f150b27ff7e33b0b8c3df134c3b6bde21c3f3aee1"
+  },
+  {
+   "file": "historical/PL_GUS_2022_tablice_wypadki_przy_pracy_2022.xlsx",
+   "bytes": 916919,
+   "sha256": "76e1db43be57cafa34c7966d05c6a34b0557cf0178b378978ae7a2a226225f74"
+  },
+  {
+   "file": "historical/PL_GUS_2022_wypadki_przy_pracy_w_2022_r..pdf",
+   "bytes": 1983199,
+   "sha256": "c876939a89958f9295fb49e2bc95a0295cb141a211aa59e9b4b2b1a2caf10b36"
+  },
+  {
+   "file": "historical/PL_GUS_2023_wypadki_przy_pracy_w_2023_r..pdf",
+   "bytes": 1791506,
+   "sha256": "85869189a4ec4d552f36947e755887620fca5652be1141957f935f2647c99d85"
+  },
+  {
+   "file": "historical/PL_GUS_2023_wypadki_przy_pracy_w_2023_r._dane.xlsx",
+   "bytes": 66219,
+   "sha256": "7be97f02d45df8b6e7b89e0a77f28423de5a976966aa1cc6f1f1854404648b23"
+  },
+  {
+   "file": "historical/PL_GUS_2023_wypadki_przy_pracy_w_2023_r._tablice.xlsx",
+   "bytes": 869434,
+   "sha256": "6e05560ef5b4f2adae6bfa848b08b10c57df7a67204eba271ef711a4644a90d5"
+  },
+  {
+   "file": "historical/PL_GUS_2024_wypadki_przy_pracy_2024.pdf",
+   "bytes": 1984591,
+   "sha256": "1a910b95717a2a53e50598e533c30b19b0d63c3c7eb995644096b7805fc6d143"
+  },
+  {
+   "file": "historical/PL_GUS_2024_wypadki_przy_pracy_2024_tablice.xlsx",
+   "bytes": 815095,
+   "sha256": "3edda99d1bfe0aefd169664af381a65633da68c8315fe28081fffb5d65ab223b"
+  },
+  {
+   "file": "historical_manifest.json",
+   "bytes": 10624,
+   "sha256": "72e8e00e8cb5ba9677407a5bed20c2a0a989c2cf53703bd38cc31ed09b91655e"
+  },
+  {
+   "file": "inspect_hist.py",
+   "bytes": 1135,
+   "sha256": "ebf87bfce38e3ba0095b59720224ff2f0284ea2fd4160e6c6e368041c1b930b5"
+  },
+  {
+   "file": "inspect_hist2.py",
+   "bytes": 1027,
+   "sha256": "684b0e76eaa2ef00504d429b8ae46e5a792bfd914c1f7a9fc881882bcbeec37a"
+  },
+  {
+   "file": "inspect_hist3.py",
+   "bytes": 1432,
+   "sha256": "d9d6d1e9bf35704b80495793f9cac8d6bcddf77ef6fffcf0868f967f5dc27f5a"
+  },
+  {
+   "file": "inspect_mainblocks.py",
+   "bytes": 1480,
+   "sha256": "89997db34ca86680bba2b20bb06cd78aac534fe7a651c1262800352c760cacbc"
+  },
+  {
+   "file": "inspect_mainblocks.txt",
+   "bytes": 15488,
+   "sha256": "1a197f18ed262b230d4125a3c6d07b8d28800596edaaab85ef5f4c72f6b4996a"
+  },
+  {
+   "file": "inspect_pdf1113.py",
+   "bytes": 848,
+   "sha256": "e69e8bbd65eb7f24b95eb89a040757bd2e033b775cc36c9e10ded43c89885e50"
+  },
+  {
+   "file": "inspect_pdf_b.py",
+   "bytes": 760,
+   "sha256": "d392477114d939744505984b01b33db18a5979a9aad4bb9d98ec99a5358eb467"
+  },
+  {
+   "file": "inspect_pdf_rate.py",
+   "bytes": 1085,
+   "sha256": "56ad2282fa5117a59e9a42a8f53e7c94dc6db83ff1180da00d7a01be73b06ae1"
+  },
+  {
+   "file": "inspect_pdf_table1.py",
+   "bytes": 862,
+   "sha256": "e01d4d8ebb9a2ef10d10986d7973f7cc3fa4079290ac103508171ebd8bff1a6b"
+  },
+  {
+   "file": "inspect_xls2013.py",
+   "bytes": 429,
+   "sha256": "4b33a5f50ac68a36efd09122f09126ef128d87c07dc4c61b3093333918fecde6"
+  },
+  {
+   "file": "parse_eurostat_probe.py",
+   "bytes": 1613,
+   "sha256": "3bb11bddd39e785ad0a0c0ba42d863af87cf32250235667370819f4910a9ccd7"
+  },
+  {
+   "file": "pl_sheets.py",
+   "bytes": 637,
+   "sha256": "2acadb2224cfba7790556c4bae9e477836e263967174a921e9ef5195dca6f0ad"
+  },
+  {
+   "file": "probe_2024tabs.py",
+   "bytes": 610,
+   "sha256": "76d73c951c5893c7bc3421a15a7f3bf8ad2c0a9e7dd93fe346a29d900cc274b7"
+  },
+  {
+   "file": "probe_2024tabs.txt",
+   "bytes": 13360,
+   "sha256": "56abee247c0cd52296a7d76b416d24f664e935ee49589ccfef4bd2c2e4aa5311"
+  },
+  {
+   "file": "probe_bdl.py",
+   "bytes": 1673,
+   "sha256": "94b84e6971b82d333332e85a048418470a1712c19ac556ef1b7f996f96e1ceae"
+  },
+  {
+   "file": "probe_emp2022.py",
+   "bytes": 2446,
+   "sha256": "9fdf803cbff9913831afdf8e1ecc010c1a399f6d3b859d5d02b81d0b4a86d422"
+  },
+  {
+   "file": "probe_emp2023.py",
+   "bytes": 1150,
+   "sha256": "2b33945124e28ea6b0636771c65c6b0f976bd4f40aa8a5c93da9bf0349fd2c74"
+  },
+  {
+   "file": "probe_emp_pages.py",
+   "bytes": 1295,
+   "sha256": "04fc160e1b73ebd993de4e8eecb2459e489322b31147613de59322730f1961fe"
+  },
+  {
+   "file": "probe_emp_series.py",
+   "bytes": 2231,
+   "sha256": "0f2d69d8119fdb01533ad68151f4715b80e56057971108a4cba304511ceed6b3"
+  },
+  {
+   "file": "probe_esaw.py",
+   "bytes": 1015,
+   "sha256": "7efd433a0567cced52eca4cd244c4c9b249b51f69839689b49f076ea886d8272"
+  },
+  {
+   "file": "probe_esaw2.py",
+   "bytes": 1004,
+   "sha256": "99195ea09d7fac28975da0be7a38bf4c9c63fe0fed8ac50871d9439f95d463b1"
+  },
+  {
+   "file": "probe_external.py",
+   "bytes": 1754,
+   "sha256": "01070dde8e8f1a75399c2adce96de48f22d256e3b1faa04795787b2f650df79a"
+  },
+  {
+   "file": "probe_gus_emp.py",
+   "bytes": 1484,
+   "sha256": "dc1a5a58acbd1d7ac7717ec88b312be5496cc9a6d08ec363cec27309c1bcfda9"
+  },
+  {
+   "file": "probe_labels.py",
+   "bytes": 925,
+   "sha256": "56005fe5d1e50a238733d372ecc0330c6c7a55bfa1e93e2989cacbe838d980cd"
+  },
+  {
+   "file": "probe_labels.txt",
+   "bytes": 33008,
+   "sha256": "421aea44959d3882e934faae952ffd0c5a64d3ac26971361e621651f6629afb7"
+  },
+  {
+   "file": "probe_sections.py",
+   "bytes": 1316,
+   "sha256": "d0f476a38204d47a8ed69b551a693a7691d28e11f8a48906e8de308789430184"
+  },
+  {
+   "file": "probe_sections.txt",
+   "bytes": 9860,
+   "sha256": "1e54d5deec227a6c487b82afbfd47328306e6006c7d5ef9ba3cb58a547a2e390"
+  },
+  {
+   "file": "probe_subject.py",
+   "bytes": 780,
+   "sha256": "d02b3a7d6d18d80d0ab58c44199fd738a8518e23d2821f605eb874fd914785f9"
+  },
+  {
+   "file": "read_report_method.py",
+   "bytes": 370,
+   "sha256": "ab0231ec18447a452870c6e31de9ef17468312422acfd94778b22c7f85a24d97"
+  },
+  {
+   "file": "run_pl_stage2_gates.py",
+   "bytes": 2290,
+   "sha256": "e52d30aaca726785be36f2fbff6f84ef7a3b79a4eb1816e32bcb065d956ad67b"
+  },
+  {
+   "file": "stage2_pl_checks.py",
+   "bytes": 35617,
+   "sha256": "7656e411c773443d7514dab36c253c1128d7e0557694215192bcc12f5db902b2"
+  },
+  {
+   "file": "summarize.py",
+   "bytes": 4079,
+   "sha256": "5fee2c0fc65e91b4f0498a012ecf5993e5cdaf09c1ae0dbf11c48ea8fa9a1477"
+  },
+  {
+   "file": "summarize.txt",
+   "bytes": 9868,
+   "sha256": "99e32e4737c878d2c2e94ea6d3e16171dd777ce46bd8043035a0c52c4955ebab"
+  },
+  {
+   "file": "verify_pl_stage2.py",
+   "bytes": 21950,
+   "sha256": "bcaf0aeb5214bc7394b430084f7b2bfaa824543274835c61e5c71da738474158"
+  }
+ ]
+}

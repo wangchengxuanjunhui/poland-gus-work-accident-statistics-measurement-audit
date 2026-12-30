@@ -1,0 +1,47 @@
+indicator,kind,stage,value,unit,source_file,note
+injured,headline,preliminary_press_2026-04-16,66733,persons,PL_GUS_2025_file1.bin,
+injured,headline,final_report_2025,66733,persons,PL_GUS_2025_tablice.xlsx,
+fatal,headline,preliminary_press_2026-04-16,189,persons,PL_GUS_2025_file1.bin,
+fatal,headline,final_report_2025,190,persons,PL_GUS_2025_tablice.xlsx,
+serious,headline,preliminary_press_2026-04-16,486,persons,PL_GUS_2025_file1.bin,
+serious,headline,final_report_2025,496,persons,PL_GUS_2025_tablice.xlsx,
+rate_total,headline,preliminary_press_2026-04-16,4.85,per_1000_employed,PL_GUS_2025_file1.bin,
+rate_total,headline,final_report_2025,4.73,per_1000_employed,PL_GUS_2025_tablice.xlsx,
+share_cause,share_pct,preliminary_press_2026-04-16,41.9,pct,PL_GUS_2025_file1.bin,token verified in PDF text
+share_cause,share_pct,final_report_2025,41.9,pct,PL_GUS_2025_report.pdf,token verified in PDF text
+share_event,share_pct,preliminary_press_2026-04-16,28.9,pct,PL_GUS_2025_file1.bin,token verified in PDF text
+share_event,share_pct,final_report_2025,28.9,pct,PL_GUS_2025_report.pdf,token verified in PDF text
+share_activity,share_pct,preliminary_press_2026-04-16,37.8,pct,PL_GUS_2025_file1.bin,token verified in PDF text
+share_activity,share_pct,final_report_2025,37.8,pct,PL_GUS_2025_report.pdf,token verified in PDF text
+share_injury_type,share_pct,preliminary_press_2026-04-16,49.7,pct,PL_GUS_2025_file1.bin,token verified in PDF text
+share_injury_type,share_pct,final_report_2025,49.7,pct,PL_GUS_2025_report.pdf,token verified in PDF text
+share_extremities,share_pct,preliminary_press_2026-04-16,78.9,pct,PL_GUS_2025_file1.bin,token verified in PDF text
+share_extremities,share_pct,final_report_2025,78.9,pct,PL_GUS_2025_report.pdf,"press prints 78.9; report prints 44.5 upper plus 34.4 lower (sum 78.9), token 78,9 not printed in report"
+rate_section_mining_B,rate_per_1000,preliminary_press_2026-04-16,15.94,rate,PL_GUS_2025_file1.bin,
+rate_section_mining_B,rate_per_1000,final_report_2025,16.05,rate,PL_GUS_2025_tablice.xlsx,
+rate_section_water_E,rate_per_1000,preliminary_press_2026-04-16,12.55,rate,PL_GUS_2025_file1.bin,
+rate_section_water_E,rate_per_1000,final_report_2025,12.63,rate,PL_GUS_2025_tablice.xlsx,
+rate_section_health_Q,rate_per_1000,preliminary_press_2026-04-16,7.71,rate,PL_GUS_2025_file1.bin,
+rate_section_health_Q,rate_per_1000,final_report_2025,7.64,rate,PL_GUS_2025_tablice.xlsx,
+rate_section_manufacturing_C,rate_per_1000,preliminary_press_2026-04-16,7.7,rate,PL_GUS_2025_file1.bin,
+rate_section_manufacturing_C,rate_per_1000,final_report_2025,7.69,rate,PL_GUS_2025_tablice.xlsx,
+rate_section_information_J,rate_per_1000,preliminary_press_2026-04-16,0.72,rate,PL_GUS_2025_file1.bin,
+rate_section_information_J,rate_per_1000,final_report_2025,0.71,rate,PL_GUS_2025_tablice.xlsx,
+rate_section_other_services_S,rate_per_1000,preliminary_press_2026-04-16,1.1,rate,PL_GUS_2025_file1.bin,
+rate_section_other_services_S,rate_per_1000,final_report_2025,1.07,rate,PL_GUS_2025_tablice.xlsx,
+rate_section_professional_M,rate_per_1000,preliminary_press_2026-04-16,1.12,rate,PL_GUS_2025_file1.bin,
+rate_section_professional_M,rate_per_1000,final_report_2025,1.11,rate,PL_GUS_2025_tablice.xlsx,
+rate_province_Opolskie,rate_per_1000,preliminary_press_2026-04-16,6.38,rate,PL_GUS_2025_file1.bin,
+rate_province_Opolskie,rate_per_1000,final_report_2025,6.83,rate,PL_GUS_2025_tablice.xlsx,Opolskie
+rate_province_Slaskie,rate_per_1000,preliminary_press_2026-04-16,6.18,rate,PL_GUS_2025_file1.bin,
+rate_province_Slaskie,rate_per_1000,final_report_2025,6.47,rate,PL_GUS_2025_tablice.xlsx,Śląskie
+rate_province_Zachodniopomorskie,rate_per_1000,preliminary_press_2026-04-16,5.82,rate,PL_GUS_2025_file1.bin,
+rate_province_Zachodniopomorskie,rate_per_1000,final_report_2025,6.09,rate,PL_GUS_2025_tablice.xlsx,Zachodniopomorskie
+rate_province_Mazowieckie,rate_per_1000,preliminary_press_2026-04-16,3.53,rate,PL_GUS_2025_file1.bin,
+rate_province_Mazowieckie,rate_per_1000,final_report_2025,2.83,rate,PL_GUS_2025_tablice.xlsx,Mazowieckie
+rate_province_Malopolskie,rate_per_1000,preliminary_press_2026-04-16,3.56,rate,PL_GUS_2025_file1.bin,
+rate_province_Malopolskie,rate_per_1000,final_report_2025,3.63,rate,PL_GUS_2025_tablice.xlsx,Małopolskie
+rate_province_Podkarpackie,rate_per_1000,preliminary_press_2026-04-16,4.57,rate,PL_GUS_2025_file1.bin,
+rate_province_Podkarpackie,rate_per_1000,final_report_2025,4.77,rate,PL_GUS_2025_tablice.xlsx,Podkarpackie
+remote_work_injured,persons,preliminary_press_2026-04-16,252,persons,PL_GUS_2025_file1.bin,
+remote_work_injured,persons,final_report_2025,252,persons,PL_GUS_2025_tablice.xlsx,

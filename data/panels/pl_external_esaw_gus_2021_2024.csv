@@ -1,0 +1,5 @@
+year,gus_injured_total,gus_fatal,gus_nonfatal,esaw_nonfatal_nr,esaw_fatal_nr,diff_nonfatal_nr,diff_nonfatal_pct,diff_total_incl_fatal_nr,gus_rate_per_1000,gus_rate_per_100k,esaw_nonfatal_rate_per_100k,esaw_fatal_rate_per_100k,esaw_total_rate_per_100k,rate_diff_gus_minus_esaw_per_100k,rate_ratio_gus_over_esaw_pct
+2021,68777,219,68558,67929,220,-629,-0.917,-628,4.75,475,482.75,1.56,484.31,-9.31,-1.92
+2022,66606,180,66426,66397,180,-29,-0.044,-29,4.76,476,468.19,1.27,469.46,6.54,1.39
+2023,68663,168,68495,65307,168,-3188,-4.654,-3188,4.85,485,460.27,1.18,461.45,23.55,5.1
+2024,67000,250,66750,65517,250,-1233,-1.847,-1233,4.74,474,464.86,1.77,466.63,7.37,1.58

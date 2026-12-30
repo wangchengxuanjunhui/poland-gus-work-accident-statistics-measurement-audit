@@ -1,0 +1,4915 @@
+{
+  "generated_at": "2026-12-31",
+  "manuscript": "Manuscript_draft_v0.2_PL.md",
+  "manuscript_sha256": "61d7e326268d5c1669d774c75a383f98772ab69eae1fb58859b1b9cc802cf072",
+  "total": 803,
+  "pass": 803,
+  "fail": 0,
+  "groups": {
+    "structure": {
+      "total": 21,
+      "pass": 21,
+      "fail": 0
+    },
+    "abstract": {
+      "total": 22,
+      "pass": 22,
+      "fail": 0
+    },
+    "table1a": {
+      "total": 21,
+      "pass": 21,
+      "fail": 0
+    },
+    "table1b": {
+      "total": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    "table2a": {
+      "total": 25,
+      "pass": 25,
+      "fail": 0
+    },
+    "table2b": {
+      "total": 20,
+      "pass": 20,
+      "fail": 0
+    },
+    "table3": {
+      "total": 27,
+      "pass": 27,
+      "fail": 0
+    },
+    "table4a": {
+      "total": 22,
+      "pass": 22,
+      "fail": 0
+    },
+    "table4b": {
+      "total": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    "narrative": {
+      "total": 377,
+      "pass": 377,
+      "fail": 0
+    },
+    "references": {
+      "total": 49,
+      "pass": 49,
+      "fail": 0
+    },
+    "figures": {
+      "total": 71,
+      "pass": 71,
+      "fail": 0
+    },
+    "supplementary": {
+      "total": 22,
+      "pass": 22,
+      "fail": 0
+    },
+    "strobe": {
+      "total": 16,
+      "pass": 16,
+      "fail": 0
+    },
+    "title_page": {
+      "total": 14,
+      "pass": 14,
+      "fail": 0
+    },
+    "stage2_inputs": {
+      "total": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "v02_revisions": {
+      "total": 66,
+      "pass": 66,
+      "fail": 0
+    }
+  },
+  "checks": [
+    {
+      "group": "structure",
+      "name": "title line",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "sections in order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "abstract <= 150 words",
+      "pass": true,
+      "detail": "150"
+    },
+    {
+      "group": "structure",
+      "name": "abstract >= 120 words",
+      "pass": true,
+      "detail": "150"
+    },
+    {
+      "group": "structure",
+      "name": "abstract word count matches meta",
+      "pass": true,
+      "detail": "(150, 150)"
+    },
+    {
+      "group": "structure",
+      "name": "keyword count 3-6",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "group": "structure",
+      "name": "keywords match meta",
+      "pass": true,
+      "detail": "['Data revisions', 'Denominator verification', 'Injury surveillance', 'Occupational safety', 'Registration year', 'Reporting coverage']"
+    },
+    {
+      "group": "structure",
+      "name": "body words 4500-6500",
+      "pass": true,
+      "detail": "5846"
+    },
+    {
+      "group": "structure",
+      "name": "body words match meta",
+      "pass": true,
+      "detail": "(5846, 5846)"
+    },
+    {
+      "group": "structure",
+      "name": "no unresolved tokens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no Chinese characters in manuscript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no TODO/TBD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "manuscript anonymous",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no first-person pronouns in body",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "structure",
+      "name": "no defensive stock phrases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no not-X-but-Y pattern",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "manuscript line count matches file",
+      "pass": true,
+      "detail": "348"
+    },
+    {
+      "group": "structure",
+      "name": "manuscript hash in meta matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "figures referenced in body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "tables referenced in body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "structure",
+      "name": "no residual U+2212 in manuscript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 48 sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 22 panels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 162 assertions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 47 checks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 66,733",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 190",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 496",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 4.73",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 273",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 52",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 1,322",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 41",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 189",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 4.85",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains Fourteen adjacent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains nine headline fields",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 7.36%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains 6.859%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains all audited headline and subgroup tables closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains no reproducibility audit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains release stage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1a",
+      "name": "table 1A has 9 rows",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Injured persons",
+      "pass": true,
+      "detail": "Injured persons"
+    },
+    {
+      "group": "table1a",
+      "name": "row Injured persons values",
+      "pass": true,
+      "detail": "['Injured persons', '67,000', '66,733', '-267', '-0.40%']"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Fatal injuries",
+      "pass": true,
+      "detail": "Fatal injuries"
+    },
+    {
+      "group": "table1a",
+      "name": "row Fatal injuries values",
+      "pass": true,
+      "detail": "['Fatal injuries', '250', '190', '-60', '-24.00%']"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Serious injuries",
+      "pass": true,
+      "detail": "Serious injuries"
+    },
+    {
+      "group": "table1a",
+      "name": "row Serious injuries values",
+      "pass": true,
+      "detail": "['Serious injuries', '459', '496', '+37', '+8.06%']"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Other injuries",
+      "pass": true,
+      "detail": "Other injuries"
+    },
+    {
+      "group": "table1a",
+      "name": "row Other injuries values",
+      "pass": true,
+      "detail": "['Other injuries', '66,291', '66,047', '-244', '-0.37%']"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Women",
+      "pass": true,
+      "detail": "Women"
+    },
+    {
+      "group": "table1a",
+      "name": "row Women values",
+      "pass": true,
+      "detail": "['Women', '27,310', '28,309', '+999', '+3.66%']"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Adolescents (≤17 years)",
+      "pass": true,
+      "detail": "Adolescents (≤17 years)"
+    },
+    {
+      "group": "table1a",
+      "name": "row Adolescents (≤17 years) values",
+      "pass": true,
+      "detail": "['Adolescents (≤17 years)', '155', '179', '+24', '+15.48%']"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Days lost",
+      "pass": true,
+      "detail": "Days lost"
+    },
+    {
+      "group": "table1a",
+      "name": "row Days lost values",
+      "pass": true,
+      "detail": "['Days lost', '2,895,336', '2,827,242', '-68,094', '-2.35%']"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Days lost per injured person",
+      "pass": true,
+      "detail": "Days lost per injured person"
+    },
+    {
+      "group": "table1a",
+      "name": "row Days lost per injured person values",
+      "pass": true,
+      "detail": "['Days lost per injured person', '43.4', '42.5', '-0.9', '-2.07%']"
+    },
+    {
+      "group": "table1a",
+      "name": "row label Rate per 1,000 employed",
+      "pass": true,
+      "detail": "Rate per 1,000 employed"
+    },
+    {
+      "group": "table1a",
+      "name": "row Rate per 1,000 employed values",
+      "pass": true,
+      "detail": "['Rate per 1,000 employed', '4.74', '4.73', '-0.01', '-0.21%']"
+    },
+    {
+      "group": "table1a",
+      "name": "2025 injured closure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1a",
+      "name": "2024 injured closure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table1b",
+      "name": "table 1B has 11 rows",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "group": "table1b",
+      "name": "row Injured persons",
+      "pass": true,
+      "detail": "(['Injured persons', '66,733', '66,733', '+0', '0.00%'], ['Injured persons', '66,733', '66,733', '+0', '0.00%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Fatal injuries",
+      "pass": true,
+      "detail": "(['Fatal injuries', '189', '190', '+1', '+0.53%'], ['Fatal injuries', '189', '190', '+1', '+0.53%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Serious injuries",
+      "pass": true,
+      "detail": "(['Serious injuries', '486', '496', '+10', '+2.06%'], ['Serious injuries', '486', '496', '+10', '+2.06%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Total rate per 1,000 employed",
+      "pass": true,
+      "detail": "(['Total rate per 1,000 employed', '4.85', '4.73', '-0.12', '-2.47%'], ['Total rate per 1,000 employed', '4.85', '4.73', '-0.12', '-2.47%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Remote-work injuries",
+      "pass": true,
+      "detail": "(['Remote-work injuries', '252', '252', '+0', '0.00%'], ['Remote-work injuries', '252', '252', '+0', '0.00%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Mining and quarrying rate",
+      "pass": true,
+      "detail": "(['Mining and quarrying rate', '15.94', '16.05', '+0.11', '+0.69%'], ['Mining and quarrying rate', '15.94', '16.05', '+0.11', '+0.69%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Water supply and waste rate",
+      "pass": true,
+      "detail": "(['Water supply and waste rate', '12.55', '12.63', '+0.08', '+0.64%'], ['Water supply and waste rate', '12.55', '12.63', '+0.08', '+0.64%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Manufacturing rate",
+      "pass": true,
+      "detail": "(['Manufacturing rate', '7.70', '7.69', '-0.01', '-0.13%'], ['Manufacturing rate', '7.70', '7.69', '-0.01', '-0.13%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Human health rate",
+      "pass": true,
+      "detail": "(['Human health rate', '7.71', '7.64', '-0.07', '-0.91%'], ['Human health rate', '7.71', '7.64', '-0.07', '-0.91%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Mazowieckie rate",
+      "pass": true,
+      "detail": "(['Mazowieckie rate', '3.53', '2.83', '-0.70', '-19.83%'], ['Mazowieckie rate', '3.53', '2.83', '-0.70', '-19.83%'])"
+    },
+    {
+      "group": "table1b",
+      "name": "row Opolskie rate",
+      "pass": true,
+      "detail": "(['Opolskie rate', '6.38', '6.83', '+0.45', '+7.05%'], ['Opolskie rate', '6.38', '6.83', '+0.45', '+7.05%'])"
+    },
+    {
+      "group": "table2a",
+      "name": "table 2A has 20 rows",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "group": "table2a",
+      "name": "row Agriculture, forestry and fishing",
+      "pass": true,
+      "detail": "(['Agriculture, forestry and fishing', '787', '1.2', '13', '11', '6.40'], ['Agriculture, forestry and fishing', '787', '1.2', '13', '11', '6.40'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Mining and quarrying",
+      "pass": true,
+      "detail": "(['Mining and quarrying', '2,057', '3.1', '16', '11', '16.05'], ['Mining and quarrying', '2,057', '3.1', '16', '11', '16.05'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Manufacturing",
+      "pass": true,
+      "detail": "(['Manufacturing', '21,150', '31.7', '37', '212', '7.69'], ['Manufacturing', '21,150', '31.7', '37', '212', '7.69'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Electricity, gas, steam and air conditioning supply",
+      "pass": true,
+      "detail": "(['Electricity, gas, steam and air conditioning supply', '451', '0.7', '6', '4', '3.92'], ['Electricity, gas, steam and air conditioning supply', '451', '0.7', '6', '4', '3.92'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Water supply; sewerage, waste management and remediation activities",
+      "pass": true,
+      "detail": "(['Water supply; sewerage, waste management and remediation activities', '2,131', '3.2', '6', '19', '12.63'], ['Water supply; sewerage, waste management and remediation activities', '2,131', '3.2', '6', '19', '12.63'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Construction",
+      "pass": true,
+      "detail": "(['Construction', '3,233', '4.8', '45', '89', '3.05'], ['Construction', '3,233', '4.8', '45', '89', '3.05'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Trade; repair of motor vehicles",
+      "pass": true,
+      "detail": "(['Trade; repair of motor vehicles', '10,067', '15.1', '14', '48', '4.62'], ['Trade; repair of motor vehicles', '10,067', '15.1', '14', '48', '4.62'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Transportation and storage",
+      "pass": true,
+      "detail": "(['Transportation and storage', '5,676', '8.5', '27', '24', '6.15'], ['Transportation and storage', '5,676', '8.5', '27', '24', '6.15'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Accommodation and catering",
+      "pass": true,
+      "detail": "(['Accommodation and catering', '1,058', '1.6', '1', '5', '3.23'], ['Accommodation and catering', '1,058', '1.6', '1', '5', '3.23'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Information and communication",
+      "pass": true,
+      "detail": "(['Information and communication', '390', '0.6', '1', '3', '0.71'], ['Information and communication', '390', '0.6', '1', '3', '0.71'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Financial and insurance activities",
+      "pass": true,
+      "detail": "(['Financial and insurance activities', '484', '0.7', '0', '2', '1.46'], ['Financial and insurance activities', '484', '0.7', '0', '2', '1.46'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Real estate activities",
+      "pass": true,
+      "detail": "(['Real estate activities', '610', '0.9', '1', '3', '3.35'], ['Real estate activities', '610', '0.9', '1', '3', '3.35'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Professional, scientific and technical activities",
+      "pass": true,
+      "detail": "(['Professional, scientific and technical activities', '942', '1.4', '4', '11', '1.11'], ['Professional, scientific and technical activities', '942', '1.4', '4', '11', '1.11'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Administrative and support service activities",
+      "pass": true,
+      "detail": "(['Administrative and support service activities', '2,139', '3.2', '6', '27', '3.79'], ['Administrative and support service activities', '2,139', '3.2', '6', '27', '3.79'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Public administration and defence; compulsory social security",
+      "pass": true,
+      "detail": "(['Public administration and defence; compulsory social security', '2,816', '4.2', '5', '5', '2.65'], ['Public administration and defence; compulsory social security', '2,816', '4.2', '5', '5', '2.65'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Education",
+      "pass": true,
+      "detail": "(['Education', '4,090', '6.1', '3', '8', '3.29'], ['Education', '4,090', '6.1', '3', '8', '3.29'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Human health and social work activities",
+      "pass": true,
+      "detail": "(['Human health and social work activities', '7,605', '11.4', '4', '7', '7.64'], ['Human health and social work activities', '7,605', '11.4', '4', '7', '7.64'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Arts, entertainment and recreation",
+      "pass": true,
+      "detail": "(['Arts, entertainment and recreation', '623', '0.9', '0', '4', '3.58'], ['Arts, entertainment and recreation', '623', '0.9', '0', '4', '3.58'])"
+    },
+    {
+      "group": "table2a",
+      "name": "row Other service activities",
+      "pass": true,
+      "detail": "(['Other service activities', '424', '0.6', '1', '3', '1.07'], ['Other service activities', '424', '0.6', '1', '3', '1.07'])"
+    },
+    {
+      "group": "table2a",
+      "name": "total row",
+      "pass": true,
+      "detail": "['**Total**', '**66,733**', '**100.0**', '**190**', '**496**', '**4.73**']"
+    },
+    {
+      "group": "table2a",
+      "name": "section injured sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2a",
+      "name": "section fatal sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2a",
+      "name": "section serious sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2a",
+      "name": "section 2024 injured sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table2b",
+      "name": "table 2B has 19 rows",
+      "pass": true,
+      "detail": "19"
+    },
+    {
+      "group": "table2b",
+      "name": "row Agriculture, forestry and fishing",
+      "pass": true,
+      "detail": "(['Agriculture, forestry and fishing', '838', '22', '4.81', '6.40', '+1.59'], ['Agriculture, forestry and fishing', '838', '22', '4.81', '6.40', '+1.59'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Mining and quarrying",
+      "pass": true,
+      "detail": "(['Mining and quarrying', '2,311', '19', '17.57', '16.05', '-1.52'], ['Mining and quarrying', '2,311', '19', '17.57', '16.05', '-1.52'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Manufacturing",
+      "pass": true,
+      "detail": "(['Manufacturing', '20,972', '39', '7.53', '7.69', '+0.16'], ['Manufacturing', '20,972', '39', '7.53', '7.69', '+0.16'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Electricity, gas, steam and air conditioning supply",
+      "pass": true,
+      "detail": "(['Electricity, gas, steam and air conditioning supply', '520', '6', '4.55', '3.92', '-0.63'], ['Electricity, gas, steam and air conditioning supply', '520', '6', '4.55', '3.92', '-0.63'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Water supply; sewerage, waste management and remediation activities",
+      "pass": true,
+      "detail": "(['Water supply; sewerage, waste management and remediation activities', '2,181', '16', '13.03', '12.63', '-0.40'], ['Water supply; sewerage, waste management and remediation activities', '2,181', '16', '13.03', '12.63', '-0.40'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Construction",
+      "pass": true,
+      "detail": "(['Construction', '3,442', '59', '3.27', '3.05', '-0.22'], ['Construction', '3,442', '59', '3.27', '3.05', '-0.22'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Trade; repair of motor vehicles",
+      "pass": true,
+      "detail": "(['Trade; repair of motor vehicles', '9,209', '13', '4.14', '4.62', '+0.48'], ['Trade; repair of motor vehicles', '9,209', '13', '4.14', '4.62', '+0.48'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Transportation and storage",
+      "pass": true,
+      "detail": "(['Transportation and storage', '5,975', '36', '6.36', '6.15', '-0.21'], ['Transportation and storage', '5,975', '36', '6.36', '6.15', '-0.21'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Accommodation and catering",
+      "pass": true,
+      "detail": "(['Accommodation and catering', '1,068', '0', '3.30', '3.23', '-0.07'], ['Accommodation and catering', '1,068', '0', '3.30', '3.23', '-0.07'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Information and communication",
+      "pass": true,
+      "detail": "(['Information and communication', '372', '1', '0.69', '0.71', '+0.02'], ['Information and communication', '372', '1', '0.69', '0.71', '+0.02'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Financial and insurance activities",
+      "pass": true,
+      "detail": "(['Financial and insurance activities', '508', '1', '1.56', '1.46', '-0.10'], ['Financial and insurance activities', '508', '1', '1.56', '1.46', '-0.10'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Real estate activities",
+      "pass": true,
+      "detail": "(['Real estate activities', '632', '1', '3.52', '3.35', '-0.17'], ['Real estate activities', '632', '1', '3.52', '3.35', '-0.17'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Professional, scientific and technical activities",
+      "pass": true,
+      "detail": "(['Professional, scientific and technical activities', '1,066', '1', '1.27', '1.11', '-0.16'], ['Professional, scientific and technical activities', '1,066', '1', '1.27', '1.11', '-0.16'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Administrative and support service activities",
+      "pass": true,
+      "detail": "(['Administrative and support service activities', '2,500', '20', '4.47', '3.79', '-0.68'], ['Administrative and support service activities', '2,500', '20', '4.47', '3.79', '-0.68'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Public administration and defence; compulsory social security",
+      "pass": true,
+      "detail": "(['Public administration and defence; compulsory social security', '2,704', '5', '2.60', '2.65', '+0.05'], ['Public administration and defence; compulsory social security', '2,704', '5', '2.60', '2.65', '+0.05'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Education",
+      "pass": true,
+      "detail": "(['Education', '4,264', '2', '3.50', '3.29', '-0.21'], ['Education', '4,264', '2', '3.50', '3.29', '-0.21'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Human health and social work activities",
+      "pass": true,
+      "detail": "(['Human health and social work activities', '7,324', '5', '7.49', '7.64', '+0.15'], ['Human health and social work activities', '7,324', '5', '7.49', '7.64', '+0.15'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Arts, entertainment and recreation",
+      "pass": true,
+      "detail": "(['Arts, entertainment and recreation', '689', '0', '4.03', '3.58', '-0.45'], ['Arts, entertainment and recreation', '689', '0', '4.03', '3.58', '-0.45'])"
+    },
+    {
+      "group": "table2b",
+      "name": "row Other service activities",
+      "pass": true,
+      "detail": "(['Other service activities', '425', '4', '1.10', '1.07', '-0.03'], ['Other service activities', '425', '4', '1.10', '1.07', '-0.03'])"
+    },
+    {
+      "group": "table3",
+      "name": "table 3 has 13 rows",
+      "pass": true,
+      "detail": "13"
+    },
+    {
+      "group": "table3",
+      "name": "table 3 all closed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "identity 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "identity 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "acc identity all 40 cells",
+      "pass": true,
+      "detail": "40"
+    },
+    {
+      "group": "table3",
+      "name": "days bands total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "days bands rows closed 20/20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "size total total sum",
+      "pass": true,
+      "detail": "66733"
+    },
+    {
+      "group": "table3",
+      "name": "size fatal total sum",
+      "pass": true,
+      "detail": "190"
+    },
+    {
+      "group": "table3",
+      "name": "size serious total sum",
+      "pass": true,
+      "detail": "496"
+    },
+    {
+      "group": "table3",
+      "name": "age total total sum",
+      "pass": true,
+      "detail": "66733"
+    },
+    {
+      "group": "table3",
+      "name": "age fatal total sum",
+      "pass": true,
+      "detail": "190"
+    },
+    {
+      "group": "table3",
+      "name": "age serious total sum",
+      "pass": true,
+      "detail": "496"
+    },
+    {
+      "group": "table3",
+      "name": "seniority total total sum",
+      "pass": true,
+      "detail": "66733"
+    },
+    {
+      "group": "table3",
+      "name": "seniority fatal total sum",
+      "pass": true,
+      "detail": "190"
+    },
+    {
+      "group": "table3",
+      "name": "seniority serious total sum",
+      "pass": true,
+      "detail": "496"
+    },
+    {
+      "group": "table3",
+      "name": "ownership sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "ownership fatal sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "ownership serious sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "ownership public intact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "employment status four sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "employment status diff 141",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "province 2025 sums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "province 2024 total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "month sums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "month fatal sums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table3",
+      "name": "month serious sums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4a",
+      "name": "table 4A has 4 rows",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "group": "table4a",
+      "name": "row 0 injured",
+      "pass": true,
+      "detail": "['2022', '2024 ed.', '65,743', '188', '367', '66,606', '180', '369', '-863 (-1.30%)', '+8 (+4.44%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 0 fatal",
+      "pass": true,
+      "detail": "['2022', '2024 ed.', '65,743', '188', '367', '66,606', '180', '369', '-863 (-1.30%)', '+8 (+4.44%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 0 serious",
+      "pass": true,
+      "detail": "['2022', '2024 ed.', '65,743', '188', '367', '66,606', '180', '369', '-863 (-1.30%)', '+8 (+4.44%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 0 diff injured",
+      "pass": true,
+      "detail": "-863 (-1.30%)"
+    },
+    {
+      "group": "table4a",
+      "name": "row 0 diff fatal",
+      "pass": true,
+      "detail": "+8 (+4.44%)"
+    },
+    {
+      "group": "table4a",
+      "name": "row 1 injured",
+      "pass": true,
+      "detail": "['2023', '2024 ed.', '67,341', '209', '335', '68,663', '168', '331', '-1,322 (-1.93%)', '+41 (+24.40%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 1 fatal",
+      "pass": true,
+      "detail": "['2023', '2024 ed.', '67,341', '209', '335', '68,663', '168', '331', '-1,322 (-1.93%)', '+41 (+24.40%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 1 serious",
+      "pass": true,
+      "detail": "['2023', '2024 ed.', '67,341', '209', '335', '68,663', '168', '331', '-1,322 (-1.93%)', '+41 (+24.40%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 1 diff injured",
+      "pass": true,
+      "detail": "-1,322 (-1.93%)"
+    },
+    {
+      "group": "table4a",
+      "name": "row 1 diff fatal",
+      "pass": true,
+      "detail": "+41 (+24.40%)"
+    },
+    {
+      "group": "table4a",
+      "name": "row 2 injured",
+      "pass": true,
+      "detail": "['2023', '2025 ed. (identical)', '67,341', '209', '335', '68,663', '168', '331', '-1,322 (-1.93%)', '+41 (+24.40%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 2 fatal",
+      "pass": true,
+      "detail": "['2023', '2025 ed. (identical)', '67,341', '209', '335', '68,663', '168', '331', '-1,322 (-1.93%)', '+41 (+24.40%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 2 serious",
+      "pass": true,
+      "detail": "['2023', '2025 ed. (identical)', '67,341', '209', '335', '68,663', '168', '331', '-1,322 (-1.93%)', '+41 (+24.40%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 2 diff injured",
+      "pass": true,
+      "detail": "-1,322 (-1.93%)"
+    },
+    {
+      "group": "table4a",
+      "name": "row 2 diff fatal",
+      "pass": true,
+      "detail": "+41 (+24.40%)"
+    },
+    {
+      "group": "table4a",
+      "name": "row 3 injured",
+      "pass": true,
+      "detail": "['2024', '2025 ed.', '66,727', '198', '484', '67,000', '250', '459', '-273 (-0.41%)', '-52 (-20.80%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 3 fatal",
+      "pass": true,
+      "detail": "['2024', '2025 ed.', '66,727', '198', '484', '67,000', '250', '459', '-273 (-0.41%)', '-52 (-20.80%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 3 serious",
+      "pass": true,
+      "detail": "['2024', '2025 ed.', '66,727', '198', '484', '67,000', '250', '459', '-273 (-0.41%)', '-52 (-20.80%)']"
+    },
+    {
+      "group": "table4a",
+      "name": "row 3 diff injured",
+      "pass": true,
+      "detail": "-273 (-0.41%)"
+    },
+    {
+      "group": "table4a",
+      "name": "row 3 diff fatal",
+      "pass": true,
+      "detail": "-52 (-20.80%)"
+    },
+    {
+      "group": "table4a",
+      "name": "2023 occurrence identical across editions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4b",
+      "name": "table 4B has 5 rows",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "group": "table4b",
+      "name": "main row",
+      "pass": true,
+      "detail": "['Main table (registration year)', 'Injured persons', '67,000', '66,733', '-0.40%', 'Excludes private farms and non-civilian defence and public security staff; 2.1% of injuries occurred abroad']"
+    },
+    {
+      "group": "table4b",
+      "name": "remote 252",
+      "pass": true,
+      "detail": "['Remote work', 'Injured persons', '268', '252', '-5.97%', 'Table 39 in the 2025 edition; table 38 in the 2024 edition; 16 provinces sum to the national total']"
+    },
+    {
+      "group": "table4b",
+      "name": "krus 2025 total",
+      "pass": true,
+      "detail": "['KRUS private farms', 'Accidents', '7,835', '6,881', '-12.18%', 'Accidents compensated in the year; unit is accidents, not injured persons']"
+    },
+    {
+      "group": "table4b",
+      "name": "krus 2025 fatal",
+      "pass": true,
+      "detail": "['KRUS private farms', 'Fatal accidents', '38', '40', '+5.26%', 'Separate scheme for private farms; cannot be added to the main table']"
+    },
+    {
+      "group": "table4b",
+      "name": "zus row",
+      "pass": true,
+      "detail": "['ZUS self-employed', 'One-off compensations', 'n.a.', '2,133', 'n.a.', '34,336.2 thousand PLN; mean 16.1 thousand PLN; separate compensation universe']"
+    },
+    {
+      "group": "table4b",
+      "name": "remote pct recompute",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4b",
+      "name": "krus pct recompute",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4b",
+      "name": "krus fatal pct recompute",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4b",
+      "name": "main pct recompute",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4b",
+      "name": "remote Mazowieckie 118",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "table4b",
+      "name": "remote 2025 impact 136",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,733",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 190",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 496",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,047",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 67,000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 459",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,291",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 28,309",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 27,310",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 179",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 155",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2,827,242",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2,895,336",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 42.5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 43.4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.73",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.74",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.40%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -24.00%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +8.06%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.37%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -2.35%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.21%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +3.66%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +15.48%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 48.81%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 115.48%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 99.6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 76.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 115.5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 108.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 103.7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 98.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 99.60%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 76.00%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 108.06%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 99.63%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 103.66%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 97.65%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,474",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 431",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 172",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,713",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 457",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 170",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,592",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 141",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 21,150",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 31.7%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 10,067",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 15.1%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7,605",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 11.4%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 5,676",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 8.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4,090",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.1%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 23.7%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 19.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14.2%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 8.4%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.4%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 16.05",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 12.63",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.69",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.64",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.71",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.07",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.11",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.46",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 17.57",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 13.03",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.27",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.05",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.50",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.29",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.14",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.62",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.53",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.49",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.47",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.79",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 20,299",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 12,491",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 9,354",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,623",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 9,674",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 30.4%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 18.7%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14.0%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 21.9%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3,902",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 13,693",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 21,573",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 9,043",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 18,522",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 5.9%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 20.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 32.3%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 13.6%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 27.8%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 17,968",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 26.9%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 15,018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 22.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 20,486",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 30.7%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 30.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 191",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 38.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 21,951",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 44,782",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 153",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 446",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 10,117",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 15.2%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 8,673",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 13.0%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7,827",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 11.7%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1,593",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2.4%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1,687",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 5,658",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4,577",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.53%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +2.06%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -2.47%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.12",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 15.94",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 12.55",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.69%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.64%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.71",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.91%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.70",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.13%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.72",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.71",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.39%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2.73%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.12",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.89%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.38",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.83",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.05%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.18",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.47",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.69%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 5.82",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.09",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.64%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.53",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2.83",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 19.83%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.56",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.63",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.97%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.57",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.77",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.38%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 41.9%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 28.9%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 37.8%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 49.7%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 78.9%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 44.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 34.4%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,727",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 198",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 484",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -20.80%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +5.45%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 13,509 (-0.47%)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 67,341",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 209",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 335",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 68,663",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 168",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 331",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -1.93%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +24.4%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.21%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 65,743",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 188",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 367",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,606",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 180",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 369",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -863",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -1.30%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +4.44%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.54%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 42.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 42.1361",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +0.0361",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 43.5183",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 43.5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.0183",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 94,207",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 446",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 304",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 44.7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 44.3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 44.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 42.6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.321%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.301%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.613%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.637%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +0.0354",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.0578",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.5405",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.0780",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.1488",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +0.0841",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.0519",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.1054",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.0177",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.1859",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +0.1070",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.0885",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.2263",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.0663",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.2804",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -1.6976",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.6743",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.0118",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -3.0193",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.3760",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,108,456.7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,093,558.6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,123,386.2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,122,143.6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,117,292.6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,135,021.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,120,126.4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,149,947.2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,149,068.8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 14,145,349.4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 15,147,350.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1,038,893.3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.859%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1,021,093.9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.737%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 998,429.9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.588%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -629",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.92%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -29",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -0.04%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -3,188",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -4.65%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -1,233",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -1.85%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 220",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 219",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.9569",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.9969",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 65,517",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.9368",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.9351",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 10⁻⁹",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -1.92%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +5.10%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 268",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 5.97%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 118",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 46.83%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 136",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 53.97%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6,881",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7,835",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 12.18%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 5.26%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3,455",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 50.2%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 893",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 13.0%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 738",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 10.7%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2,133",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 34,336.2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 16.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 34,336.3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.5%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 292",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.44%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.06",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 183",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 182.8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,474",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 182.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 42.5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.59% to 6.86%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.41%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 20.80%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 1.93%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 24.4%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 19.83%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 4.3%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 42.49",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 43.38",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 42.37",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 43.21",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 42.53",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 43.40",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,543",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 174,220.4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 122,968.8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -29.42%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -6.09%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +1.59",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains -2.56%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains +2.56%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.36%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.22%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 7.05%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.737%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.588%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 6.859%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2.54%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.12 per 1,000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 52 of 250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 8.34",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 8.15",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 97,222",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 404",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 68,558",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 66,426",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 68,495",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 115.48",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 0.35 percentage points",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains verified through OpenAlex",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains Polish statistical literature",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 3.53 to 2.83",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains does not estimate true injury incidence or burden",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains official denominator cannot be directly reproduced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "injured diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "fatal diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "serious diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "other diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "women diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "adolescents diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "days diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "rate diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2024 fatal yoy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2025 fatal share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2024 fatal share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2025 serious share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2024 serious share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "printed yoy injured",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "printed yoy fatal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "printed yoy serious",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "printed yoy other",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "printed yoy women",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "printed yoy adolescents diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "printed yoy days diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "decimal implied mid 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "lower 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "upper 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "decimal implied mid 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2025 gap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2025 gap pct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2024 gap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "2023 gap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "esaw 2023 diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "esaw 2024 diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "esaw section sums",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "esaw ratio range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "all esaw ratios below 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "34 reference entries",
+      "pass": true,
+      "detail": "34"
+    },
+    {
+      "group": "references",
+      "name": "references alphabetically ordered",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "references",
+      "name": "cited Auksztol 2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Banerjee 2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Banerjee 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Binder 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Carson 2004",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Delijewska 2026",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Duric 2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited European Agency for Safety and Health at Work 2010",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Eurostat 2026",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Ghahramani 2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Gjertsen 2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited GUS 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited GUS 2026a",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited GUS 2026b",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited GUS 2026c",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Jurek 2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Khoe 2026",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Kruzel 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Kyung 2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Largo 2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Liu 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Małysa 2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Małysa 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Marsh 2026",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Merisalu 2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Mitchell 2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Nenonen 2011",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Nowakowska 2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Ordysiński 2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Orellana 2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Rauba 2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited United Nations 2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Wiatrowski 2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "cited Zhang 2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "29 DOI links",
+      "pass": true,
+      "detail": "29"
+    },
+    {
+      "group": "references",
+      "name": "DOI links unique",
+      "pass": true,
+      "detail": "29"
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.1080/17457300.2025.2568563",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.1080/17457300.2025.2486618",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.1080/17457300.2023.2258511",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.1080/17457300.2011.589005",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.15159/ar.19.190",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.1016/j.gloepi.2022.100072",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.5604/01.3001.0054.4887",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.3390/su182211688",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "DOI present 10.1016/j.jsr.2025.12.012",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "references",
+      "name": "ICSP self-citations >= 3",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "group": "references",
+      "name": "GUS refs 4 entries",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_600dpi_gray.png exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_600dpi_gray.png hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_600dpi_gray.tif exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_600dpi_gray.tif hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_1200dpi_line.png exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_1200dpi_line.png hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_1200dpi_line.tif exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_1200dpi_line.tif hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 grayscale 600",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 line 1200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_600dpi_gray.png exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_600dpi_gray.png hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_600dpi_gray.tif exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_600dpi_gray.tif hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_1200dpi_line.png exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_1200dpi_line.png hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_1200dpi_line.tif exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_1200dpi_line.tif hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 grayscale 600",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 line 1200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_600dpi_gray.png mode L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_600dpi_gray.tif mode L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_1200dpi_line.png mode L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1_1200dpi_line.tif mode L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_600dpi_gray.png mode L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_600dpi_gray.tif mode L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_1200dpi_line.png mode L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure2_1200dpi_line.tif mode L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "Figure1 source rows 38",
+      "pass": true,
+      "detail": "38"
+    },
+    {
+      "group": "figures",
+      "name": "Figure2 source rows 38",
+      "pass": true,
+      "detail": "38"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2010",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2010', 'value': '94207'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2011",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2011', 'value': '97222'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2012",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2012', 'value': '91000'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2013",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2013', 'value': '88267'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2014",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2014', 'value': '88641'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2015",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2015', 'value': '87622'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2016",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2016', 'value': '87886'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2017",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2017', 'value': '88330'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2018",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2018', 'value': '84304'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2019",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2019', 'value': '83205'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2020",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2020', 'value': '62740'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2021",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2021', 'value': '68777'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2022",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2022', 'value': '66606'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2023",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2023', 'value': '68663'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2024",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2024', 'value': '67000'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 injured 2025",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Injured persons', 'year': '2025', 'value': '66733'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2010",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2010', 'value': '446'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2011",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2011', 'value': '404'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2012",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2012', 'value': '350'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2013",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2013', 'value': '277'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2014",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2014', 'value': '263'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2015",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2015', 'value': '304'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2016",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2016', 'value': '243'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2017",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2017', 'value': '270'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2018",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2018', 'value': '211'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2019",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2019', 'value': '184'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2020",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2020', 'value': '190'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2021",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2021', 'value': '219'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2022",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2022', 'value': '180'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2023",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2023', 'value': '168'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2024",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2024', 'value': '250'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig1 fatal 2025",
+      "pass": true,
+      "detail": "[{'figure': 'Figure1', 'panel': 'A', 'series': 'Fatal injuries', 'year': '2025', 'value': '190'}]"
+    },
+    {
+      "group": "figures",
+      "name": "fig2 rates count 19",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "fig2 ratios count 19",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "fig2 max rate 16.05",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "fig2 min rate 0.71",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "fig2 min ratio 0.9569",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "fig2 max ratio 0.9969",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "figures",
+      "name": "caption 1 matches manuscript",
+      "pass": true,
+      "detail": "('Figure 1. Headline series and year-basis differences, Poland, 2010–2025. Panel A', 'Figure 1. Headline series and year-basis differences, Poland, 2010–2025. Panel A')"
+    },
+    {
+      "group": "figures",
+      "name": "caption 2 matches manuscript",
+      "pass": true,
+      "detail": "('Figure 2. Section-level rates and external comparison, 2025 and 2024. Panel A sh', 'Figure 2. Section-level rates and external comparison, 2025 and 2024. Panel A sh')"
+    },
+    {
+      "group": "figures",
+      "name": "figure source hashes in meta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S1a. rows",
+      "pass": true,
+      "detail": "(48, 48)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S1b. rows",
+      "pass": true,
+      "detail": "(22, 22)"
+    },
+    {
+      "group": "supplementary",
+      "name": "## Table S2. rows",
+      "pass": true,
+      "detail": "(40, 40)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S3a. rows",
+      "pass": true,
+      "detail": "(8, 8)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S4a. rows",
+      "pass": true,
+      "detail": "(4, 4)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S4b. rows",
+      "pass": true,
+      "detail": "(40, 40)"
+    },
+    {
+      "group": "supplementary",
+      "name": "## Table S5. rows",
+      "pass": true,
+      "detail": "(23, 23)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S6a. rows",
+      "pass": true,
+      "detail": "(14, 14)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S6c. rows",
+      "pass": true,
+      "detail": "(4, 4)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S7a. rows",
+      "pass": true,
+      "detail": "(4, 4)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S7b. rows",
+      "pass": true,
+      "detail": "(19, 19)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S7c. rows",
+      "pass": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "group": "supplementary",
+      "name": "### Table S7d. rows",
+      "pass": true,
+      "detail": "(19, 19)"
+    },
+    {
+      "group": "supplementary",
+      "name": "S1 total 48 files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "S1 has 48 source files named",
+      "pass": true,
+      "detail": "48"
+    },
+    {
+      "group": "supplementary",
+      "name": "S1 panel list 22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "S2 includes 2025 total row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "S7b ratio values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "S7c gap values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "supplementary version v0.2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "S2 note days denominator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "supplementary",
+      "name": "S7d note agriculture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "STROBE meta present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "STROBE 34 items",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "STROBE 33 reported",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "STROBE 1 NA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "STROBE 97.1%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "STROBE >= 95%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "STROBE table rows 34",
+      "pass": true,
+      "detail": "34"
+    },
+    {
+      "group": "strobe",
+      "name": "STROBE anchors in range",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "group": "strobe",
+      "name": "anchor 5 is abstract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "anchor 19 is RQ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "anchor 101 is limitations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "anchor 109 is conclusions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "anchor 47 is headline results",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "anchor 33 is definitions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "anchor 37 is panels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "strobe",
+      "name": "anchor 41 is verification",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "title page header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "article type Original Article",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "author single",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "affiliation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "corresponding email only school",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "ORCID",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "word count matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "abstract count matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "tables count 4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "figures count 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "supp tables 7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "title page hash in meta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "no student identity on title page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "title_page",
+      "name": "title page CRediT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "stage2_inputs",
+      "name": "stage2 checks 162 pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "stage2_inputs",
+      "name": "stage2 verify 47 pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "stage2_inputs",
+      "name": "panels 22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "stage2_inputs",
+      "name": "panel rows 2553",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "stage2_inputs",
+      "name": "source count 48",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "stage2_inputs",
+      "name": "source bytes 71026222",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "repo URL in data availability",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "repo URL in methods",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "supplementary described in data availability",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "DAS no placeholder",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "abstract no-audit wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "intro no-audit wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "no first word in manuscript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "prose -ize forms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "single quote of which employed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "standalone CONCLUSIONS heading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "abstract audited headline scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "abstract nine fields scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "abstract coverage boundary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "closure not comparability",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "author contributions section",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "title page CRediT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "AI declaration names deepseek-v4-pro",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "AI declaration names deepseek-flash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "AI declaration names GLM-5.3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "AI declaration names Seed-OSS-36B-Instruct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "AI declaration names Ling-flash-2.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "AI declaration names Qwen3.6-35B-A3B",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "days 2025 nonfatal 42.49",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "days 2024 nonfatal 43.38",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "days 2025 all 42.37",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "days 2024 all 43.21",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "days 2025 accidents 42.53",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "days 2024 accidents 43.40",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "double rounding 42.49 -> 42.5 -> 43",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "agriculture e24 174220.4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "agriculture e25 122968.8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "agriculture change -29.42",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "agriculture injured change -6.09",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "other 18 range -2.56 to +2.56",
+      "pass": true,
+      "detail": "('-2.561392015162483099250368330', '2.561847168774051676745464500')"
+    },
+    {
+      "group": "v02_revisions",
+      "name": "gap pct implied 2025 7.36",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "gap pct implied 2024 7.22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "gap pct implied 2023 7.05",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "preliminary rate overstatement 2.54",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "occurrence death understatement 20.80",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "A8 wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "adolescent rounded 115.5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "days index 97.65 vs 98.0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "B1 wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "2011 printed rate difference reported",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "2011 counts identical in edition panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "days coefficient in principal findings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "normal approximation stated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "table3 note units",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "table3 harmonised rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "ESAW bases in panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "ESAW bases in text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "14 edition pairs 2011 to 2025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "nine fields listed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "table 2A shares sum 99.9",
+      "pass": true,
+      "detail": "99.9"
+    },
+    {
+      "group": "v02_revisions",
+      "name": "table 2A rounding note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "conclusion scope wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "2011 unresolved printed difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "B16 conclusion wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "ref Kyung Article 558",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "ref Merisalu 17(5) 1969–1983",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "ref Zhang 5(1) 67–83",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "GUS 2026c file pracujacy_w_gospodarce_narodowej_w_2022_roku_tablice.xlsx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "GUS 2026c file pracujacy_w_gospodarce_narodowej_w_2023.xlsx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "GUS 2026c file pracujacy_w_gospodarce_narodowej_w_polsce_w_grudniu_2024_r..pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "GUS 2026c file pracujacy_w_gospodarce_narodowej_w_polsce_w_grudniu_2025.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v02_revisions",
+      "name": "GUS 2026c direct URLs >= 4",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+section_pl,section_en,ownership,injured,fatal,serious,other,women
+OGÓŁEM,TOTAL,total,66733,190,496,66047,28309
+OGÓŁEM,TOTAL,public,21951,37,50,21864,12426
+OGÓŁEM,TOTAL,private,44782,153,446,44183,15883
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",total,787,13,11,763,178
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",public,307,0,0,307,58
+"Rolnictwo, leśnictwo, łowiectwo i rybactwo","Agriculture, forestry and fishing",private,480,13,11,456,120
+Górnictwo i wydobywanie,Mining and quarrying,total,2057,16,11,2030,35
+Górnictwo i wydobywanie,Mining and quarrying,public,1446,11,6,1429,25
+Górnictwo i wydobywanie,Mining and quarrying,private,611,5,5,601,10
+Przetwórstwo przemysłowe,Manufacturing,total,21150,37,212,20901,5324
+Przetwórstwo przemysłowe,Manufacturing,public,553,2,3,548,62
+Przetwórstwo przemysłowe,Manufacturing,private,20597,35,209,20353,5262
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",total,451,6,4,441,33
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",public,241,4,2,235,21
+"Wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodęΔ","Electricity, gas, steam and air conditioning supply",private,210,2,2,206,12
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",total,2131,6,19,2106,198
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",public,1336,1,6,1329,143
+Dostawa wody; gospodarowanie ściekami i odpadami; rekultywacjaΔ,"Water supply; sewerage, waste management and remediation activities",private,795,5,13,777,55
+Budownictwo,Construction,total,3233,45,89,3099,113
+Budownictwo,Construction,public,211,3,5,203,13
+Budownictwo,Construction,private,3022,42,84,2896,100
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,total,10067,14,48,10005,6202
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,public,19,0,0,19,8
+Handel; naprawa pojazdów samochodowychΔ,Trade; repair of motor vehiclesΔ,private,10048,14,48,9986,6194
+Transport i gospodarka magazynowa,Transportation and storage,total,5676,27,24,5625,1693
+Transport i gospodarka magazynowa,Transportation and storage,public,3049,4,0,3045,1157
+Transport i gospodarka magazynowa,Transportation and storage,private,2627,23,24,2580,536
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,total,1058,1,5,1052,617
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,public,70,0,0,70,47
+Zakwaterowanie i gastronomiaΔ,Accommodation and cateringΔ,private,988,1,5,982,570
+Informacja i komunikacja,Information and communication,total,390,1,3,386,168
+Informacja i komunikacja,Information and communication,public,35,0,1,34,19
+Informacja i komunikacja,Information and communication,private,355,1,2,352,149
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,total,484,0,2,482,358
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,public,119,0,0,119,89
+Działalność finansowa i ubezpieczeniowa,Financial and insurance activities,private,365,0,2,363,269
+Obsługa rynku nieruchomościΔ,Real estate activities,total,610,1,3,606,241
+Obsługa rynku nieruchomościΔ,Real estate activities,public,175,0,0,175,67
+Obsługa rynku nieruchomościΔ,Real estate activities,private,435,1,3,431,174
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",total,942,4,11,927,503
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",public,385,0,4,381,239
+"Działalność profesjonalna, naukowa i techniczna","Professional, scientific and technical activities",private,557,4,7,546,264
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,total,2139,6,27,2106,890
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,public,136,1,0,135,42
+Administrowanie i działalność wspierającaΔ,Administrative and support service activities,private,2003,5,27,1971,848
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,total,2816,5,5,2806,1670
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,public,2805,5,5,2795,1669
+Administracja publiczna i obrona narodowa; obowiązkowe zabezpieczenia społeczne,Public administration and defence; compulsory social security,private,11,0,0,11,1
+Edukacja,Education,total,4090,3,8,4079,3324
+Edukacja,Education,public,3833,3,8,3822,3106
+Edukacja,Education,private,257,0,0,257,218
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,total,7605,4,7,7594,6182
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,public,6642,3,6,6633,5353
+Opieka zdrowotna i pomoc społeczna,Human health and social work activities,private,963,1,1,961,829
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",total,623,0,4,619,318
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",public,570,0,4,566,295
+"Działalność związana z kulturą, rozrywką i rekreacją","Arts, entertainment and recreation",private,53,0,0,53,23
+Pozostała działalność usługowa,Other service activities,total,424,1,3,420,262
+Pozostała działalność usługowa,Other service activities,public,19,0,0,19,13
+Pozostała działalność usługowa,Other service activities,private,405,1,3,401,249
