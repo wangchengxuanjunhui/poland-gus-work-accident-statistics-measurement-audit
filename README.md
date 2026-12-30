@@ -9,7 +9,7 @@ Reproducible measurement audit of the annual Wypadki przy pracy yearbooks of Sta
 - Reconstructs implied employment from published rates and compares it with average GUS year-end employment, reporting both gap bases (7.36% of the implied midpoint and 6.859% of the GUS average in 2025).
 - Documents days-lost denominator boundaries (42.49 and 43.38 against all-injured denominators 42.37 and 43.21), the agricultural implied-employment anomaly (174,220.4 to 122,968.8, -29.42%), occurrence-year versus registration-year differences, preliminary-to-final revisions, 14 adjacent edition pairs, the 2011 printed rate difference (8.34 against 8.15) and the Eurostat ESAW comparison.
 
-## Contents (77 files excluding the manifest)
+## Contents (75 files excluding the manifest)
 
 - `data/panels/` 22 derived CSV panels.
 - `data/derived/` stage 1 and stage 2 results, verification outputs and source manifests.
