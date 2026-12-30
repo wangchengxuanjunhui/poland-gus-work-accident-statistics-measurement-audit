@@ -1,9 +1,9 @@
 {
   "generated_at": "2026-12-31",
-  "manuscript": "Manuscript_draft_v0.2_PL.md",
-  "manuscript_sha256": "61d7e326268d5c1669d774c75a383f98772ab69eae1fb58859b1b9cc802cf072",
-  "total": 803,
-  "pass": 803,
+  "manuscript": "Manuscript_draft_v0.3_PL.md",
+  "manuscript_sha256": "0ea1c997be8f50eab3ce97aad6fd82ffe2eda182b92144ba127a216c0be42261",
+  "total": 849,
+  "pass": 849,
   "fail": 0,
   "groups": {
     "structure": {
@@ -12,8 +12,8 @@
       "fail": 0
     },
     "abstract": {
-      "total": 22,
-      "pass": 22,
+      "total": 23,
+      "pass": 23,
       "fail": 0
     },
     "table1a": {
@@ -52,8 +52,8 @@
       "fail": 0
     },
     "narrative": {
-      "total": 377,
-      "pass": 377,
+      "total": 390,
+      "pass": 390,
       "fail": 0
     },
     "references": {
@@ -89,6 +89,11 @@
     "v02_revisions": {
       "total": 66,
       "pass": 66,
+      "fail": 0
+    },
+    "v03_revisions": {
+      "total": 32,
+      "pass": 32,
       "fail": 0
     }
   },
@@ -139,13 +144,13 @@
       "group": "structure",
       "name": "body words 4500-6500",
       "pass": true,
-      "detail": "5846"
+      "detail": "5927"
     },
     {
       "group": "structure",
       "name": "body words match meta",
       "pass": true,
-      "detail": "(5846, 5846)"
+      "detail": "(5927, 5927)"
     },
     {
       "group": "structure",
@@ -335,7 +340,13 @@
     },
     {
       "group": "abstract",
-      "name": "abstract contains no reproducibility audit",
+      "name": "abstract contains no prior audit of closure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "abstract",
+      "name": "abstract contains denominator definition (not printed)",
       "pass": true,
       "detail": ""
     },
@@ -3251,6 +3262,84 @@
     },
     {
       "group": "narrative",
+      "name": "text contains no prior audit of closure, denominator reconstruction or edition stability",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains denominator definition (not printed)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains Preliminary-to-final revisions raised deaths from 189 to 190 and cut the rate from 4.85 to 4.73",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains no count or share field differed in any overlapping year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains only days lost per injured person differed through printed precision in 2012",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains the 19 NACE section totals summed to 65,517 against 66,750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains 2.54% of the final rate (0.12 per 1,000; 0.12/4.73)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains In the adapted checklist, individual participant-flow items are replaced by source-file completeness and denominator transparency",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains The frozen ESAW metadata did not state whether the transmitted counts refer to occurrence or registration year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains For 2011, the total rate is printed as 8.34 in the 2011 report and 8.15 in the 2012 report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains two review rounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains Alibaba Qwen3.6-27B",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
+      "name": "text contains Moonshot Kimi-K2.6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "narrative",
       "name": "injured diff",
       "pass": true,
       "detail": ""
@@ -4283,7 +4372,7 @@
     },
     {
       "group": "supplementary",
-      "name": "supplementary version v0.2",
+      "name": "supplementary version v0.3",
       "pass": true,
       "detail": ""
     },
@@ -4908,6 +4997,198 @@
     {
       "group": "v02_revisions",
       "name": "GUS 2026c direct URLs >= 4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "abstract exactly 150 words",
+      "pass": true,
+      "detail": "150"
+    },
+    {
+      "group": "v03_revisions",
+      "name": "abstract L4 prior-audit wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "abstract L2 denominator wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "abstract D1 preliminary wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "old abstract no-audit wording removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "old unpublished denominators removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "old Deaths rose sentence removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D3 count or share field wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D3 only days-lost precision difference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D3 old cross-edition wording removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D4 19 NACE section totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D4 duplicated totals removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D5 Table 1B base note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D5 Table 1B base arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D5 Prevention base wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D5 Prevention base arithmetic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "Q2 STROBE adaptation sentence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "ESAW metadata limitation sentence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "D2 Conclusions 2011 sentence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "Conclusions keeps B16 wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "AI disclosure two rounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "AI disclosure round 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "AI disclosure round 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "AI disclosure v2 timeouts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "AI disclosure responsibility",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "tail differs only by Table 1B note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "references block identical to v0.2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "figure captions identical to v0.2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "manuscript line count unchanged 348",
+      "pass": true,
+      "detail": "(348, 348)"
+    },
+    {
+      "group": "v03_revisions",
+      "name": "only nine lines changed from v0.2",
+      "pass": true,
+      "detail": "[5, 41, 63, 67, 97, 101, 109, 129, 241]"
+    },
+    {
+      "group": "v03_revisions",
+      "name": "title page contact unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "v03_revisions",
+      "name": "supplementary v3 header only changed",
       "pass": true,
       "detail": ""
     }

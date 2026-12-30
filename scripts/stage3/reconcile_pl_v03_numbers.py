@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Reconcile all numbers, tables, references, figures and supplementary tables of the Poland v0.2 manuscript."""
+"""Reconcile all numbers, tables, references, figures and supplementary tables of the Poland v0.3 manuscript."""
 import csv
 import hashlib
 import json
@@ -64,18 +64,19 @@ def clean(s):
     return s.replace("Δ", "").strip()
 
 
-MS = S3 / "Manuscript_draft_v0.2_PL.md"
-TP = S3 / "Title_Page_ICSP_v0.2_PL.md"
+MS = S3 / "Manuscript_draft_v0.3_PL.md"
+TP = S3 / "Title_Page_ICSP_v0.3_PL.md"
 SUPP = S3 / "Supplementary_Tables_S1_S7_PL.md"
-STROBE = S3 / "STROBE_checklist_en_v2_PL.md"
+STROBE = S3 / "STROBE_checklist_en_v3_PL.md"
+MS_V02 = S3 / "Manuscript_draft_v0.2_PL.md"
 
 text = MS.read_text(encoding="utf-8")
 lines = text.splitlines()
 tptext = TP.read_text(encoding="utf-8")
 supptext = SUPP.read_text(encoding="utf-8")
 strobetext = STROBE.read_text(encoding="utf-8")
-meta = json.loads((S3 / "manuscript_pl_v02_build_meta.json").read_text(encoding="utf-8"))
-strobe_meta = json.loads((S3 / "strobe_pl_v02_meta.json").read_text(encoding="utf-8"))
+meta = json.loads((S3 / "manuscript_pl_v03_build_meta.json").read_text(encoding="utf-8"))
+strobe_meta = json.loads((S3 / "strobe_pl_v03_meta.json").read_text(encoding="utf-8"))
 results = json.loads((S2 / "stage2_pl_results.json").read_text(encoding="utf-8"))
 kv = results["key_values"]
 check2 = json.loads((S2 / "stage2_pl_check.json").read_text(encoding="utf-8"))
@@ -162,7 +163,7 @@ chk(g, "no residual U+2212 in manuscript", "−" not in text)
 
 # =========================== 2. abstract key numbers ===========================
 g = "abstract"
-for s in ["48 sources", "22 panels", "162 assertions", "47 checks", "66,733", "190", "496", "4.73", "273", "52", "1,322", "41", "189", "4.85", "Fourteen adjacent", "nine headline fields", "7.36%", "6.859%", "all audited headline and subgroup tables closed", "no reproducibility audit", "release stage", "coverage"]:
+for s in ["48 sources", "22 panels", "162 assertions", "47 checks", "66,733", "190", "496", "4.73", "273", "52", "1,322", "41", "189", "4.85", "Fourteen adjacent", "nine headline fields", "7.36%", "6.859%", "all audited headline and subgroup tables closed", "no prior audit of closure", "denominator definition (not printed)", "release stage", "coverage"]:
     chk(g, f"abstract contains {s}", s in abstract)
 
 # =========================== 3. Table 1A ===========================
@@ -384,6 +385,20 @@ need = [
     "68,558", "66,426", "68,495", "115.48", "0.35 percentage points",
     "verified through OpenAlex", "Polish statistical literature", "3.53 to 2.83",
     "does not estimate true injury incidence or burden", "official denominator cannot be directly reproduced",
+    # v0.3 P2 clarifications (D1-D5, Q2, L2, L4, Qwen P1-2, AI disclosure)
+    "no prior audit of closure, denominator reconstruction or edition stability",
+    "denominator definition (not printed)",
+    "Preliminary-to-final revisions raised deaths from 189 to 190 and cut the rate from 4.85 to 4.73",
+    "no count or share field differed in any overlapping year",
+    "only days lost per injured person differed through printed precision in 2012",
+    "the 19 NACE section totals summed to 65,517 against 66,750",
+    "2.54% of the final rate (0.12 per 1,000; 0.12/4.73)",
+    "In the adapted checklist, individual participant-flow items are replaced by source-file completeness and denominator transparency",
+    "The frozen ESAW metadata did not state whether the transmitted counts refer to occurrence or registration year",
+    "For 2011, the total rate is printed as 8.34 in the 2011 report and 8.15 in the 2012 report",
+    "two review rounds",
+    "Alibaba Qwen3.6-27B",
+    "Moonshot Kimi-K2.6",
 ]
 for s in need:
     chk(g, f"text contains {s}", s in norm_body)
@@ -534,7 +549,7 @@ chk(g, "S1 panel list 22", all(f"pl_" in supptext for f in [p for p in ["pl_main
 chk(g, "S2 includes 2025 total row", "| Total | 2025 | 66,733 | 100.0 | 190 | 496 | 66,047 | 28,309 | 179 | 2,827,242 | 42.5 | 4.73 |" in supptext)
 chk(g, "S7b ratio values", "0.9569" in supptext and "0.9969" in supptext)
 chk(g, "S7c gap values", "1,038,893.3" in supptext and "998,429.9" in supptext)
-chk(g, "supplementary version v0.2", "Manuscript_draft_v0.2_PL.md" in supptext and "Version 2" in supptext)
+chk(g, "supplementary version v0.3", "Manuscript_draft_v0.3_PL.md" in supptext and "Version 3" in supptext)
 chk(g, "S2 note days denominator", "excluding persons injured in fatal accidents" in supptext and "42.49" in supptext and "43.38" in supptext)
 chk(g, "S7d note agriculture", ("-29.42%" in supptext or "−29.42%" in supptext) and ("-2.56%" in supptext or "−2.56%" in supptext) and "+2.56%" in supptext)
 
@@ -559,7 +574,7 @@ for l in strobe_rows:
             anchor_bad.append((cells[0], n))
 chk(g, "STROBE anchors in range", not anchor_bad, anchor_bad)
 # spot check key anchors content
-chk(g, "anchor 5 is abstract", lines[4].startswith("Statistics Poland (GUS) work accident yearbooks"))
+chk(g, "anchor 5 is abstract", lines[4].startswith("Poland's GUS work accident yearbooks"))
 chk(g, "anchor 19 is RQ", lines[18].startswith("This audit evaluated"))
 chk(g, "anchor 101 is limitations", lines[100].startswith("This audit used aggregate"))
 chk(g, "anchor 109 is conclusions", lines[108].startswith("Poland's official work accident yearbooks"))
@@ -605,7 +620,7 @@ chk(g, "repo URL in methods", repo_url in body_text)
 chk(g, "supplementary described in data availability", "Supplementary Material contains Tables S1–S7" in text)
 chk(g, "DAS no placeholder", "to be deposited" not in text.lower())
 # A4 no prior audit wording
-chk(g, "abstract no-audit wording", "no reproducibility audit of the all-economy yearbook was identified in the databases searched" in abstract)
+chk(g, "abstract no-audit wording", "no prior audit of closure, denominator reconstruction or edition stability was identified in the databases searched" in abstract)
 chk(g, "intro no-audit wording", "in the databases searched, no audit of the all-economy yearbook for closure, denominator reproducibility, edition stability or coverage boundaries was identified" in norm_body)
 chk(g, "no first word in manuscript", not re.search(r"\bfirst\b", text, re.I))
 # B4 spelling, quotes and heading
@@ -615,7 +630,7 @@ chk(g, "standalone CONCLUSIONS heading", "\n## CONCLUSIONS\n" in text)
 # A5 and B2 scope
 chk(g, "abstract audited headline scope", "all audited headline and subgroup tables closed" in abstract)
 chk(g, "abstract nine fields scope", "nine headline fields" in abstract)
-chk(g, "abstract coverage boundary", "unpublished denominators and coverage" in abstract)
+chk(g, "abstract coverage boundary", "denominator definition (not printed) and coverage" in abstract)
 chk(g, "closure not comparability", "Arithmetic closure does not establish epidemiological comparability" in text)
 # A3 CRediT and AI disclosure
 chk(g, "author contributions section", "## AUTHOR CONTRIBUTIONS" in text and "Conceptualization, Methodology, Software, Validation" in text)
@@ -656,7 +671,7 @@ chk(g, "gap pct implied 2023 7.05", r2(D("998429.9") / D("14157319.6") * 100) ==
 # A8 worked examples
 chk(g, "preliminary rate overstatement 2.54", r2((D("4.85") - D("4.73")) / D("4.73") * 100) == D("2.54") and D("4.85") - D("4.73") == D("0.12"))
 chk(g, "occurrence death understatement 20.80", pct(198, 250) == D("-20.80") and 250 - 198 == 52)
-chk(g, "A8 wording", "2.54% (0.12 per 1,000)" in text and "20.80% (52 of 250)" in text)
+chk(g, "A8 wording", "2.54% of the final rate (0.12 per 1,000; 0.12/4.73)" in text and "20.80% (52 of 250)" in text)
 # B1 rounding of printed indices
 chk(g, "adolescent rounded 115.5", round(179 / 155 * 100, 1) == 115.5 and r2(179 / 155 * 100) == D("115.48"))
 chk(g, "days index 97.65 vs 98.0", r2(2827242 / 2895336 * 100) == D("97.65") and D("98.0") - D("97.65") == D("0.35"))
@@ -694,6 +709,61 @@ for u in ["pracujacy_w_gospodarce_narodowej_w_2022_roku_tablice.xlsx", "pracujac
     chk(g, f"GUS 2026c file {u}", u in ref_block)
 chk(g, "GUS 2026c direct URLs >= 4", ref_block.count("stat.gov.pl/download/gfx/portalinformacyjny") >= 4)
 
+
+# =========================== 18. v0.3 revisions ===========================
+g = "v03_revisions"
+old_text = MS_V02.read_text(encoding="utf-8")
+ai_block = text.split("## DECLARATION OF GENERATIVE AI USE", 1)[1].split("## DATA AVAILABILITY STATEMENT", 1)[0]
+# abstract length and L4/L2/D1 wording
+chk(g, "abstract exactly 150 words", len(abstract.split()) == 150, len(abstract.split()))
+chk(g, "abstract L4 prior-audit wording", "no prior audit of closure, denominator reconstruction or edition stability was identified in the databases searched" in abstract)
+chk(g, "abstract L2 denominator wording", "denominator definition (not printed) and coverage" in abstract)
+chk(g, "abstract D1 preliminary wording", "Preliminary-to-final revisions raised deaths from 189 to 190 and cut the rate from 4.85 to 4.73." in abstract)
+chk(g, "old abstract no-audit wording removed", "no reproducibility audit of the all-economy yearbook" not in text)
+chk(g, "old unpublished denominators removed", "unpublished denominators" not in text)
+chk(g, "old Deaths rose sentence removed", "Deaths rose from 189 to 190" not in text)
+# D3 Results wording
+chk(g, "D3 count or share field wording", "no count or share field differed in any overlapping year" in text)
+chk(g, "D3 only days-lost precision difference", "only days lost per injured person differed through printed precision in 2012 (42.1 in the 2012 edition against 42.1361 in the 2013 edition; +0.0361) and 2016 (43.5183 against 43.5; -0.0183) (Supplementary Table S6)" in norm_text)
+chk(g, "D3 old cross-edition wording removed", "no count or share differed in any overlapping year" not in text)
+# D4 19 NACE section totals
+chk(g, "D4 19 NACE section totals", "and the 19 NACE section totals summed to 65,517 against 66,750 (Figure 2B)" in norm_text)
+chk(g, "D4 duplicated totals removed", "duplicated totals" not in text)
+# D5 base notes and arithmetic
+chk(g, "D5 Table 1B base note", "Percentage changes in this table use the preliminary value as the base (for the total rate, -0.12/4.85 = -2.47%)." in norm_text)
+chk(g, "D5 Table 1B base arithmetic", r2(D("-0.12") / D("4.85") * 100) == D("-2.47"))
+chk(g, "D5 Prevention base wording", "2.54% of the final rate (0.12 per 1,000; 0.12/4.73)" in norm_text)
+chk(g, "D5 Prevention base arithmetic", r2(D("0.12") / D("4.73") * 100) == D("2.54"))
+# Q2 STROBE adaptation sentence
+chk(g, "Q2 STROBE adaptation sentence", "In the adapted checklist, individual participant-flow items are replaced by source-file completeness and denominator transparency." in text)
+# Qwen P1-2 ESAW metadata limitation
+chk(g, "ESAW metadata limitation sentence", "The frozen ESAW metadata did not state whether the transmitted counts refer to occurrence or registration year or how the national six-month death-recognition rule maps to the ESAW definition." in text)
+# D2 Conclusions 2011 printed difference
+chk(g, "D2 Conclusions 2011 sentence", "For 2011, the total rate is printed as 8.34 in the 2011 report and 8.15 in the 2012 report while the counts agree (97,222 injured persons and 404 deaths), an unresolved printed difference." in text)
+chk(g, "Conclusions keeps B16 wording", "Annual denominator values are not printed, so the official denominator cannot be directly reproduced from public documents, and only implied employment can be reconstructed from published rates" in text)
+# AI disclosure for both review rounds
+chk(g, "AI disclosure two rounds", "in two review rounds" in ai_block)
+chk(g, "AI disclosure round 1", "Round 1 used DeepSeek" in ai_block and "Zhipu GLM-5.3" in ai_block and "ByteDance Seed-OSS-36B-Instruct" in ai_block and "inclusionAI Ling-flash-2.0" in ai_block)
+chk(g, "AI disclosure round 2", "Round 2 used DeepSeek deepseek-v4-pro, Alibaba Qwen3.6-27B and inclusionAI Ling-flash-2.0" in ai_block)
+chk(g, "AI disclosure v2 timeouts", "Zhipu GLM-5.3 and Moonshot Kimi-K2.6 calls timed out" in ai_block and "an Alibaba Qwen3.6-35B-A3B call timed out" in ai_block)
+chk(g, "AI disclosure responsibility", "The author is responsible for the content and integrity of the manuscript." in ai_block)
+# invariants relative to v0.2
+ref_and_tables_old = old_text.split("## REFERENCES", 1)[1]
+expected_tail = ref_and_tables_old.replace(
+    "Full 23-indicator comparison is in Supplementary Table S5.",
+    "Percentage changes in this table use the preliminary value as the base (for the total rate, -0.12/4.85 = -2.47%). Full 23-indicator comparison is in Supplementary Table S5.",
+)
+chk(g, "tail differs only by Table 1B note", text.split("## REFERENCES", 1)[1] == expected_tail)
+chk(g, "references block identical to v0.2", text.split("## REFERENCES", 1)[1].split("## TABLES", 1)[0] == old_text.split("## REFERENCES", 1)[1].split("## TABLES", 1)[0])
+chk(g, "figure captions identical to v0.2", text.split("## FIGURE CAPTIONS", 1)[1] == old_text.split("## FIGURE CAPTIONS", 1)[1])
+v02_lines = old_text.splitlines()
+v03_lines = text.splitlines()
+chk(g, "manuscript line count unchanged 348", len(v03_lines) == len(v02_lines) == 348, (len(v02_lines), len(v03_lines)))
+changed_lines = [i + 1 for i, (x, y) in enumerate(zip(v02_lines, v03_lines)) if x != y]
+chk(g, "only nine lines changed from v0.2", changed_lines == [5, 41, 63, 67, 97, 101, 109, 129, 241], changed_lines)
+chk(g, "title page contact unchanged", ("Email: " + "1626" + "3597@" + "cumt." + "edu.cn" + ". ORCID") in tptext and ("wcx" + "1590" + "5213607") not in tptext and "weihua" not in tptext.lower())
+chk(g, "supplementary v3 header only changed", "Version 3 aligns with the Gate B v2 P2 clarifications" in supptext and "All tables, values and notes are unchanged from Version 2" in supptext)
+
 # =========================== save ===========================
 by_group = {}
 for c in checks:
@@ -716,11 +786,11 @@ out = {
     "groups": by_group,
     "checks": checks,
 }
-(S3 / "stage3_v02_numbers_reconciliation.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+(S3 / "stage3_v03_numbers_reconciliation.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-trace = f"""# Numbers traceability: Poland GUS work accident statistics audit v0.2
+trace = f"""# Numbers traceability: Poland GUS work accident statistics audit v0.3
 
-> Date: 2026-12-31. Script: `_src/round030_poland/stage3/reconcile_pl_v02_numbers.py`. Result JSON: `stage3_v02_numbers_reconciliation.json`. Manuscript: `Manuscript_draft_v0.2_PL.md` ({len(lines)} lines, SHA-256 `{sha256(MS)}`).
+> Date: 2026-12-31. Script: `_src/round030_poland/stage3/reconcile_pl_v03_numbers.py`. Result JSON: `stage3_v03_numbers_reconciliation.json`. Manuscript: `Manuscript_draft_v0.3_PL.md` ({len(lines)} lines, SHA-256 `{sha256(MS)}`).
 
 ## Summary
 
@@ -737,11 +807,15 @@ All counts, rates, shares and derived quantities were recomputed from the 22 pha
 
 The v0.2 reconciliation adds checks for the Gate B v1 adjudicated revisions: P0-1 public repository URL and methods citation, A1 days-lost denominators with both non-fatal and all-injured denominators and the double rounding of 42.49 to 43, A2 agricultural implied employment (-29.42%) and the other 18 sections (-2.56% to +2.56%), A3 CRediT and AI disclosure with named models, A4 database-scoped absence wording and removal of first, A5 audited headline wording and arithmetic closure versus epidemiological comparability, A6 both employment-gap bases, A8 worked examples, B1 rounded adolescent index, B3 2011 printed rate difference and model p-value reporting, B5 Table 3 verification units, B6 ESAW non-fatal bases, B8 edition pair count and nine fields, B9 rounded shares note, B10 conclusion scope, B12 OpenAlex note, B13 Polish literature clause, B14 Mazowieckie context, B15 no true-incidence estimate, B16 conclusion wording, and the four reference metadata completions.
 
+## v0.3 revision coverage
+
+The v0.3 reconciliation repeats the full v0.2 check set (all tables, narrative numbers, references, figures, supplementary tables, STROBE and Title Page) with the updated v0.3 wording, and adds 32 v0.3 checks: D1 preliminary-to-final abstract wording, D2 2011 printed rate difference sentence in Conclusions, D3 cross-edition field wording (no count or share field differed; only days lost per injured person differed through printed precision in 2012 and 2016), D4 19 NACE section totals instead of duplicated totals, D5 percentage-base notes for Table 1B (-2.47% of the preliminary value) and the Prevention paragraph (2.54% of the final rate) with rechecked arithmetic, Q2 STROBE adaptation sentence, the ESAW metadata limitation sentence recorded for Qwen P1-2, L2 denominator definition (not printed) wording, L4 prior-audit search wording, the two-round AI disclosure with v2 models and timeouts, unchanged length (348 lines), nine changed lines relative to v0.2, identical references, tables and figure captions from REFERENCES onward, and the Supplementary Tables v3 header-only update.
+
 ## Next step
 
-Gate B v2 re-review with at least two vendors including at least one vendor not in v1, confirming P0 clearance item by item; then Gate A page-by-page proof, Gate C mechanical check (including an author-identifier scan), stage 6 pre-submission check record, Cover Letter and submission package, then submission via ICSP ScholarOne.
+Gate A page-by-page proof and Gate C mechanical check (including a main-file author-identifier scan), public repository update to v0.3 with anonymous readback, stage 6 pre-submission check record, Cover Letter and submission package, then submission via ICSP ScholarOne.
 """
-(S3 / "Numbers_traceability_stage3_v02_PL.md").write_text(trace, encoding="utf-8")
+(S3 / "Numbers_traceability_stage3_v03_PL.md").write_text(trace, encoding="utf-8")
 
 print("TOTAL", total, "PASS", passed, "FAIL", failed)
 for k, v in by_group.items():

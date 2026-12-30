@@ -1,6 +1,6 @@
 # STROBE Statement Checklist (adapted to aggregate official statistics): Poland GUS work accident statistics measurement audit, 2024–2025
 
-> Manuscript: Manuscript_draft_v0.2_PL.md (348 lines, SHA-256 61d7e326268d5c1669d774c75a383f98772ab69eae1fb58859b1b9cc802cf072). Line numbers refer to that file. Date: 31 December 2026.
+> Manuscript: Manuscript_draft_v0.3_PL.md (348 lines, SHA-256 0ea1c997be8f50eab3ce97aad6fd82ffe2eda182b92144ba127a216c0be42261). Line numbers refer to that file. Date: 31 December 2026.
 > Reporting framework: STROBE statement adapted to aggregate official statistics. Target journal format: International Journal of Injury Control and Safety Promotion (ICSP) Original Article.
 
 | Item | STROBE recommendation (short) | Status | Manuscript location (line) | Note |

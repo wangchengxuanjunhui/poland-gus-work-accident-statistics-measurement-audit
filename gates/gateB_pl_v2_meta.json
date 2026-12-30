@@ -1,0 +1,146 @@
+{
+  "deepseek": {
+    "label": "deepseek-v4-pro (DeepSeek, adversarial re-review)",
+    "provider": "deepseek",
+    "model": "deepseek-v4-pro",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 225.6,
+    "requested_at": "2026-12-31T07:00:26",
+    "usage": {
+      "prompt_tokens": 26841,
+      "completion_tokens": 30942,
+      "total_tokens": 57783,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 29015,
+        "safety_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 26841
+    },
+    "error": null,
+    "text_file": "gateB_pl_v2_deepseek_text.txt",
+    "text_chars": 8630,
+    "text_bytes": 8754,
+    "text_sha256": "1bccafc9d7f2fe9bc344e9c580d42cd72cdba78ad6eb6e8ed1846f8df9d6b7c9",
+    "text_lines": 124,
+    "prompt_file": "gateB_pl_v2_prompt_deepseek.txt",
+    "prompt_chars": 101311,
+    "prompt_sha256": "a1b278d6105b6c1071bbbfe9630322fc1df258f373bf0d3b1c059ffa9f21c105",
+    "raw_file": "gateB_pl_v2_deepseek_raw.json",
+    "raw_bytes": 9560,
+    "raw_sha256": "d8868441fad97fd477376dd1e6a158e7bb1a66ff91b82e5c466748286b8170c7"
+  },
+  "glm": {
+    "label": "GLM-5.3 via SiliconFlow (Zhipu, verification re-review)",
+    "provider": "siliconflow",
+    "model": "zai-org/GLM-5.3",
+    "ok": false,
+    "finish_reason": null,
+    "elapsed_sec": 2400.2,
+    "requested_at": "2026-12-31T07:00:26",
+    "usage": null,
+    "error": "TimeoutError('The read operation timed out')",
+    "text_file": null,
+    "text_chars": 0,
+    "text_bytes": 0,
+    "text_sha256": null,
+    "text_lines": 0,
+    "prompt_file": "gateB_pl_v2_prompt_glm.txt",
+    "prompt_chars": 103815,
+    "prompt_sha256": "8d16fcc63eced971257b3912d0936f79ee643a4f4b90e3d712ea34c696a18c94",
+    "raw_file": "gateB_pl_v2_glm_raw.json",
+    "raw_bytes": 361,
+    "raw_sha256": "4daa4644952d06222377bf6dc1834ec5bf95b76f4442c6808a783065513825d3"
+  },
+  "kimi": {
+    "label": "Pro/moonshotai/Kimi-K2.6 via SiliconFlow (Moonshot, new vendor independent adversarial re-review, timed out)",
+    "provider": "siliconflow",
+    "model": "Pro/moonshotai/Kimi-K2.6",
+    "ok": false,
+    "finish_reason": null,
+    "elapsed_sec": 1500.2,
+    "requested_at": "2026-12-31T07:00:26",
+    "usage": null,
+    "error": "TimeoutError('The read operation timed out')",
+    "text_file": null,
+    "text_chars": 0,
+    "text_bytes": 0,
+    "text_sha256": null,
+    "text_lines": 0,
+    "prompt_file": "gateB_pl_v2_prompt_kimi.txt",
+    "prompt_chars": 101953,
+    "prompt_sha256": "eaf6137b94bee1f859e4a592aaff1c1b2c6f292f318b88154aa4f4f2eb892ab5",
+    "raw_file": "gateB_pl_v2_kimi_raw.json",
+    "raw_bytes": 371,
+    "raw_sha256": "b54dafb3d14fbdf39bba71fd79d8e3b9017bddd4087cf0bfdc8ea46dc013650a"
+  },
+  "qwen": {
+    "label": "Qwen/Qwen3.6-27B via SiliconFlow (Alibaba, new vendor not contributing to v1, independent adversarial re-review)",
+    "provider": "siliconflow",
+    "model": "Qwen/Qwen3.6-27B",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 328.0,
+    "requested_at": "2026-12-31T07:28:13",
+    "usage": {
+      "prompt_tokens": 31127,
+      "completion_tokens": 6714,
+      "total_tokens": 37841,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4936
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 31127
+    },
+    "error": null,
+    "text_file": "gateB_pl_v2_qwen_text.txt",
+    "text_chars": 9063,
+    "text_bytes": 9065,
+    "text_sha256": "0e3df8141bbd68e3aa6126a6a4872a01326d542ae8d6eaef59dbc0a076b2f230",
+    "text_lines": 75,
+    "prompt_file": "gateB_pl_v2_prompt_kimi.txt",
+    "prompt_chars": 101953,
+    "prompt_sha256": "eaf6137b94bee1f859e4a592aaff1c1b2c6f292f318b88154aa4f4f2eb892ab5",
+    "raw_file": "gateB_pl_v2_qwen_raw.json",
+    "raw_bytes": 9842,
+    "raw_sha256": "8b9afbf399eb364db1a3f601145050092660c4848507c8f237af38cb4d482af0"
+  },
+  "ling": {
+    "label": "Ling-flash-2.0 via SiliconFlow (inclusionAI, independent fast re-review)",
+    "provider": "siliconflow",
+    "model": "inclusionAI/Ling-flash-2.0",
+    "ok": true,
+    "finish_reason": "stop",
+    "elapsed_sec": 32.0,
+    "requested_at": "2026-12-31T07:00:26",
+    "usage": {
+      "prompt_tokens": 30327,
+      "completion_tokens": 1725,
+      "total_tokens": 32052,
+      "prompt_tokens_details": {
+        "cached_tokens": 928
+      },
+      "prompt_cache_hit_tokens": 928,
+      "prompt_cache_miss_tokens": 29399
+    },
+    "error": null,
+    "text_file": "gateB_pl_v2_ling_text.txt",
+    "text_chars": 7067,
+    "text_bytes": 7081,
+    "text_sha256": "20fe4119b64f2bb7d67ef8c1ae08e145c7de55f04b2870b3d3a7cc7a15f06a4b",
+    "text_lines": 70,
+    "prompt_file": "gateB_pl_v2_prompt_ling.txt",
+    "prompt_chars": 99108,
+    "prompt_sha256": "194b0075d22dddc01b1c47875cf5b28169717588abe4750e614b67c62c906bf7",
+    "raw_file": "gateB_pl_v2_ling_raw.json",
+    "raw_bytes": 7816,
+    "raw_sha256": "01c99378b6580cc464a7ef35392569d539daa5535a7df877e0c1830fb903dfb3"
+  }
+}
